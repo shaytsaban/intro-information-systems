@@ -1936,6 +1936,114 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 
 #s-qt6 .qz-stem{font-size:16px;line-height:1.35}#s-qt6 .qz .opt{padding:4px 10px;font-size:15px}#s-qt6 .qz .opts{gap:4px;margin-top:5px}
 #s-qt6 .l6-qt{font-size:13.5px;margin:3px 0}#s-qt6 .l6-qt td,#s-qt6 .l6-qt th{padding:2px 7px}
+
+/* ===== v2 (4.12.2026) ===== */
+/* opening flowchart */
+.l6-fc{display:grid;grid-template-columns:1fr 46px 1fr 46px 1fr 46px .8fr;grid-template-rows:auto auto;gap:10px 4px;margin-top:6px;align-items:stretch}
+.fc-col{grid-row:1;background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 2px 0 var(--line),0 10px 24px rgba(22,33,58,.08);display:flex;flex-direction:column;gap:6px;border-top:6px solid var(--c)}
+.fc-col small{color:var(--mut);font-weight:800;font-size:14px}.fc-col>b{font-size:20px}.fc-col ul{padding-inline-start:18px;font-size:16px;line-height:1.5}.fc-col p{font-size:16px;line-height:1.45}
+.fc-col.c1{--c:#9aa3b8}.fc-col.c2{--c:#6d4df2}.fc-col.c3{--c:#0f9d90}
+.fc-col.c4{--c:#ff6a4d;background:#fff4ef;border:3px dashed #ff6a4d;border-top-width:6px;text-align:center;justify-content:center}.fc-col.c4>b{font-size:60px;line-height:1;color:#ff6a4d}
+.fc-arr{grid-row:1;display:flex;align-items:center;justify-content:center;font-size:30px;color:#9aa3b8;font-weight:800}
+.fc-bridge{grid-row:2;background:#ece8ff;border-radius:12px;padding:8px 12px;font-size:15.5px;line-height:1.45;text-align:center}
+.fc-fun{display:flex;flex-direction:column;align-items:center;gap:4px}.fc-fun span{width:var(--w);background:#eef1f8;border-radius:8px;padding:4px 6px;font-size:14px;text-align:center;font-weight:700}
+.fc-line{margin-top:12px;font-size:19px;line-height:1.5;background:#fff7e0}
+.l6-car{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}.l6-car .card{display:flex;gap:14px;align-items:center;padding:14px 18px}
+.l6-car i{font-style:normal;font-size:56px}.l6-car b{font-size:21px;display:block}.l6-car p{font-size:17px;line-height:1.5;margin-top:4px}
+.l6-ladder{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.l6-ladder>div{display:grid;grid-template-columns:46px 260px 1fr;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 2px 0 var(--line)}
+.l6-ladder span{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff;background:#9aa3b8}
+.l6-ladder b{font-size:20px}.l6-ladder small{font-size:16.5px;font-weight:700;color:#33415f}
+.l6-ladder .now{outline:3px solid #6d4df2;background:#f3f0ff}.l6-ladder .now span{background:#6d4df2}.l6-ladder .done span{background:#2fa66a}.l6-ladder .next{opacity:.85}
+
+/* phone mockups */
+.l6-phone{width:250px;background:#fff;border-radius:30px;border:10px solid #1b2d55;padding:12px;box-shadow:0 18px 40px rgba(22,33,58,.25);display:flex;flex-direction:column;gap:8px;position:relative}
+.l6-phone .ph-top{font-weight:800;font-size:17px;text-align:center;border-bottom:2px solid #eef1f8;padding-bottom:6px}
+.ph-it{display:flex;justify-content:space-between;background:#f4f6fb;border-radius:10px;padding:6px 10px;font-size:15px}.ph-tot{font-weight:800;font-size:17px;text-align:center}
+.ph-btn,.ph-btn2{background:#ff6a4d;color:#fff;border-radius:14px;padding:10px;text-align:center;font-weight:800;font-size:18px;position:relative;border:0;cursor:pointer;font-family:inherit}
+.ph-btn2{background:#1b2d55;font-size:15px}
+.ph-in,.ph-sel,.ph-msg{position:relative;background:#f4f6fb;border-radius:10px;padding:7px 10px;font-size:15px}.ph-msg{background:#e3f0ff}
+.l6-phone.big{width:300px}.l6-phone .cl{position:absolute;left:-150px;top:50%;transform:translateY(-50%);font-style:normal;background:#fff0d2;border:2px solid #e8960c;border-radius:99px;padding:2px 10px;font-size:13.5px;font-weight:800;color:#7a4c00;white-space:nowrap}
+.l6-phone .cl:after{content:"";position:absolute;right:-24px;top:50%;width:22px;border-top:2px dashed #e8960c}
+.l6-hook{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;justify-items:center;margin-top:6px}
+.l6-opts{background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 2px 0 var(--line);font-size:19px;width:100%;max-width:520px}.l6-opts>b{display:block;margin-bottom:8px}
+.l6-opts p{display:flex;gap:10px;align-items:center;background:#f4f6fb;border-radius:10px;padding:8px 12px;margin-top:6px}.l6-opts i{font-style:normal;width:30px;height:30px;border-radius:50%;background:#1b2d55;color:#fff;display:grid;place-items:center;font-weight:800}
+.l6-ipo{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr 40px 1fr;gap:4px;align-items:stretch;margin-top:8px}
+.l6-ipo-c{display:flex;flex-direction:column;gap:5px;padding:14px;border-top:6px solid var(--c);text-align:center}.l6-ipo-c>i{font-style:normal;font-size:46px}.l6-ipo-c b{font-size:22px}
+.l6-ipo-c small{color:var(--mut);font-weight:700}.l6-ipo-c p{font-size:16px;line-height:1.45;flex:1}.l6-ipo-c .eg{background:#f4f6fb;border-radius:9px;padding:6px 8px;font-size:14.5px}
+.l6-m3{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:20px;margin-top:4px}.l6-m3 th{text-align:right;color:var(--mut);font-size:15px;padding:0 12px}
+.l6-m3 td{background:#fff;padding:14px 16px;box-shadow:0 2px 0 var(--line)}.l6-m3 td:nth-child(2){background:none;box-shadow:none;color:#9aa3b8;font-weight:800;text-align:center;width:50px}
+.l6-m3 td.l1{border-right:8px solid #6d4df2;font-weight:800}.l6-m3 td.l2{border-right:8px solid #e8960c;font-weight:800}.l6-m3 td.l3{border-right:8px solid #0f9d90;font-weight:800}
+.l6-presw{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:center;margin-top:4px}.l6-presw .l6-phone{justify-self:center;margin-left:120px}
+.l6-do,.l6-dont,.l6-many{padding:12px 16px;font-size:17px;line-height:1.5}.l6-do{background:#e7f7ef}.l6-dont{background:#ffe9ea}.l6-many{background:#ece8ff}
+/* logic lab */
+.l6-rlab{display:grid;grid-template-columns:.9fr 1.3fr auto;gap:16px;align-items:start;margin-top:6px}
+.rl-in{display:flex;flex-direction:column;gap:9px;padding:14px 16px}.rl-in>b{font-size:18px}.rl-in label{display:flex;flex-direction:column;gap:3px;font-size:15px;font-weight:700;color:#33415f}
+.rl-in label.ck{flex-direction:row;align-items:center;gap:8px}.rl-in input[type=number],.rl-in select{font:inherit;font-size:18px;padding:6px 10px;border:2px solid #d5dcea;border-radius:10px;background:#fff}
+.rl-in input[type=checkbox]{width:22px;height:22px}
+.rl-eng{padding:14px 16px;background:#fff7e0}.rl-eng>b{font-size:18px;display:block;margin-bottom:8px}
+.rl-rules{list-style:none;display:flex;flex-direction:column;gap:6px}.rl-rules li{display:flex;gap:8px;align-items:center;border-radius:10px;padding:7px 10px;font-size:16px;background:#fff}
+.rl-rules li i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px;flex:none}
+.rl-rules li.y i{background:#2fa66a}.rl-rules li.n{background:#ffe9ea}.rl-rules li.n i{background:#e0454f}
+.ph-ok{background:#e7f7ef;color:#167a43;border-radius:12px;padding:10px;font-weight:800;text-align:center;font-size:17px;animation:rise .3s both}
+.ph-err{background:#ffe9ea;color:#8f1826;border-radius:12px;padding:12px;font-weight:800;text-align:center;font-size:17px;animation:rise .3s both}
+.ph-sum{font-size:16px;line-height:1.6;text-align:center;margin-top:8px}
+/* data lab */
+.l6-dlab{display:grid;grid-template-columns:auto 1.4fr .9fr;gap:16px;align-items:start;margin-top:6px}
+.dl-app{transition:opacity .4s,transform .4s}.dl-app.off{opacity:.15;transform:scale(.9)}
+.dl-db .l6-tt span{font-weight:700;color:var(--mut)}.dl-db tr.new td{background:#fff0a8;animation:rise .4s both}
+.l6-pt{padding:10px 14px;font-size:16.5px;line-height:1.45}
+/* systems tabs */
+.l6-sys{margin-top:6px}.s3-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}.s3-tabs button{background:#fff;border-radius:12px;padding:9px 16px;font-size:17px;font-weight:800;box-shadow:0 2px 0 var(--line);cursor:pointer;font-family:inherit}
+.s3-tabs button.on{background:#1b2d55;color:#fff}
+.s3-body{display:flex;flex-direction:column;gap:8px}.s3-row{display:grid;grid-template-columns:160px 1fr;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 2px 0 var(--line);border-right:10px solid var(--c);animation:rise .35s calc(var(--i)*.1s) both}
+.s3-row b{font-size:20px}.s3-row span{font-size:19px}.s3-row.l1{--c:#6d4df2}.s3-row.l2{--c:#e8960c}.s3-row.l3{--c:#0f9d90}
+/* drag boards */
+.dg{margin-top:4px}.dg-pool{display:flex;flex-wrap:wrap;gap:8px;min-height:58px;background:#eef1f8;border:2px dashed #c3c9d6;border-radius:14px;padding:10px}
+.dg-zones{display:grid;gap:10px;margin-top:10px}
+.dz{background:#fff;border-radius:14px;box-shadow:0 2px 0 var(--line),0 8px 20px rgba(22,33,58,.06);min-height:170px;display:flex;flex-direction:column;cursor:pointer}
+.dz-h{background:#1b2d55;color:#fff;border-radius:14px 14px 0 0;padding:8px 12px;font-weight:800;font-size:18px;text-align:center}.dz-h small{display:block;font-size:13px;opacity:.8;font-weight:600}
+.dz-l{display:flex;flex-direction:column;gap:6px;padding:8px;flex:1}
+.dg-c{background:#fff;border:2px solid #6d4df2;border-radius:12px;padding:7px 11px;font-size:15.5px;line-height:1.35;cursor:grab;user-select:none;touch-action:none;box-shadow:0 3px 0 #d5dcea}
+.dg-pool .dg-c{max-width:340px}.dg-c.drag{opacity:.35}.dg-c.sel{outline:4px solid #ffc04d}
+.dg-ghost{position:fixed;z-index:9999;pointer-events:none;opacity:.95;transform:rotate(-2deg);box-shadow:0 14px 30px rgba(22,33,58,.3)}
+.dg-c.ok{border-color:#2fa66a;background:#e7f7ef}.dg-c.bad{border-color:#e0454f;background:#ffe9ea}.dg-c small{display:block;font-size:13px;margin-top:3px;font-weight:700}
+.dg-bar{display:flex;gap:10px;align-items:center;margin-top:10px}.dg-msg{font-size:16px;color:#33415f}
+.dz-h .mt{margin:2px auto;border-collapse:separate;border-spacing:3px}.dz-h .mt td{width:30px;height:16px;background:#3a4c78;border-radius:3px}.dz-h .mt td.h{background:#7fe3d6}
+/* constraint lab */
+.l6-clab{display:grid;grid-template-columns:1fr 1.3fr .9fr;gap:14px;margin-top:6px;align-items:start}
+.cl-form{display:flex;flex-direction:column;gap:8px;padding:14px 16px}.cl-form>b{font-size:18px}.cl-form label{display:flex;flex-direction:column;gap:3px;font-weight:700;font-size:15px}
+.cl-form input{font:inherit;font-size:19px;padding:6px 10px;border:2px solid #d5dcea;border-radius:10px;direction:ltr;text-align:right}
+.cl-res{padding:14px 16px;min-height:230px}.cl-res>b{font-size:18px;display:block;margin-bottom:6px}.cl-v{border-radius:12px;padding:10px;font-weight:800;font-size:18px;text-align:center;margin-bottom:8px;animation:rise .3s both}
+.cl-v.y{background:#e7f7ef;color:#167a43}.cl-v.n{background:#ffe9ea;color:#8f1826}
+.cl-out p{border-radius:10px;padding:7px 10px;margin-bottom:6px;font-size:16px}.cl-out p.y{background:#f1fbf5}.cl-out p.n{background:#fff4f4}.cl-out small{display:block;color:#33415f;font-size:14px}
+.cl-ref{padding:14px 16px;font-size:16px;line-height:1.6;background:#f4f6fb}
+/* business rules, rule to constraint, structure, change */
+.l6-brw{display:grid;grid-template-columns:1fr 1.3fr;gap:14px;margin-top:6px;align-items:stretch}.l6-brw .l6-def{padding:16px;font-size:18px;line-height:1.5}
+.l6-brs{display:grid;grid-template-columns:1fr 1fr;gap:10px}.l6-brs>div{background:#fff7e0;border-radius:14px;padding:12px 14px;font-size:18px;font-weight:700;line-height:1.4;display:flex;gap:10px;align-items:center}
+.l6-brs span{font-size:30px}
+.l6-r2{width:100%;border-collapse:separate;border-spacing:0 8px;margin-top:4px}.l6-r2 th{font-size:15px;color:var(--mut);text-align:right;padding:0 10px}
+.l6-r2 td{background:#fff;padding:12px 14px;font-size:16.5px;line-height:1.4;box-shadow:0 2px 0 var(--line)}.l6-r2 td:nth-child(2),.l6-r2 td:nth-child(4){background:none;box-shadow:none;color:#9aa3b8;font-weight:800;width:34px;text-align:center}
+.l6-r2 td:nth-child(1){font-weight:800;background:#fff7e0}.l6-r2 td:nth-child(3){background:#ece8ff;font-weight:700;white-space:nowrap}.l6-r2 td:nth-child(5){background:#e7f7ef}
+.l6-sts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+.l6-st{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 0 var(--line),0 10px 24px rgba(22,33,58,.08)}.l6-st .h{background:#1b2d55;color:#fff;font-weight:800;font-size:18px;padding:8px 12px}
+.l6-st .c{padding:8px 12px;font-size:17px;border-bottom:1px solid #eef1f8}.l6-st .c.pk{color:#4f33c9;font-weight:800;text-decoration:underline}.l6-st .c.fk{color:#c4472d;font-weight:800}
+.l6-sts .l6-st:nth-child(3){outline:3px dashed #e8960c}
+.l6-stx{display:flex;flex-direction:column;gap:8px;margin-top:12px}.l6-stx>div{background:#fff;border-radius:12px;padding:10px 14px;font-size:17px;line-height:1.45;box-shadow:0 2px 0 var(--line)}
+.l6-chg{display:grid;grid-template-columns:1fr 110px 1fr;gap:10px;align-items:stretch;margin-top:8px}.l6-chg .card{padding:14px 16px;font-size:17px;line-height:1.5}
+.l6-chg small{font-weight:800;color:var(--mut)}.l6-chg b{display:block;font-size:19px;margin:4px 0}.l6-chg .new{background:#e7f7ef}
+/* fill the slide on interactive slides (they skip the auto-fit) */
+.dz{min-height:235px}.dg-c{font-size:17px;padding:8px 12px}.dg-pool{min-height:70px;padding:12px}.dz-h{font-size:19px;padding:10px 12px}
+#s-dg-words .dz{min-height:215px}#s-dg-words .dz-h .mt td{width:42px;height:24px}#s-dg-words .dg-c{font-size:19px;padding:10px 16px}
+#s-dg-rules .dz{min-height:250px}#s-dg-rules .dg-c{font-size:15.5px}
+.l6-rlab{gap:18px}.rl-in{gap:12px;padding:18px}.rl-in>b,.rl-eng>b{font-size:20px}.rl-in label{font-size:17px}.rl-in input[type=number],.rl-in select{font-size:20px;padding:8px 12px}
+.rl-eng{padding:18px}.rl-rules li{font-size:18px;padding:11px 12px}.l6-rlab .l6-phone{width:270px;min-height:330px}.ph-sum{font-size:19px}.ph-ok,.ph-err{font-size:19px;padding:14px}
+.l6-dlab .l6-tb{font-size:18px}.l6-dlab .l6-tb td{padding:9px 12px}.l6-dlab .l6-phone{min-height:330px}.l6-pt{font-size:18px;padding:14px 16px}
+.s3-tabs button{font-size:19px;padding:12px 18px}.s3-row{padding:22px 22px;grid-template-columns:180px 1fr}.s3-row b{font-size:23px}.s3-row span{font-size:22px}
+.l6-clab .card{min-height:330px}.cl-form{gap:12px;padding:18px}.cl-form>b,.cl-res>b,.cl-ref>b{font-size:20px}.cl-form label{font-size:17px}.cl-form input{font-size:22px;padding:9px 12px}
+.cl-res{min-height:330px}.cl-out p{font-size:18px;padding:10px 12px}.cl-out small{font-size:15.5px}.cl-v{font-size:21px;padding:14px}.cl-ref{font-size:18px;line-height:1.8}
+#s-bugs .gcard{min-height:230px}#s-bugs .gcard .nm{font-size:27px!important}#s-bugs .gamecat button{padding:18px 8px;font-size:19px}
+.l6-hook{gap:50px}.l6-hook .l6-phone{width:300px}.l6-opts{font-size:21px}
 </style>
 </head>
 <body>
@@ -1954,176 +2062,98 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   </div>
 </section>
 
-<section class="slide" id="r6-l5" data-title="תזכורת: שיעור 5">
-  <div class="kick">תזכורת · שיעור 5</div>
-  <h2>מה למדנו בשיעור 5, בשקף אחד</h2>
-  <div class="l5-sum8">
-    <div class="card st l5-sc" style="border-top:6px solid #e8960c"><b>🧰 מה יש בתוכנת מדף</b><p>רכש, חשבוניות, שרשרת אספקה, נכסים והוצאות.</p></div>
-    <div class="card st l5-sc" style="border-top:6px solid #e8960c"><b>📊 מה רואה המנהל</b><p>מחוללי עלות, עיכובים ותחומי אחריות. הרשאות לפי תפקיד ודרג.</p></div>
-    <div class="card st l5-sc" style="border-top:6px solid #ff6a4d"><b>❓ לפני היישום</b><p>מהם התהליכים, מה מאפיין אותם, כיצד זורם המידע, וכיצד לשפר.</p></div>
-    <div class="card st l5-sc" style="border-top:6px solid #ff6a4d"><b>🧱 ארבעה אתגרים</b><p>מערכת מורכבת, עלויות הקמה, עלויות אפיון והטמעה, וניהול שינוי.</p></div>
-    <div class="card st l5-sc" style="border-top:6px solid #ff6a4d"><b>📰 מהמקרים</b><p>אינטגרציה מעבירה גם טעות. מועד העלייה לאוויר חשוב. ניהול שינוי מתחילת הדרך.</p></div>
-    <div class="card st l5-sc" style="border-top:6px solid #ff6a4d"><b>🧑‍🤝‍🧑 ניהול שינוי</b><p>הסברה, הדרכה, שיתוף ותמיכה. אותה תוכנה, תוצאה אחרת.</p></div>
-    <div class="card st l5-sc" style="border-top:6px solid #3f6fe0"><b>🏷️ ספקיות</b><p>SAP ו-Oracle: ERP. Salesforce: CRM.</p></div>
-    <div class="card st l5-sc" style="border-top:6px solid #3f6fe0"><b>☁️ היכן מותקנת</b><p>במחשבי הארגון, בענן, או בשילוב.</p></div>
+<section class="slide" id="e6-sofar" data-title="מה למדנו עד כה">
+  <div class="kick">פתיחה · מה למדנו עד כה</div>
+  <h2>חמישה שיעורים, תרשים אחד: מה למדנו עד כה</h2>
+  <div class="l6-fc">
+    <div class="fc-col st c1" style="grid-column:1"><small>שיעור 1</small><b>📚 סוגי מערכות מידע</b>
+      <div class="fc-fun"><span style="--w:100%"><span class="term" data-t="tps">TPS</span>: רושמת כל עסקה</span><span style="--w:82%"><span class="term" data-t="mis">MIS</span>: דוחות למנהלים</span><span style="--w:64%"><span class="term" data-t="ess">ESS</span>: החלטות להנהלה</span></div>
+      <p>מהנתון הבודד, דרך הדוח, ועד ההחלטה.</p></div>
+    <div class="fc-arr st" style="grid-column:2">⟵</div>
+    <div class="fc-col st c2" style="grid-column:3"><small>שיעורים 2 ו-3</small><b>🗂️ CRM: הלקוח במרכז</b><ul><li>תיק לקוח של 360 מעלות</li><li>שלוש זרועות: שירות, ניתוח, אוטומציה</li><li>לידים, קמפיינים ונאמנות</li></ul></div>
+    <div class="fc-arr st" style="grid-column:4">⟵</div>
+    <div class="fc-col st c3" style="grid-column:5"><small>שיעורים 4 ו-5</small><b>🏭 ERP: כל הארגון</b><ul><li>אינטגרציה של מידע</li><li>חמש יכולות בסיסיות</li><li>הטמעה: אפיון וניהול שינוי</li></ul></div>
+    <div class="fc-bridge st" style="grid-column:3/6">🔗 <b>CRM ו-ERP:</b> מודול בתוך ERP, או ממשק בין שתי מערכות. בשתיהן: מידע מרוכז, ואוטומציה של חלק מהתהליכים.</div>
+    <div class="fc-arr st" style="grid-column:6">⟵</div>
+    <div class="fc-col st c4" style="grid-column:7"><small>היום</small><b>❓</b><p>מה יש <b>מתחת</b> לכל המערכות האלה?</p></div>
   </div>
-  <div class="card st" style="margin-top:12px;font-size:18.5px;line-height:1.5;background:var(--navy2);color:#fff">➜ <b>היום:</b> משלימים את ההשוואה בין CRM ל-ERP, ואז פותחים נושא חדש: מה מתרחש ״מאחורי המסך״ של כל מערכת שראינו.</div>
+  <div class="card st fc-line">👀 <b>המשותף לכל מה שלמדנו:</b> הסתכלנו על המערכות <b>מבחוץ</b>, כמו משתמשים ומנהלים: מה כל מערכת עושה בשביל הארגון.</div>
+</section>
+
+<section class="slide" id="e6-shift" data-title="נושא חדש: פותחים את מכסה המנוע">
+  <div class="kick">פתיחה · נושא חדש</div>
+  <h2>עכשיו: פותחים את מכסה המנוע</h2>
+  <div class="l6-car">
+    <div class="card st"><i>🚗</i><b>עד היום: נהגנו ברכב</b><p>למדנו מה כל מערכת עושה: מה רואה נציג השירות, מה רואה הקניינית, ומה רואה המנהל.</p></div>
+    <div class="card st"><i>🔧</i><b>מהיום: מכסה המנוע פתוח</b><p>ממה מערכת מידע בנויה, וכיצד היא פועלת מבפנים, כתהליך.</p></div>
+  </div>
+  <div class="l6-ladder">
+    <div class="st done"><span>1</span><b>מה המערכת עושה</b><small>✓ שיעורים 1 עד 5</small></div>
+    <div class="st now"><span>2</span><b>ממה המערכת בנויה</b><small>⟵ היום: מערכת מידע כתהליך, ושלוש השכבות</small></div>
+    <div class="st next"><span>3</span><b>כיצד שומרים בה נתונים</b><small>⟵ אחר כך: טבלאות, מפתחות, ERD וחוקים עסקיים</small></div>
+  </div>
+  <div class="card ez-bot st">🎓 <b>למה זה חשוב לכם?</b> מנתחת מערכות, מיישם ERP או מפתחת צריכים לדעת לא רק מה המערכת עושה, אלא גם ממה היא בנויה. בלי ידע מוקדם: מתחילים ממסעדה ומפיצה.</div>
 </section>
 
 <section class="slide" id="s-route" data-title="מסלול השיעור">
   <div class="kick">מסלול השיעור</div>
-  <h2>ארבעה חלקים: השלמה אחת, ונושא חדש בשלושה צעדים</h2>
-  <div class="route" style="grid-template-columns:repeat(4,1fr)">
-    <button class="rcard" data-go="p6-1"><div class="n">1</div><b>השלמת ERP: מול CRM</b><span>ההשוואה, הערך המוסף של כל מערכת, CRM כמודול, ועסקה שעוברת בממשק</span></button>
-    <button class="rcard" data-go="p6-2"><div class="n">2</div><b>שלוש השכבות</b><span>מסעדה אחת ושלוש תחנות. מה מתרחש כשלוחצים ״הזמן״, ומדוע מפרידים לשכבות</span></button>
-    <button class="rcard" data-go="p6-3"><div class="n">3</div><b>בסיס נתונים</b><span>מגיליון אחד לטבלאות. טבלה, רשומה, שדה, מפתח ראשי ומפתח זר</span></button>
-    <button class="rcard" data-go="p6-4"><div class="n">4</div><b>ERD: ציור של הנתונים</b><span>ישות, תכונה וקשר. אחד לאחד, אחד לרבים, רבים לרבים, ומהציור לטבלאות</span></button>
+  <h2>שלושה חלקים, מהשכבה העליונה אל התחתונה</h2>
+  <div class="route" style="grid-template-columns:repeat(3,1fr)">
+    <button class="rcard" data-go="p6-1"><div class="n">1</div><b>מערכת מידע מבפנים</b><span>קלט, עיבוד, אחסון ופלט. מסעדה, ושלוש שכבות: תצוגה, לוגיקה ונתונים. מסכים, מעבדות, גרירות ותקלות לפתרון</span></button>
+    <button class="rcard" data-go="p6-2"><div class="n">2</div><b>בסיס נתונים <small class="l5-rt">לאט</small></b><span>מגיליון אחד לטבלאות מקושרות. טבלה, רשומה, שדה וערך. מפתח ראשי ומפתח זר</span></button>
+    <button class="rcard" data-go="p6-3"><div class="n">3</div><b>ERD וחוקים עסקיים <small class="l5-rt">לאט</small></b><span>ישות, תכונה וקשר. חוק עסקי, ריבוי, ואילוץ בבסיס הנתונים. מהציור לטבלאות</span></button>
   </div>
-  <div class="card" style="margin-top:20px;font-size:19px;line-height:1.55"><b>שאלת המפתח:</b> מה מתרחש מאחורי המסך של מערכת מידע, והיכן נשמרים כל הנתונים שראינו ב-CRM וב-ERP?<div class="hint" style="font-size:16px;margin-top:6px">חלקים 2 עד 4 אינם דורשים ידע מוקדם. כל מושג נפתח בדוגמה מחיי היום יום, ורק אחריה ההגדרה.</div></div>
+  <div class="card" style="margin-top:20px;font-size:19px;line-height:1.55"><b>שאלת המפתח:</b> מה מתרחש בתוך מערכת מידע, מהרגע שלוחצים על כפתור ועד שמתקבלת תשובה, והיכן נשמר כל מה שהזנו?<div class="hint" style="font-size:16px;margin-top:6px">מתקדמים לאט, לפי הקצב של הכיתה. מה שלא נספיק היום, ימשיך בשיעור הבא.</div></div>
 </section>
 
-<section class="slide dark pd" id="p6-1" data-title="פתיחת חלק 1: השלמת ERP: מול CRM" style="--pc:#3f6fe0">
+<section class="slide dark pd" id="p6-1" data-title="פתיחת חלק 1: מערכת מידע מבפנים" style="--pc:#6d4df2">
   <div class="pd-num">1</div>
   <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 6 · חלק 1 מתוך 4</div>
-    <h1 class="pd-h">השלמת ERP: מול CRM</h1>
-    <p class="pd-q"><b>שאלת החלק:</b> במה שונות CRM ו-ERP, מה כל אחת מוסיפה, ומדוע צריך להבחין ביניהן?</p><p class="pd-prev">בשיעורים 4 ו-5 למדנו מה ERP, מה היא יודעת לעשות ומדוע הטמעתה קשה. עכשיו: מולה, CRM.</p>
+    <div class="kick" style="color:#ffb199">שיעור 6 · חלק 1 מתוך 3</div>
+    <h1 class="pd-h">מערכת מידע מבפנים</h1>
+    <p class="pd-q"><b>שאלת החלק:</b> מה מתרחש בתוך מערכת מידע, מהרגע שלוחצים על כפתור ועד שמתקבלת תשובה?</p><p class="pd-prev">נושא חדש, בלי ידע מוקדם.</p>
     <div class="pd-cols">
-      <div class="pd-box"><b>מה נלמד בחלק הזה</b><ul><li>ההשוואה בין שתי מערכות הליבה</li><li>הערך המוסף של כל מערכת, ומדוע ההבחנה חשובה</li><li>CRM כמודול בתוך ERP</li><li>הדמיה: עסקה שעוברת בממשק</li></ul></div>
-      <div class="pd-box" style="flex:.7"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="crm">CRM</span><span class="term" data-t="erp">ERP</span><span class="term" data-t="module">מודול</span><span class="term" data-t="iface">ממשק</span><span class="term" data-t="integ">אינטגרציה של מידע</span></div></div>
+      <div class="pd-box"><b>מה נלמד בחלק הזה</b><ul><li>מערכת מידע כתהליך: קלט, עיבוד, אחסון, פלט</li><li>מסעדה אחת, שלוש תחנות</li><li>שלוש השכבות, אחת אחרי השנייה, עם מסכים ומעבדות</li><li>תרגול: גרירות, תקלות לפתרון, ומערכות שאתם מכירים</li></ul></div>
+      <div class="pd-box" style="flex:.7"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="ipo">קלט, עיבוד, אחסון, פלט</span><span class="term" data-t="tier3">שלוש השכבות</span><span class="term" data-t="pres">תצוגה</span><span class="term" data-t="logic">לוגיקה עסקית</span><span class="term" data-t="dlayer">נתונים</span></div></div>
     </div>
   </div>
-  <div class="pd-rail"><div class="pd-st cur"><i>1</i><span>השלמת ERP: מול CRM</span></div><div class="pd-st "><i>2</i><span>שלוש השכבות</span></div><div class="pd-st "><i>3</i><span>בסיס נתונים</span></div><div class="pd-st "><i>4</i><span>ERD: ציור של הנתונים</span></div></div>
+  <div class="pd-rail"><div class="pd-st cur"><i>1</i><span>מערכת מידע מבפנים</span></div><div class="pd-st "><i>2</i><span>בסיס נתונים: טבלאות ומפתחות</span></div><div class="pd-st "><i>3</i><span>ERD וחוקים עסקיים</span></div></div>
 </section>
 
-<section class="slide" id="e-cmp" data-title="הסבר: CRM מול ERP">
-  <div class="kick">חלק 1 · השלמת ERP · השוואה</div>
-  <h2>CRM מול ERP: שתי מערכות ליבה, שני תחומים</h2>
-  <table class="l2-tbl l2-cmp">
-    <tr><th></th><th>CRM</th><th>ERP</th></tr>
-    <tr class="st"><td><b>השם המלא</b></td><td>ניהול קשרי לקוחות</td><td>תכנון משאבי הארגון</td></tr>
-    <tr class="st"><td><b>מה במרכז</b></td><td>הלקוח: תיק של 360 מעלות</td><td>התהליך הארגוני כולו, במערכת אחת</td></tr>
-    <tr class="st"><td><b>הרעיון המרכזי</b></td><td>ריכוז המידע על הלקוח, והפקת ערך ממנו</td><td>אינטגרציה של מידע בין התהליכים העסקיים</td></tr>
-    <tr class="st"><td><b>אוטומציה</b></td><td>כן, חלק מהתהליכים</td><td>כן, חלק מהתהליכים (מיכון)</td></tr>
-    <tr class="st"><td><b>דוגמה לספקית</b></td><td>Salesforce</td><td>SAP, Oracle</td></tr>
-    <tr class="st"><td><b>סימן בבחינה</b></td><td>״המידע על הלקוחות״, ״ערוצי התקשרות״, ״לידים״</td><td>״כל התהליך הארגוני״, ״מלאי, שכר, תקציב״, ״שילוב בין תהליכים״</td></tr>
-  </table>
-  <div class="card ez-bot st">🔗 <b>וכיצד הן מתחברות:</b> איש המכירות סוגר עסקה ב-CRM. ההזמנה עוברת ל-ERP, ושם היא הופכת למלאי, לייצור, למשלוח ולחשבונית. חיבור בין שתי מערכות נקרא ממשק. <b>ובשקף הבא:</b> מה כל אחת מוסיפה לארגון, ומדוע צריך להבחין ביניהן?</div>
-</section>
-
-<section class="slide" id="e6-value" data-title="הסבר: הערך המוסף">
-  <div class="kick">חלק 1 · השלמת ERP · הערך המוסף</div>
-  <h2>הערך המוסף: מה כל מערכת נותנת לארגון, ומדוע להבחין ביניהן</h2>
-  <div class="l6-val">
-    <div class="card st l6-vc crm"><i>🗂️</i><b>מה CRM מוסיפה</b><ul><li>היכרות עם הלקוח: תיק של 360 מעלות</li><li>זיהוי צורכי הלקוחות, ומדידת שביעות הרצון והנאמנות</li><li>טירגוט: הצעה מתאימה לקהל יעד מתאים</li><li>אוטומציה של המכירה, השירות והקמפיינים</li></ul><div class="l6-q">❓ ״מי הלקוח, ומה הוא צריך?״</div></div>
-    <div class="card st l6-vc erp"><i>🏭</i><b>מה ERP מוסיפה</b><ul><li>תהליך ארגוני אחד, במערכת אחת</li><li>אינטגרציה של מידע: הזנה אחת, כל המחלקות</li><li>שליטה במלאים, בשקיפות ובזמן אמת</li><li>תחומי אחריות ברורים, ופחות טעויות</li></ul><div class="l6-q">❓ ״מה מתרחש בתוך הארגון?״</div></div>
-    <div class="card st l6-why"><b>💎 ולמה צריך להבחין ביניהן?</b>
-      <p><b>1. כדי לבחור נכון.</b> מוקד שירות זקוק ל-CRM. מפעל זקוק ל-ERP. בחירה שגויה עולה מיליונים.</p>
-      <p><b>2. כדי לענות נכון בבחינה.</b> המלכודת הנפוצה: הגדרה של מערכת אחת, שמוצמדת לשנייה.</p>
-      <p><b>3. כדי לעבוד נכון.</b> בעבודה תשאלו: ״באיזו מערכת נמצא הנתון הזה?״</p></div>
+<section class="slide" id="e6-hook" data-title="שאלה פותחת: היכן נשמרת ההזמנה?">
+  <div class="kick">חלק 1 · שאלה פותחת</div>
+  <h2>לחצתם ״הזמן״ באפליקציה. היכן נשמרה ההזמנה?</h2>
+  <div class="l6-hook">
+    <div class="l6-phone st"><div class="ph-top">🍕 פיצה גפן</div><div class="ph-it">פיצה זוגית · 62 ש״ח</div><div class="ph-it">תוספת זיתים · 6 ש״ח</div><div class="ph-it">משלוח · 12 ש״ח</div><div class="ph-tot">סה״כ: 80 ש״ח</div><div class="ph-btn">הזמן</div></div>
+    <div class="l6-opts st"><b>💬 כתבו בצ׳אט אות אחת:</b>
+      <p><i>א</i>בטלפון שלכם</p><p><i>ב</i>באפליקציה עצמה</p><p><i>ג</i>במחשבים של חברת המשלוחים</p><p><i>ד</i>אצל השליח</p></div>
   </div>
-  <div class="card ez-bot st">🔗 <b>ובשקף הבא:</b> האם אלה תמיד שתי מערכות נפרדות?</div>
+  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> מה התשובה? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>ג.</b> ההזמנה נשמרת בבסיס נתונים, במחשבים (שרתים) של החברה. האפליקציה בטלפון היא רק ״חלון״. לכן אפשר למחוק את האפליקציה, להתקין אותה מחדש, ולראות את כל ההזמנות הקודמות. היום נבין מה נמצא בין החלון לבין בסיס הנתונים.</div></div>
 </section>
 
-<section class="slide" id="e-crm-in-erp" data-title="הסבר: CRM כמודול בתוך ERP">
-  <div class="kick">חלק 1 · השלמת ERP · הערה חשובה</div>
-  <h2>אם ERP יכולה לכלול גם CRM, מדוע למדנו CRM בנפרד?</h2>
-  <p class="sub st" style="font-size:18px">ראינו שמערכת ERP בנויה ממודולים, ושהארגון בוחר אילו מהם להפעיל. אחד המודולים האפשריים הוא <b>מודול לניהול קשרי לקוחות</b>. כלומר, ERP יכולה להקיף גם את התחום של CRM.</p>
-  <div class="row" style="margin-top:10px;gap:14px;align-items:stretch">
-    <div class="card st" style="flex:1;border-top:6px solid #6d4df2"><div style="font-size:40px;line-height:1.1">☎️</div><b style="font-size:20px">חברת שירות: מוקד ״קו פתוח״</b><p style="font-size:17px;line-height:1.5;margin-top:6px">כל העיסוק של החברה הוא שירות ללקוחות: פניות, תלונות ומעקב אחרי הטיפול. אין לה מחסן, קו ייצור או רכש של חומרי גלם.</p><div class="inc-v" style="background:#ece8ff;color:#4f33c9">✓ CRM מספקת את כל צרכיה. מערכת ERP שלמה, על מורכבותה, אינה נדרשת.</div></div>
-    <div class="card st" style="flex:1.25;border-top:6px solid var(--asset)"><div style="font-size:40px;line-height:1.1">🏭</div><b style="font-size:20px">מפעל ״אלון״</b><p style="font-size:17px;line-height:1.5;margin-top:6px">המפעל נדרש לנהל מלאי. אלא שמלאי אינו פועל בחלל ריק: הוא חלק משרשרת לוגיסטית ותהליכית רחבה יותר.</p><div class="inc-ch"><span>🧾 הזמנה</span><i>←</i><span class="hl">📦 מלאי</span><i>←</i><span>🛒 רכש</span><i>←</i><span>⚙️ ייצור</span><i>←</i><span>🚚 משלוח</span><i>←</i><span>💰 חשבונית</span></div><div class="inc-v" style="background:#dff5f1;color:#087469">✓ נדרשת מערכת ERP שלמה. היא יכולה לכלול גם מודול CRM.</div></div>
+<section class="slide" id="e6-ipo" data-title="הסבר: מערכת מידע כתהליך">
+  <div class="kick">חלק 1 · הסבר</div>
+  <h2>כל מערכת מידע היא תהליך בארבעה שלבים</h2>
+  <div class="l6-ipo">
+    <div class="card st l6-ipo-c" style="--c:#6d4df2"><i>📥</i><b>קלט</b><small><span class="ltr">Input</span></small><p>הנתונים שנכנסים למערכת.</p><div class="eg">🍕 בוחרים פיצה ומקלידים כתובת.</div></div><div class="l6-arr st">⟵</div>
+    <div class="card st l6-ipo-c" style="--c:#e8960c"><i>⚙️</i><b>עיבוד</b><small><span class="ltr">Processing</span></small><p>חישובים, בדיקות והחלטות, לפי כללים.</p><div class="eg">🍕 המחיר מחושב, והכתובת נבדקת.</div></div><div class="l6-arr st">⟵</div>
+    <div class="card st l6-ipo-c" style="--c:#0f9d90"><i>🗄️</i><b>אחסון</b><small><span class="ltr">Storage</span></small><p>שמירת הנתונים לאורך זמן.</p><div class="eg">🍕 ההזמנה נשמרת ברשימת ההזמנות.</div></div><div class="l6-arr st">⟵</div>
+    <div class="card st l6-ipo-c" style="--c:#3f6fe0"><i>📤</i><b>פלט</b><small><span class="ltr">Output</span></small><p>המידע שהמערכת מוציאה למשתמש.</p><div class="eg">🍕 מתקבלת הודעה: ״ההזמנה התקבלה״.</div></div>
   </div>
-  <div class="card st" style="margin-top:10px;font-size:18px;line-height:1.5;background:#fff7e0">📏 <b>הכלל:</b> יש ארגונים שמפעילים CRM בלבד, ללא ERP, ולכן CRM נלמד כנושא נפרד. לעומת זאת, ארגון שדרישותיו חורגות מניהול קשרי הלקוחות יפעיל בדרך כלל מערכת ERP שלמה, שיכולה לכלול גם CRM.</div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> מדוע לא נהוג להפעיל מודול מלאי בלבד, כפי שמפעילים CRM בלבד? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>משום שניהול מלאי תלוי בתהליכים אחרים:</b> הזמנות, רכש, ייצור וכספים. ללא אינטגרציה של מידע עמם, המספר שבמחסן אינו משרת את הארגון. שירות ללקוחות, לעומת זאת, יכול להיות תחום העיסוק כולו.</div></div>
+  <div class="card st" style="margin-top:12px;font-size:18px;line-height:1.5">🔁 <b>גם ב-CRM:</b> לקוח פונה (קלט), המערכת מסמנת אותו כליד חם (עיבוד), הפנייה נרשמת בתיק הלקוח (אחסון), והנציג מקבל תזכורת (פלט).</div>
+  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> בכספומט, מה הקלט ומה הפלט? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>קלט:</b> הכרטיס, הקוד והסכום שבחרתם. <b>פלט:</b> השטרות, הקבלה, והיתרה על המסך. באמצע: בדיקה שיש יתרה (עיבוד), ועדכון החשבון (אחסון).</div></div>
 </section>
 
-<section class="slide" id="sim-10" data-title="הדמיה: עסקה עוברת בממשק">
-  <div class="kick">חלק 1 · השלמת ERP · מבט מבפנים</div>
-  <h2>ממשק: עסקה שנסגרה ב-CRM ממשיכה ב-ERP</h2>
-  <div class="sim"><div class="sim-host"></div><ol class="sim-cap"></ol></div>
-</section>
-
-<section class="slide" id="x-int" data-title="סיכום אינטגרטיבי: CRM ו-ERP">
-  <div class="kick">📌 סיכום אינטגרטיבי · CRM ו-ERP</div>
-  <h2>CRM ו-ERP בתמונה אחת: מי צריך מה, ומדוע</h2>
-  <div class="card st" style="margin-top:8px;font-size:19px;line-height:1.45;text-align:center;background:var(--navy2);color:#fff">❓ <b>השאלה שהארגון שואל:</b> אילו תהליכים עליי לנהל?</div>
-  <div class="row" style="margin-top:10px;gap:14px;align-items:stretch">
-    <div class="card st" style="flex:1;border-top:6px solid #6d4df2"><div class="int-q">״רק את הקשר עם הלקוחות״</div><b style="font-size:21px;color:#4f33c9">⟵ CRM בלבד</b><p style="font-size:16.5px;line-height:1.5;margin-top:6px"><b>במרכז:</b> הלקוח, בתיק של 360 מעלות.<br><b>דוגמה:</b> מוקד שירות, שכל עיסוקו הוא הקשר עם הלקוחות.<br><b>ספקית שנלמדה:</b> Salesforce.</p></div>
-    <div class="card st" style="flex:1;border-top:6px solid var(--asset)"><div class="int-q">״גם מלאי, ייצור, כספים ושכר״</div><b style="font-size:21px;color:#087469">⟵ ERP שלמה, שיכולה לכלול גם מודול CRM</b><p style="font-size:16.5px;line-height:1.5;margin-top:6px"><b>במרכז:</b> התהליך הארגוני כולו, במערכת אחת.<br><b>הרכיב החיוני ביותר:</b> אינטגרציה של מידע.<br><b>ספקיות שנלמדו:</b> SAP ו-Oracle.</p></div>
-  </div>
-  <div class="row" style="margin-top:10px;gap:10px;align-items:stretch">
-    <div class="card st" style="flex:1;font-size:16px;line-height:1.45"><b>🔗 המשותף 1: מידע מרוכז</b><br>ב-CRM: כל המידע על הלקוח, מכל ערוצי ההתקשרות. ב-ERP: המידע של כל התהליכים העסקיים.</div>
-    <div class="card st" style="flex:1;font-size:16px;line-height:1.45"><b>🤖 המשותף 2: אוטומציה</b><br>בשתיהן: חלק מהתהליכים, לפי שיקול דעת ההנהלה. ב-ERP היא נקראת גם מיכון.</div>
-    <div class="card st" style="flex:1;font-size:16px;line-height:1.45"><b>🧑‍🤝‍🧑 המשותף 3: התוכנה לבדה אינה מספיקה</b><br>ב-CRM: נהלים ו-DNA ארגוני. ב-ERP: אפיון וניהול שינוי.</div>
-  </div>
-  <div class="card ez-bot st">🧠 <b>משפט אחד לזכור:</b> כל מערכת ERP יכולה לכלול CRM, אך לא כל ארגון שמפעיל CRM זקוק ל-ERP.</div>
-</section>
-
-<section class="slide" id="s-prac-int" data-title="תרגול עצמי: CRM בתוך ERP">
-  <div class="kick">חלק 1 · השלמת ERP · תרגול עצמי</div>
-  <h2>שש שאלות על היחס בין CRM ל-ERP, עם משוב לכל אפשרות</h2>
-  <div class="qz" id="qi"></div>
-</section>
-
-<section class="slide" id="s-cve" data-title="משחק: CRM, ERP או שתיהן?">
-  <div class="kick">חלק 1 · השלמת ERP · משחק</div>
-  <h2>CRM, ERP, או שתיהן? 12 מאפיינים</h2>
-  <div class="row" style="margin-top:12px;gap:22px;align-items:flex-start">
-    <div style="flex:1.3">
-      <div class="gcard" style="min-height:150px"><div class="nm" style="font-size:23px;line-height:1.4"></div></div>
-      <div class="gamecat l2-cat"></div>
-      <div class="fb"></div>
-    </div>
-    <div style="flex:.7" class="col">
-      <div class="stats"><div class="stat"><b class="cn">1/12</b><span>מאפיין</span></div><div class="stat"><b class="cok">0</b><span>נכונות</span></div><div class="stat"><b class="cst2">0</b><span>רצף</span></div></div>
-      <div class="card" style="font-size:16.5px;line-height:1.5"><b>שאלו:</b><br>עוסק בלקוחות? ⟵ CRM<br>עוסק בתהליכים פנימיים בין מחלקות? ⟵ ERP<br>נכון לשתי המערכות? ⟵ שתיהן</div>
-      <div class="row" style="gap:8px"><button class="btn cnext">הבא ←</button><button class="btn ghost cre">↺ מהתחלה</button></div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" id="e-traps-erp" data-title="מלכודות ERP בבחינה">
-  <div class="kick">חלק 1 · השלמת ERP · הסבר</div>
-  <h2>שש מלכודות ERP שחוזרות בבחינה</h2>
-  <div class="l2-traps" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px">
-    <div class="card st" style="font-size:17px;line-height:1.5"><b>1. החלפת שמות.</b> ״CRM מקיפה את כל התהליך הארגוני, כולל שכר ומלאי.״<br>✓ זו ההגדרה של ERP.</div>
-    <div class="card st" style="font-size:17px;line-height:1.5"><b>2. ספקיות.</b> ״Salesforce היא ספקית מובילה של ERP.״<br>✓ Salesforce היא CRM. ב-ERP: SAP ו-Oracle.</div>
-    <div class="card st" style="font-size:17px;line-height:1.5"><b>3. היפוך.</b> ״ERP אינה מאפשרת אוטומציה.״<br>✓ מאפשרת, ונקראת גם מיכון.</div>
-    <div class="card st" style="font-size:17px;line-height:1.5"><b>4. הרכיב החיוני.</b> ״הרכיב החיוני ביותר הוא האוטומציה.״<br>✓ הרכיב החיוני ביותר הוא אינטגרציה של מידע.</div>
-    <div class="card st" style="font-size:17px;line-height:1.5"><b>5. אתגר שהומצא.</b> ״האתגר הוא מחשבים חזקים לכל עובד.״<br>✓ האתגר ארגוני ותהליכי.</div>
-    <div class="card st" style="font-size:17px;line-height:1.5"><b>6. ״מבטיחה״ ו״פשוט״.</b> ״ההטמעה פשוטה״, ״המערכת מבטיחה חיסכון״.<br>✓ ההטמעה מורכבת, והמערכת יכולה להקטין עלויות.</div>
-  </div>
-</section>
-
-<section class="slide xs" id="x6-1" data-title="סיכום חלק 1: השלמת ERP: מול CRM" style="--pc:#3f6fe0">
-  <div class="kick">📌 סיכום חלק 1 · השלמת ERP: מול CRM</div>
-  <h2>מה לקחת מחלק 1</h2>
-  <div class="xs-grid">
-    <ol class="xs-pts"><li style="--i:0"><div><b>CRM:</b> הלקוח, בתיק של 360 מעלות. <b>ERP:</b> התהליך הארגוני כולו, במערכת אחת.</div></li><li style="--i:1"><div><b>הערך המוסף:</b> CRM עונה ״מי הלקוח ומה הוא צריך״. ERP עונה ״מה מתרחש בתוך הארגון״.</div></li><li style="--i:2"><div><b>מדוע להבחין:</b> כדי לבחור את המערכת המתאימה, לענות נכון בבחינה, ולדעת היכן נמצא כל נתון.</div></li><li style="--i:3"><div><b>CRM כמודול:</b> ERP יכולה לכלול מודול CRM. אם המערכות נפרדות, ממשק מחבר ביניהן.</div></li></ol>
-    <div class="xs-side">
-      <div class="card xs-terms"><b>המושגים של החלק</b><div class="xs-tl"><span class="term" data-t="crm">CRM</span><span class="term" data-t="erp">ERP</span><span class="term" data-t="module">מודול</span><span class="term" data-t="iface">ממשק</span></div></div>
-      <div class="card xs-chk"><b>✔ בדקו את עצמכם</b><p class="xs-st">״כאשר CRM ו-ERP הן מערכות של שני ספקים שונים, אי אפשר להעביר ביניהן נתונים.״</p><p class="hint" style="font-size:15px;margin:6px 0 8px">כתבו בצ׳אט: נכון או לא נכון?</p><button class="btn xs-rev">🔍 חשיפת התשובה</button><div class="xs-ans"><b>לא נכון.</b> ממשק מחבר בין שתי מערכות נפרדות, ומעביר ביניהן נתונים באופן אוטומטי.</div></div>
-    </div>
-  </div>
-  <div class="xs-next">➜ בחלק הבא, נושא חדש: מה מתרחש מאחורי המסך של כל מערכת כזו?</div>
-</section>
-
-<section class="slide dark pd" id="p6-2" data-title="פתיחת חלק 2: שלוש השכבות" style="--pc:#6d4df2">
-  <div class="pd-num">2</div>
-  <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 6 · חלק 2 מתוך 4</div>
-    <h1 class="pd-h">שלוש השכבות</h1>
-    <p class="pd-q"><b>שאלת החלק:</b> מה מתרחש מאחורי המסך, כשלוחצים על כפתור במערכת מידע?</p><p class="pd-prev">נושא חדש, ולא נדרש ידע מוקדם. מתחילים במסעדה.</p>
-    <div class="pd-cols">
-      <div class="pd-box"><b>מה נלמד בחלק הזה</b><ul><li>מסעדה אחת, שלוש תחנות</li><li>שלוש השכבות: תצוגה, לוגיקה ונתונים</li><li>מה מתרחש כשלוחצים ״הזמן״</li><li>מדוע מפרידים לשכבות, והמסך של רינה</li></ul></div>
-      <div class="pd-box" style="flex:.7"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="tier3">שלוש השכבות</span><span class="term" data-t="pres">שכבת התצוגה</span><span class="term" data-t="logic">שכבת הלוגיקה העסקית</span><span class="term" data-t="dlayer">שכבת הנתונים</span></div></div>
-    </div>
-  </div>
-  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>השלמת ERP: מול CRM</span></div><div class="pd-st cur"><i>2</i><span>שלוש השכבות</span></div><div class="pd-st "><i>3</i><span>בסיס נתונים</span></div><div class="pd-st "><i>4</i><span>ERD: ציור של הנתונים</span></div></div>
+<section class="slide" id="s-dg-ipo" data-title="גרירה: קלט, עיבוד, אחסון או פלט">
+  <div class="kick">חלק 1 · תרגול בגרירה</div>
+  <h2>הזמנת פיצה: גררו כל פעולה לשלב שלה</h2>
+  <p class="sub st" style="font-size:18px">שמונה פעולות מאותה הזמנה. גררו כל כרטיס לשלב המתאים, ולחצו ״בדיקה״.</p>
+  <div class="dg st" id="dg-ipo"><div class="dg-pool"></div><div class="dg-zones"></div>
+    <div class="dg-bar"><button class="btn dg-check">✔ בדיקה</button><button class="btn ghost dg-reset">↺ ערבוב מחדש</button><span class="dg-msg"></span></div></div>
 </section>
 
 <section class="slide" id="e6-rest" data-title="דוגמה: מסעדה אחת, שלוש תחנות">
-  <div class="kick">חלק 2 · דוגמה מהחיים</div>
+  <div class="kick">חלק 1 · דוגמה מהחיים</div>
   <h2>לפני המחשב: מסעדה אחת, שלוש תחנות</h2>
   <p class="sub st" style="font-size:19px">הזמנתם פסטה במסעדה. מה התרחש מאחורי הקלעים?</p>
   <div class="l6-rest">
@@ -2137,9 +2167,72 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> מה היה מתרחש אילו כל מלצר היה נכנס בעצמו למקרר ומבשל? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">אי סדר: אין כללים אחידים לכל המנות, ואיש אינו יודע מה נשאר במקרר. ההפרדה בין התחנות שומרת על סדר.</div></div>
 </section>
 
+<section class="slide" id="s-dg-rest" data-title="גרירה: מי עושה מה במסעדה">
+  <div class="kick">חלק 1 · תרגול בגרירה</div>
+  <h2>במסעדה: גררו כל פעולה לתחנה שלה</h2>
+  <p class="sub st" style="font-size:18px">מלצר, מטבח או מזווה? גררו, ולחצו ״בדיקה״.</p>
+  <div class="dg st" id="dg-rest"><div class="dg-pool"></div><div class="dg-zones"></div>
+    <div class="dg-bar"><button class="btn dg-check">✔ בדיקה</button><button class="btn ghost dg-reset">↺ ערבוב מחדש</button><span class="dg-msg"></span></div></div>
+</section>
+
+<section class="slide" id="e6-map3" data-title="הסבר: מהמסעדה למערכת מידע">
+  <div class="kick">חלק 1 · מהמסעדה למערכת</div>
+  <h2>מהמסעדה אל מערכת המידע: שלוש תחנות, שלוש שכבות</h2>
+  <table class="l6-m3">
+    <tr><th>במסעדה</th><th></th><th>במערכת מידע</th><th>בתהליך</th></tr>
+    <tr class="st"><td>🧾 המלצר והתפריט</td><td>⟵</td><td class="l1">📱 <span class="term" data-t="pres">שכבת התצוגה</span></td><td>📥 קלט · 📤 פלט</td></tr>
+    <tr class="st"><td>👨‍🍳 המטבח</td><td>⟵</td><td class="l2">⚙️ <span class="term" data-t="logic">שכבת הלוגיקה העסקית</span></td><td>⚙️ עיבוד</td></tr>
+    <tr class="st"><td>🥫 המזווה</td><td>⟵</td><td class="l3">🗄️ <span class="term" data-t="dlayer">שכבת הנתונים</span></td><td>🗄️ אחסון</td></tr></table>
+  <div class="card st" style="margin-top:14px;font-size:19px;line-height:1.5;background:#ece8ff">📏 בשפה מקצועית: <span class="term" data-t="tier3">ארכיטקטורת שלוש שכבות</span> (<span class="ltr">Three-tier architecture</span>). בשקפים הבאים: כל שכבה בנפרד, עם מסך שאפשר לגעת בו.</div>
+</section>
+
+<section class="slide" id="e6-pres" data-title="שכבה 1: התצוגה">
+  <div class="kick">חלק 1 · שכבה 1 מתוך 3</div>
+  <h2>השכבה הראשונה: התצוגה, מה שרואים ולוחצים</h2>
+  <div class="l6-presw">
+    <div class="l6-phone big st"><div class="ph-top">🍕 פיצה גפן</div><div class="ph-in">כתובת: <u>הרצל 12, חיפה</u><em class="cl c1">שדה להקלדה</em></div><div class="ph-sel">גודל: <u>זוגית ▾</u><em class="cl c2">רשימה לבחירה</em></div><div class="ph-msg">ℹ️ משלוח חינם מ-100 ש״ח<em class="cl c3">הודעה</em></div><div class="ph-btn">הזמן<em class="cl c4">כפתור</em></div></div>
+    <div class="col" style="gap:10px">
+      <div class="card st l6-do"><b>✅ מה התצוגה עושה</b><p>מציגה מסכים, אוספת את מה שהמשתמש מזין (קלט), ומציגה את התשובה (פלט).</p></div>
+      <div class="card st l6-dont"><b>⛔ מה התצוגה אינה עושה</b><p>אינה מחשבת, אינה מחליטה, ואינה שומרת לאורך זמן. היא ״המלצר״.</p></div>
+      <div class="card st l6-many"><b>🪟 אותה מערכת, כמה תצוגות</b><p>📱 אפליקציה · 💻 אתר · 🖥️ קיוסק במסעדה · ☎️ נציגה במוקד. כולן מציגות את אותן הזמנות.</p></div>
+    </div>
+  </div>
+  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> כמה ״תצוגות״ שונות יש לבנק שלכם? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">אפליקציה, אתר, כספומט, מוקד טלפוני וסניף. חמש תצוגות, וכולן מציגות את אותו חשבון, משום שמאחוריהן אותה לוגיקה ואותם נתונים.</div></div>
+</section>
+
+<section class="slide" id="e6-logic" data-title="שכבה 2: הלוגיקה, מעבדה">
+  <div class="kick">חלק 1 · שכבה 2 מתוך 3 · מעבדה</div>
+  <h2>השכבה השנייה: הלוגיקה. שנו את הנתונים, והכללים יחליטו</h2>
+  <div class="l6-rlab st" id="rlab">
+    <div class="card rl-in"><b>🧪 נסו בעצמכם</b>
+      <label>סכום הסל (ש״ח)<input name="sum" type="number" value="72" min="0" step="1"></label>
+      <label class="ck"><input name="ret" type="checkbox"> לקוח חוזר</label>
+      <label>כתובת<select name="zone"><option value="in">בתוך אזור המשלוח</option><option value="out">מחוץ לאזור</option></select></label>
+      <label>שעה<select name="late"><option value="0">20:30</option><option value="1">23:15</option></select></label></div>
+    <div class="card rl-eng"><b>⚙️ שכבת הלוגיקה: הכללים של העסק</b><ul class="rl-rules"></ul></div>
+    <div class="rl-ph"><div class="l6-phone"><div class="ph-top">📱 התצוגה מציגה</div><div class="rl-phone"></div></div></div>
+  </div>
+  <div class="card ez-bot st">💬 <b>הציעו בצ׳אט:</b> 45 ש״ח? 120 ש״ח ולקוח חוזר? כתובת מחוץ לאזור? <b>שימו לב:</b> הטלפון אינו ״יודע״ את הכללים. הוא רק מציג את מה שהלוגיקה החליטה.</div>
+</section>
+
+<section class="slide" id="e6-data" data-title="שכבה 3: הנתונים, מעבדה">
+  <div class="kick">חלק 1 · שכבה 3 מתוך 3 · מעבדה</div>
+  <h2>השכבה השלישית: הנתונים. כל הזמנה הופכת לשורה, ונשארת</h2>
+  <div class="l6-dlab st" id="dlab">
+    <div class="l6-phone dl-app"><div class="ph-top">🍕 פיצה גפן</div><div class="ph-msg">לחצו כמה פעמים, ואז סגרו את האפליקציה.</div><button class="ph-btn dl-add">➕ הזמנה חדשה</button><button class="ph-btn2 dl-close">📴 סגירת האפליקציה</button></div>
+    <div class="dl-db"><div class="l6-tt">🗄️ בסיס הנתונים · טבלת ההזמנות · <span>רשומות: <b class="dl-n">2</b></span></div>
+      <table class="l6-tb"><thead><tr><th>מס׳ הזמנה</th><th>לקוח</th><th>מנה</th><th>מחיר</th></tr></thead><tbody></tbody></table></div>
+    <div class="col" style="gap:8px">
+      <div class="card l6-pt">💾 <b>נשמר לאורך זמן.</b> גם מחר, וגם בעוד שנה.</div>
+      <div class="card l6-pt">🪟 <b>כל המסכים קוראים מכאן:</b> האפליקציה, האתר ומוקד השירות.</div>
+      <div class="card l6-pt">📴 <b>סגרתם את האפליקציה?</b> הרשומות נשארות. הטלפון היה רק חלון.</div>
+    </div>
+  </div>
+</section>
+
 <section class="slide" id="e6-3t" data-title="הגדרה: שלוש השכבות">
-  <div class="kick">חלק 2 · הגדרה</div>
-  <h2>שלוש השכבות של כל מערכת מידע</h2>
+  <div class="kick">חלק 1 · סיכום ביניים</div>
+  <h2>סיכום ביניים: שלוש השכבות, זו מעל זו</h2>
   <p class="sub st" style="font-size:18px">אותו רעיון, באפליקציית משלוחי אוכל. בשפה מקצועית: <span class="term" data-t="tier3">ארכיטקטורת שלוש שכבות</span> (<span class="ltr">Three-tier architecture</span>).</p>
   <div class="l6-lys">
     <div class="card st l6-ly l1"><div class="ic">📱</div><div><b><span class="term" data-t="pres">שכבת התצוגה</span></b> <small><span class="ltr">Presentation</span></small><p>מה שהמשתמש רואה ולוחץ עליו: מסכים, כפתורים וטפסים.</p><div class="eg">📱 התפריט, הסל והכפתור ״הזמן״.</div></div><div class="rst">🧾 המלצר</div></div>
@@ -2150,7 +2243,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-flow" data-title="דוגמה: מה מתרחש כשלוחצים ״הזמן״">
-  <div class="kick">חלק 2 · מבט מאחורי הקלעים</div>
+  <div class="kick">חלק 1 · מבט מאחורי הקלעים</div>
   <h2>מה מתרחש כשנועה לוחצת ״הזמן״: מסלול בשלוש השכבות</h2>
   <div class="l6-flow">
     <div class="fl-lab l1" style="grid-row:1">📱<b>תצוגה</b></div><div class="fl-bg l1" style="grid-row:1"></div>
@@ -2165,8 +2258,23 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card ez-bot st">👀 <b>נועה ראתה רק את השכבה העליונה.</b> שתי השכבות האחרות עבדו מאחורי הקלעים, בפחות משנייה.</div>
 </section>
 
+<section class="slide" id="s-dg-cine" data-title="גרירה: באיזו שכבה, באפליקציית קולנוע">
+  <div class="kick">חלק 1 · תרגול בגרירה</div>
+  <h2>הזמנת כרטיסים לקולנוע: גררו כל פריט לשכבה שלו</h2>
+  <p class="sub st" style="font-size:18px">תשעה פריטים מאותה אפליקציה. רואים? כלל? נשמר?</p>
+  <div class="dg st" id="dg-cine"><div class="dg-pool"></div><div class="dg-zones"></div>
+    <div class="dg-bar"><button class="btn dg-check">✔ בדיקה</button><button class="btn ghost dg-reset">↺ ערבוב מחדש</button><span class="dg-msg"></span></div></div>
+</section>
+
+<section class="slide" id="e6-sys3" data-title="שלוש השכבות במערכות שאתם מכירים">
+  <div class="kick">חלק 1 · מהעולם האמיתי</div>
+  <h2>שלוש השכבות במערכות שאתם מכירים: לחצו על מערכת</h2>
+  <div class="l6-sys st" id="sys3"><div class="s3-tabs"></div><div class="s3-body"></div></div>
+  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> בחרו מערכת שאתם משתמשים בה, למשל אפליקציית תשלומים או אתר הקורסים: מה יש בכל שכבה? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">למשל, באתר הקורסים: <b>תצוגה</b>, דף הקורס והכפתור ״הגשה״. <b>לוגיקה</b>, ״אי אפשר להגיש אחרי המועד״. <b>נתונים</b>, הסטודנטים, הקורסים וההגשות.</div></div>
+</section>
+
 <section class="slide" id="e6-why" data-title="הסבר: מדוע מפרידים לשכבות">
-  <div class="kick">חלק 2 · הסבר</div>
+  <div class="kick">חלק 1 · הסבר</div>
   <h2>מדוע מפרידים לשכבות? שלושה מקרים</h2>
   <div class="l6-why3">
     <div class="card st"><i>🎨</i><b>מעצבים מחדש את האפליקציה</b><p>צבעים, כפתורים ותפריטים חדשים. משנים את <b>שכבת התצוגה</b> בלבד. הכללים והנתונים לא נגעו.</p></div>
@@ -2177,8 +2285,25 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> בנק משיק אפליקציה חדשה, אבל החשבונות של הלקוחות וכללי העמלות לא משתנים. איזו שכבה הוחלפה? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>שכבת התצוגה בלבד.</b> שכבת הנתונים (החשבונות) ושכבת הלוגיקה (כללי ההעברות והעמלות) נשארו כפי שהיו.</div></div>
 </section>
 
+<section class="slide" id="s-bugs" data-title="משחק: אתם צוות התמיכה">
+  <div class="kick">חלק 1 · משחק</div>
+  <h2>אתם צוות התמיכה: באיזו שכבה התקלה? 8 תקלות</h2>
+  <div class="row" style="margin-top:12px;gap:22px;align-items:flex-start">
+    <div style="flex:1.3">
+      <div class="gcard" style="min-height:150px"><div class="nm" style="font-size:23px;line-height:1.4"></div></div>
+      <div class="gamecat l2-cat"></div>
+      <div class="fb"></div>
+    </div>
+    <div style="flex:.7" class="col">
+      <div class="stats"><div class="stat"><b class="cn">1/8</b><span>תקלה</span></div><div class="stat"><b class="cok">0</b><span>נכונות</span></div><div class="stat"><b class="cst2">0</b><span>רצף</span></div></div>
+      <div class="card" style="font-size:16.5px;line-height:1.5"><b>שאלו על כל תקלה:</b><br>משהו לא נראה נכון על המסך? ⟵ תצוגה<br>כלל או חישוב שגוי בכל המסכים? ⟵ לוגיקה<br>נתון נעלם או נשמר לא נכון? ⟵ נתונים</div>
+      <div class="row" style="gap:8px"><button class="btn cnext">הבא ←</button><button class="btn ghost cre">↺ מהתחלה</button></div>
+    </div>
+  </div>
+</section>
+
 <section class="slide" id="e6-rina" data-title="דוגמה: המסך של רינה בשלוש שכבות">
-  <div class="kick">חלק 2 · חיבור לשיעור הקודם</div>
+  <div class="kick">חלק 1 · חיבור לשיעור הקודם</div>
   <h2>המסך של רינה מהשיעור הקודם, בשלוש שכבות</h2>
   <p class="sub st" style="font-size:18px">רינה, הקניינית של ״אלון״, יצרה הזמנת רכש של 200 ליטר לכה. אותה פעולה, בשלוש השכבות:</p>
   <div class="l6-lys">
@@ -2189,25 +2314,14 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="row st" style="margin-top:12px;gap:12px"><div class="card" style="flex:1;font-size:18px;background:#fff7e0">⚙️ <b>מיכון (אוטומציה)</b> חי בשכבת הלוגיקה.</div><div class="card" style="flex:1;font-size:18px;background:#dff5f2">🗄️ <b>אינטגרציה של מידע</b> חיה בשכבת הנתונים.</div></div>
 </section>
 
-<section class="slide" id="s-layers" data-title="משחק: באיזו שכבה?">
-  <div class="kick">חלק 2 · משחק</div>
-  <h2>באיזו שכבה נמצא כל פריט? 10 פריטים</h2>
-  <div class="row" style="margin-top:12px;gap:22px;align-items:flex-start">
-    <div style="flex:1.3">
-      <div class="gcard" style="min-height:150px"><div class="nm" style="font-size:23px;line-height:1.4"></div></div>
-      <div class="gamecat l2-cat"></div>
-      <div class="fb"></div>
-    </div>
-    <div style="flex:.7" class="col">
-      <div class="stats"><div class="stat"><b class="cn">1/10</b><span>פריט</span></div><div class="stat"><b class="cok">0</b><span>נכונות</span></div><div class="stat"><b class="cst2">0</b><span>רצף</span></div></div>
-      <div class="card" style="font-size:16.5px;line-height:1.5"><b>שאלו על כל פריט:</b><br>רואים את זה ולוחצים עליו? ⟵ תצוגה<br>זה כלל, בדיקה או חישוב? ⟵ לוגיקה<br>זה נשמר לאורך זמן? ⟵ נתונים</div>
-      <div class="row" style="gap:8px"><button class="btn cnext">הבא ←</button><button class="btn ghost cre">↺ מהתחלה</button></div>
-    </div>
-  </div>
+<section class="slide" id="s-q3t" data-title="בדיקת הבנה: שלוש שאלות">
+  <div class="kick">חלק 1 · בדיקת הבנה</div>
+  <h2>שלוש שאלות על חלק 1, מהקל אל הקשה</h2>
+  <div class="qz" id="q3t"></div>
 </section>
 
 <section class="slide" id="s-mc6b" data-title="בדיקת הבנה">
-  <div class="kick">חלק 2 · שאלה אמריקאית</div>
+  <div class="kick">חלק 1 · שאלה אמריקאית</div>
   <h2>בדיקת הבנה: באיזו שכבה?</h2>
   <div class="qz" id="mc6b"></div>
 </section>
@@ -2222,37 +2336,37 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   </div>
 </section>
 
-<section class="slide xs" id="x6-2" data-title="סיכום חלק 2: שלוש השכבות" style="--pc:#6d4df2">
-  <div class="kick">📌 סיכום חלק 2 · שלוש השכבות</div>
-  <h2>מה לקחת מחלק 2</h2>
+<section class="slide xs" id="x6-1" data-title="סיכום חלק 1: מערכת מידע מבפנים" style="--pc:#6d4df2">
+  <div class="kick">📌 סיכום חלק 1 · מערכת מידע מבפנים</div>
+  <h2>מה לקחת מחלק 1</h2>
   <div class="xs-grid">
-    <ol class="xs-pts"><li style="--i:0"><div><b>שלוש השכבות:</b> כל מערכת מידע בנויה משכבת תצוגה, שכבת לוגיקה עסקית ושכבת נתונים.</div></li><li style="--i:1"><div><b>תצוגה:</b> מה שרואים ולוחצים. <b>לוגיקה:</b> כללים, בדיקות וחישובים. <b>נתונים:</b> מה שנשמר לאורך זמן.</div></li><li style="--i:2"><div><b>הבקשה עוברת</b> מהתצוגה ללוגיקה, משם לנתונים, וחזרה. המשתמש רואה רק את השכבה העליונה.</div></li><li style="--i:3"><div><b>מדוע להפריד:</b> אפשר לשנות שכבה אחת בלי לגעת באחרות, ומסכים רבים עובדים מול אותם נתונים.</div></li></ol>
+    <ol class="xs-pts"><li style="--i:0"><div><b>מערכת מידע היא תהליך:</b> קלט, עיבוד, אחסון ופלט.</div></li><li style="--i:1"><div><b>שלוש השכבות:</b> תצוגה (מה שרואים: קלט ופלט), לוגיקה עסקית (כללים: עיבוד), ונתונים (מה שנשמר: אחסון).</div></li><li style="--i:2"><div><b>הבקשה עוברת</b> מהתצוגה ללוגיקה, משם לנתונים, וחזרה. המשתמש רואה רק את השכבה העליונה.</div></li><li style="--i:3"><div><b>מדוע להפריד:</b> שינוי בשכבה אחת אינו נוגע באחרות, ותצוגות רבות עובדות מול אותם כללים ואותם נתונים.</div></li></ol>
     <div class="xs-side">
-      <div class="card xs-terms"><b>המושגים של החלק</b><div class="xs-tl"><span class="term" data-t="tier3">שלוש השכבות</span><span class="term" data-t="pres">תצוגה</span><span class="term" data-t="logic">לוגיקה עסקית</span><span class="term" data-t="dlayer">נתונים</span></div></div>
-      <div class="card xs-chk"><b>✔ בדקו את עצמכם</b><p class="xs-st">״הכלל ׳הזמנה מעל 10,000 ש״ח עוברת לאישור׳ נמצא בשכבת התצוגה, משום שההודעה מופיעה על המסך.״</p><p class="hint" style="font-size:15px;margin:6px 0 8px">כתבו בצ׳אט: נכון או לא נכון?</p><button class="btn xs-rev">🔍 חשיפת התשובה</button><div class="xs-ans"><b>לא נכון.</b> הכלל נמצא בשכבת הלוגיקה. המסך רק מציג את התוצאה שלו.</div></div>
+      <div class="card xs-terms"><b>המושגים של החלק</b><div class="xs-tl"><span class="term" data-t="ipo">קלט, עיבוד, אחסון, פלט</span><span class="term" data-t="tier3">שלוש השכבות</span><span class="term" data-t="pres">תצוגה</span><span class="term" data-t="logic">לוגיקה עסקית</span><span class="term" data-t="dlayer">נתונים</span></div></div>
+      <div class="card xs-chk"><b>✔ בדקו את עצמכם</b><p class="xs-st">״אם מוחקים את האפליקציה מהטלפון, ההזמנות הקודמות נמחקות.״</p><p class="hint" style="font-size:15px;margin:6px 0 8px">כתבו בצ׳אט: נכון או לא נכון?</p><button class="btn xs-rev">🔍 חשיפת התשובה</button><div class="xs-ans"><b>לא נכון.</b> ההזמנות שמורות בשכבת הנתונים, בשרתי החברה. האפליקציה היא רק תצוגה.</div></div>
     </div>
   </div>
-  <div class="xs-next">➜ בחלק הבא: נרד לשכבה התחתונה, ונראה כיצד שומרים בה נתונים.</div>
+  <div class="xs-next">➜ בחלק הבא: יורדים לשכבה התחתונה, לאט, ובונים בה טבלאות.</div>
 </section>
 
-<section class="slide dark pd" id="p6-3" data-title="פתיחת חלק 3: בסיס נתונים" style="--pc:#0f9d90">
-  <div class="pd-num">3</div>
+<section class="slide dark pd" id="p6-2" data-title="פתיחת חלק 2: בסיס נתונים: טבלאות ומפתחות" style="--pc:#0f9d90">
+  <div class="pd-num">2</div>
   <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 6 · חלק 3 מתוך 4</div>
-    <h1 class="pd-h">בסיס נתונים</h1>
-    <p class="pd-q"><b>שאלת החלק:</b> כיצד שומרים נתונים כך שלא יסתרו זה את זה, ושאפשר יהיה למצוא אותם?</p><p class="pd-prev">שכבת הנתונים היא בסיס הנתונים. עכשיו נראה ממה הוא בנוי.</p>
+    <div class="kick" style="color:#ffb199">שיעור 6 · חלק 2 מתוך 3</div>
+    <h1 class="pd-h">בסיס נתונים: טבלאות ומפתחות</h1>
+    <p class="pd-q"><b>שאלת החלק:</b> כיצד שומרים נתונים כך שלא יסתרו זה את זה, ושאפשר יהיה למצוא אותם?</p><p class="pd-prev">בשכבת הנתונים ראינו טבלת הזמנות שגדלה. עכשיו: כיצד בונים טבלאות נכון.</p>
     <div class="pd-cols">
-      <div class="pd-box"><b>מה נלמד בחלק הזה</b><ul><li>גיליון אחד לכל הנתונים: היכן הבעיה</li><li>שתי טבלאות, ומספר אחד שמחבר ביניהן</li><li>טבלה, רשומה, שדה וערך</li><li>מפתח ראשי ומפתח זר, ובסיס הנתונים כולו</li></ul></div>
-      <div class="pd-box" style="flex:.7"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="dup">כפילות נתונים</span><span class="term" data-t="table">טבלה</span><span class="term" data-t="record">רשומה</span><span class="term" data-t="field">שדה</span><span class="term" data-t="pk">מפתח ראשי</span><span class="term" data-t="fk">מפתח זר</span><span class="term" data-t="dbase">בסיס נתונים</span><span class="term" data-t="dbms">מערכת לניהול בסיס נתונים</span></div></div>
+      <div class="pd-box"><b>מה נלמד בחלק הזה</b><ul><li>גיליון אחד לכל הנתונים: היכן הבעיה</li><li>שתי טבלאות, ומספר אחד שמחבר ביניהן</li><li>טבלה, רשומה, שדה וערך, וגרירה</li><li>מפתח ראשי, מפתח זר, ובסיס הנתונים כולו</li></ul></div>
+      <div class="pd-box" style="flex:.7"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="dup">כפילות נתונים</span><span class="term" data-t="table">טבלה</span><span class="term" data-t="record">רשומה</span><span class="term" data-t="field">שדה</span><span class="term" data-t="pk">מפתח ראשי</span><span class="term" data-t="fk">מפתח זר</span><span class="term" data-t="dbase">בסיס נתונים</span></div></div>
     </div>
   </div>
-  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>השלמת ERP: מול CRM</span></div><div class="pd-st past"><i>2</i><span>שלוש השכבות</span></div><div class="pd-st cur"><i>3</i><span>בסיס נתונים</span></div><div class="pd-st "><i>4</i><span>ERD: ציור של הנתונים</span></div></div>
+  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>מערכת מידע מבפנים</span></div><div class="pd-st cur"><i>2</i><span>בסיס נתונים: טבלאות ומפתחות</span></div><div class="pd-st "><i>3</i><span>ERD וחוקים עסקיים</span></div></div>
 </section>
 
 <section class="slide" id="e6-mess" data-title="דוגמה: גיליון אחד לכל הנתונים">
-  <div class="kick">חלק 3 · דוגמה</div>
+  <div class="kick">חלק 2 · דוגמה</div>
   <h2>קפה ״גפן״ רושם הכול בגיליון אחד: היכן הבעיה?</h2>
-  <div class="l6-two" data-k>
+  <div class="l6-two" data-steps>
     <table class="l6-tb mess"><tr><th>מס׳ הזמנה</th><th>תאריך</th><th>שם הלקוח</th><th>טלפון</th><th>מוצר</th><th>מחיר</th></tr>
       <tr class="dn"><td>5001</td><td>2.12</td><td>דנה לוי</td><td class="ph" dir="ltr"><span class="o">050-1234567</span><span class="n">050-7654321</span></td><td>קפה הפוך</td><td>14</td></tr>
       <tr><td>5002</td><td>2.12</td><td>אבי כהן</td><td dir="ltr">052-3456789</td><td>עוגת גבינה</td><td>32</td></tr>
@@ -2269,9 +2383,9 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-split" data-title="הסבר: שתי טבלאות">
-  <div class="kick">חלק 3 · הפתרון</div>
+  <div class="kick">חלק 2 · הפתרון</div>
   <h2>הפתרון: שתי טבלאות, ומספר אחד שמחבר ביניהן</h2>
-  <div class="l6-split" data-k>
+  <div class="l6-split" data-steps>
     <div class="st"><div class="l6-tt">👥 טבלת לקוחות</div><table class="l6-tb"><tr><th>מספר לקוח</th><th>שם</th><th>טלפון</th></tr>
       <tr class="c101"><td class="key">101</td><td>דנה לוי</td><td dir="ltr">050-7654321</td></tr><tr><td>102</td><td>אבי כהן</td><td dir="ltr">052-3456789</td></tr><tr><td>103</td><td>יוסי כהן</td><td dir="ltr">054-9876543</td></tr></table></div>
     <div class="st"><div class="l6-tt">🧾 טבלת הזמנות</div><table class="l6-tb"><tr><th>מס׳ הזמנה</th><th>תאריך</th><th>מוצר</th><th>מחיר</th><th>מספר לקוח</th></tr>
@@ -2283,9 +2397,9 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-vocab" data-title="הגדרה: טבלה, רשומה, שדה, ערך">
-  <div class="kick">חלק 3 · הגדרות</div>
+  <div class="kick">חלק 2 · הגדרות</div>
   <h2>ארבע מילים לכל טבלה: לחצו, וראו מה מסומן</h2>
-  <div class="l6-voc" data-k>
+  <div class="l6-voc" data-steps>
     <table class="l6-tb l6voc"><tr><th>מספר לקוח</th><th class="l6cf">שם</th><th>עיר</th><th>טלפון</th></tr>
       <tr><td>101</td><td class="l6cf">דנה לוי</td><td>חיפה</td><td dir="ltr">050-7654321</td></tr>
       <tr class="l6rr"><td>102</td><td class="l6cf">אבי כהן</td><td>תל אביב</td><td dir="ltr">052-3456789</td></tr>
@@ -2300,8 +2414,16 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   </div>
 </section>
 
+<section class="slide" id="s-dg-words" data-title="גרירה: מה מסומן בטבלה">
+  <div class="kick">חלק 2 · תרגול בגרירה</div>
+  <h2>גררו כל מושג לתמונה שמתאימה לו</h2>
+  <p class="sub st" style="font-size:18px">בכל תמונה מסומן חלק אחר של הטבלה, בכחול. גררו את המושג למקום.</p>
+  <div class="dg st" id="dg-words"><div class="dg-pool"></div><div class="dg-zones"></div>
+    <div class="dg-bar"><button class="btn dg-check">✔ בדיקה</button><button class="btn ghost dg-reset">↺ ערבוב מחדש</button><span class="dg-msg"></span></div></div>
+</section>
+
 <section class="slide" id="e6-pk" data-title="הסבר: מפתח ראשי">
-  <div class="kick">חלק 3 · הסבר</div>
+  <div class="kick">חלק 2 · הסבר</div>
   <h2>מפתח ראשי: כיצד יודעים בוודאות על מי מדובר?</h2>
   <div class="l6-pk">
     <div class="card st l6-yosi"><b>📨 ״שלחו חשבונית ליוסי כהן.״</b><div class="l6-twins"><span>👨‍🦱 יוסי כהן<br><small>באר שבע</small></span><span>👨‍🦱 יוסי כהן<br><small>חיפה</small></span></div><p>לאיזה מהם? השם אינו מזהה בוודאות.</p></div>
@@ -2312,7 +2434,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-fk" data-title="הדגמה: מפתח זר">
-  <div class="kick">חלק 3 · הדגמה</div>
+  <div class="kick">חלק 2 · הדגמה</div>
   <h2>מפתח זר: החוט שמחבר בין הטבלאות. לחצו על לקוח</h2>
   <div class="card st l6-fkdef">🔗 <b><span class="term" data-t="fk">מפתח זר</span></b> <span class="ltr">(Foreign key)</span>: שדה בטבלה אחת, שמכיל את המפתח הראשי של טבלה אחרת. בטבלת ההזמנות, <b>״מספר לקוח״</b> הוא מפתח זר: הוא מצביע על הלקוח שביצע את ההזמנה.</div>
   <div class="l6-dbx st" id="dbx"><div class="l6-res dbx-r"></div>
@@ -2323,7 +2445,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-db" data-title="הסבר: בסיס נתונים">
-  <div class="kick">חלק 3 · הסבר</div>
+  <div class="kick">חלק 2 · הסבר</div>
   <h2>בסיס נתונים, והתוכנה שמנהלת אותו</h2>
   <div class="l6-dbw">
     <div class="card st l6-dbc"><b>🗃️ <span class="term" data-t="dbase">בסיס נתונים</span> <small><span class="ltr">Database</span></small></b><p>אוסף של טבלאות שקשורות זו לזו באמצעות מפתחות.</p><div class="l6-mini"><span>👥 לקוחות</span><i>🔗</i><span>🧾 הזמנות</span><i>🔗</i><span>☕ מוצרים</span><i>🔗</i><span>🚚 ספקים</span></div><div class="eg">☕ בסיס הנתונים של קפה ״גפן״</div></div>
@@ -2334,7 +2456,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="s-qt6" data-title="תרגול: שאלות על טבלה">
-  <div class="kick">חלק 3 · תרגול</div>
+  <div class="kick">חלק 2 · תרגול</div>
   <h2>חמש שאלות על טבלה אחת, מהקל אל הקשה</h2>
   <div class="qz" id="qt6"></div>
 </section>
@@ -2349,35 +2471,35 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   </div>
 </section>
 
-<section class="slide xs" id="x6-3" data-title="סיכום חלק 3: בסיס נתונים" style="--pc:#0f9d90">
-  <div class="kick">📌 סיכום חלק 3 · בסיס נתונים</div>
-  <h2>מה לקחת מחלק 3</h2>
+<section class="slide xs" id="x6-2" data-title="סיכום חלק 2: בסיס נתונים: טבלאות ומפתחות" style="--pc:#0f9d90">
+  <div class="kick">📌 סיכום חלק 2 · בסיס נתונים: טבלאות ומפתחות</div>
+  <h2>מה לקחת מחלק 2</h2>
   <div class="xs-grid">
-    <ol class="xs-pts"><li style="--i:0"><div><b>כפילות נתונים:</b> אותו פרט בכמה מקומות מוביל לסתירות. הפתרון: טבלאות נפרדות, מקושרות.</div></li><li style="--i:1"><div><b>טבלה</b> היא מידע על סוג אחד של דבר. <b>רשומה</b> היא שורה, <b>שדה</b> הוא עמודה, ו<b>ערך</b> הוא תא.</div></li><li style="--i:2"><div><b>מפתח ראשי:</b> שדה שערכו שונה בכל רשומה, ומזהה אותה בוודאות. למשל: מספר לקוח.</div></li><li style="--i:3"><div><b>מפתח זר:</b> שדה שמכיל מפתח ראשי של טבלה אחרת, ויוצר קשר. למשל: מספר לקוח בטבלת ההזמנות.</div></li><li style="--i:4"><div><b>בסיס נתונים:</b> אוסף טבלאות קשורות. <b>מערכת לניהול בסיס נתונים</b> שומרת, מוצאת ומגינה עליו.</div></li></ol>
+    <ol class="xs-pts"><li style="--i:0"><div><b>כפילות נתונים:</b> אותו פרט בכמה מקומות מוביל לסתירות. הפתרון: טבלאות נפרדות, מקושרות.</div></li><li style="--i:1"><div><b>טבלה</b> היא מידע על סוג אחד של דבר. <b>רשומה</b> היא שורה, <b>שדה</b> הוא עמודה, ו<b>ערך</b> הוא תא.</div></li><li style="--i:2"><div><b>מפתח ראשי:</b> שדה שערכו שונה בכל רשומה, ומזהה אותה בוודאות.</div></li><li style="--i:3"><div><b>מפתח זר:</b> שדה שמכיל מפתח ראשי של טבלה אחרת, ויוצר קשר.</div></li></ol>
     <div class="xs-side">
-      <div class="card xs-terms"><b>המושגים של החלק</b><div class="xs-tl"><span class="term" data-t="dup">כפילות</span><span class="term" data-t="table">טבלה</span><span class="term" data-t="record">רשומה</span><span class="term" data-t="field">שדה</span><span class="term" data-t="pk">מפתח ראשי</span><span class="term" data-t="fk">מפתח זר</span><span class="term" data-t="dbase">בסיס נתונים</span></div></div>
+      <div class="card xs-terms"><b>המושגים של החלק</b><div class="xs-tl"><span class="term" data-t="dup">כפילות</span><span class="term" data-t="table">טבלה</span><span class="term" data-t="record">רשומה</span><span class="term" data-t="field">שדה</span><span class="term" data-t="pk">מפתח ראשי</span><span class="term" data-t="fk">מפתח זר</span></div></div>
       <div class="card xs-chk"><b>✔ בדקו את עצמכם</b><p class="xs-st">״שם הלקוח מתאים להיות מפתח ראשי, משום שלכל לקוח יש שם.״</p><p class="hint" style="font-size:15px;margin:6px 0 8px">כתבו בצ׳אט: נכון או לא נכון?</p><button class="btn xs-rev">🔍 חשיפת התשובה</button><div class="xs-ans"><b>לא נכון.</b> שמות חוזרים (שני ״יוסי כהן״). מפתח ראשי חייב להיות שונה בכל רשומה.</div></div>
     </div>
   </div>
-  <div class="xs-next">➜ בחלק הבא: לפני שבונים טבלאות, מציירים אותן.</div>
+  <div class="xs-next">➜ בחלק הבא: לפני שבונים טבלאות, מציירים אותן, ושואלים את הארגון מה החוקים שלו.</div>
 </section>
 
-<section class="slide dark pd" id="p6-4" data-title="פתיחת חלק 4: ERD: ציור של הנתונים" style="--pc:#e8960c">
-  <div class="pd-num">4</div>
+<section class="slide dark pd" id="p6-3" data-title="פתיחת חלק 3: ERD וחוקים עסקיים" style="--pc:#e8960c">
+  <div class="pd-num">3</div>
   <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 6 · חלק 4 מתוך 4</div>
-    <h1 class="pd-h">ERD: ציור של הנתונים</h1>
-    <p class="pd-q"><b>שאלת החלק:</b> כיצד מתכננים בסיס נתונים, לפני שבונים את הטבלאות?</p><p class="pd-prev">עכשיו כשיודעים ממה בנוי בסיס נתונים, לומדים לצייר אותו.</p>
+    <div class="kick" style="color:#ffb199">שיעור 6 · חלק 3 מתוך 3</div>
+    <h1 class="pd-h">ERD וחוקים עסקיים</h1>
+    <p class="pd-q"><b>שאלת החלק:</b> כיצד מתכננים בסיס נתונים, ומי קובע איך הנתונים קשורים?</p><p class="pd-prev">עכשיו כשיודעים ממה בנויה טבלה, לומדים לצייר את כל הטבלאות יחד.</p>
     <div class="pd-cols">
-      <div class="pd-box"><b>מה נלמד בחלק הזה</b><ul><li>תוכנית לפני בנייה: מהו ERD</li><li>ישות, תכונה וקשר</li><li>כמה מכל צד: אחד לאחד, אחד לרבים, רבים לרבים</li><li>בונים ERD צעד אחר צעד, ועוברים ממנו לטבלאות</li></ul></div>
-      <div class="pd-box" style="flex:.7"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="erd">ERD</span><span class="term" data-t="entity">ישות</span><span class="term" data-t="attr">תכונה</span><span class="term" data-t="rel">קשר</span><span class="term" data-t="card">ריבוי</span></div></div>
+      <div class="pd-box"><b>מה נלמד בחלק הזה</b><ul><li>תוכנית לפני בנייה: ERD</li><li>ישות, תכונה וקשר</li><li>חוק עסקי, ריבוי, ואילוץ בבסיס הנתונים</li><li>מהציור לטבלאות, וכשחוק משתנה</li></ul></div>
+      <div class="pd-box" style="flex:.7"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="erd">ERD</span><span class="term" data-t="entity">ישות</span><span class="term" data-t="attr">תכונה</span><span class="term" data-t="rel">קשר</span><span class="term" data-t="brule">חוק עסקי</span><span class="term" data-t="card">ריבוי</span><span class="term" data-t="constr">אילוץ</span></div></div>
     </div>
   </div>
-  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>השלמת ERP: מול CRM</span></div><div class="pd-st past"><i>2</i><span>שלוש השכבות</span></div><div class="pd-st past"><i>3</i><span>בסיס נתונים</span></div><div class="pd-st cur"><i>4</i><span>ERD: ציור של הנתונים</span></div></div>
+  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>מערכת מידע מבפנים</span></div><div class="pd-st past"><i>2</i><span>בסיס נתונים: טבלאות ומפתחות</span></div><div class="pd-st cur"><i>3</i><span>ERD וחוקים עסקיים</span></div></div>
 </section>
 
 <section class="slide" id="e6-plan" data-title="דוגמה: תוכנית לפני בנייה">
-  <div class="kick">חלק 4 · דוגמה מהחיים</div>
+  <div class="kick">חלק 3 · דוגמה מהחיים</div>
   <h2>לפני שבונים בית, מציירים תוכנית</h2>
   <div class="l6-plan">
     <div class="card st"><i>🏠</i><b>אדריכל</b><p>לא יוצקים בטון לפני שיש תוכנית: אילו חדרים, מה בכל חדר, ואיזה חדר מחובר לאיזה.</p></div>
@@ -2389,7 +2511,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-ent" data-title="הסבר: ישות">
-  <div class="kick">חלק 4 · הסבר</div>
+  <div class="kick">חלק 3 · הסבר</div>
   <h2>ישות: ה״דבר״ שרוצים לשמור עליו מידע</h2>
   <div class="card st l6-story">☕ <b>קפה ״גפן״:</b> <u class="n1">לקוחות</u> מבצעים <u class="n2">הזמנות</u>. כל הזמנה כוללת <u class="n3">מוצרים</u>, ולכל מוצר יש מחיר.</div>
   <div class="l6-ents">
@@ -2402,7 +2524,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-attr" data-title="הסבר: תכונה">
-  <div class="kick">חלק 4 · הסבר</div>
+  <div class="kick">חלק 3 · הסבר</div>
   <h2>תכונה: פרט של ישות. והקו התחתון? זה המפתח</h2>
   <div class="l6-attrw">
     <svg viewBox="0 0 560 330" class="l6-svg st"><g class="ln"><line x1="280" y1="165" x2="120" y2="70"/><line x1="280" y1="165" x2="440" y2="70"/><line x1="280" y1="165" x2="120" y2="270"/><line x1="280" y1="165" x2="440" y2="270"/></g>
@@ -2420,7 +2542,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-rel" data-title="הסבר: קשר">
-  <div class="kick">חלק 4 · הסבר</div>
+  <div class="kick">חלק 3 · הסבר</div>
   <h2>קשר: הפועל שמחבר בין שתי ישויות. קוראים אותו כמשפט</h2>
   <div class="l6-rels">
     <div class="st l6-relrow"><i class="s-rect">לקוח</i><span class="ln"></span><i class="s-dia">מבצע</i><span class="ln"></span><i class="s-rect">הזמנה</i><p>״לקוח <b>מבצע</b> הזמנה״</p></div>
@@ -2430,8 +2552,23 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card ez-bot st">📏 <b><span class="term" data-t="rel">קשר</span>:</b> פועל בין שתי ישויות. בתרשים: מעוין. הדרך לבדוק: קראו בקול ״ישות, פועל, ישות״. אם יצא משפט הגיוני, זה קשר.</div>
 </section>
 
+<section class="slide" id="e6-brule" data-title="הסבר: חוק עסקי">
+  <div class="kick">חלק 3 · הסבר</div>
+  <h2>חוק עסקי: הארגון קובע, והנתונים מצייתים</h2>
+  <div class="l6-brw">
+    <div class="card st l6-def"><b>📜 <span class="term" data-t="brule">חוק עסקי</span> <span class="ltr">(Business rule)</span></b><p>כלל שהארגון קבע לגבי האופן שבו הוא פועל. בדרך כלל הוא נשמע כמו משפט של מנהל, לא של מתכנת.</p></div>
+    <div class="l6-brs">
+      <div class="st"><span>🧾</span>״כל הזמנה שייכת ללקוח אחד בדיוק.״</div>
+      <div class="st"><span>🏢</span>״כל עובד שייך למחלקה אחת.״</div>
+      <div class="st"><span>🎓</span>״סטודנט יכול להירשם לכמה קורסים.״</div>
+      <div class="st"><span>⛔</span>״אי אפשר לשמור הזמנה בלי לקוח.״</div>
+    </div>
+  </div>
+  <div class="card ez-bot st">🔗 <b>מה הקשר ל-ERD?</b> כל חוק כזה קובע כמה מכל צד משתתפים בקשר: אחד, או רבים. זה ה<b>ריבוי</b>, ומיד נראה אותו.</div>
+</section>
+
 <section class="slide" id="e6-card" data-title="הסבר: ריבוי">
-  <div class="kick">חלק 4 · הסבר</div>
+  <div class="kick">חלק 3 · הסבר</div>
   <h2>כמה מכל צד? שלושה סוגי קשרים, ושתי שאלות</h2>
   <div class="l6-crows">
     <div class="st l6-crow c1"><div class="nm">🪪 <b>אדם ותעודת זהות</b></div><div class="qq"><p>❓ לאדם אחד: כמה תעודות? <b>אחת.</b></p><p>❓ לתעודה אחת: כמה אנשים? <b>אחד.</b></p></div><div class="rs">אחד לאחד<small>1 : 1</small></div></div>
@@ -2441,10 +2578,42 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card ez-bot st">🔁 <b><span class="term" data-t="card">ריבוי</span>: תמיד שתי שאלות, אחת מכל צד.</b> מי שעוצר אחרי השאלה הראשונה טועה. האות N פירושה ״הרבה״.</div>
 </section>
 
+<section class="slide" id="s-dg-rules" data-title="גרירה: מחוק עסקי לריבוי">
+  <div class="kick">חלק 3 · תרגול בגרירה</div>
+  <h2>מחוק עסקי לריבוי: גררו כל חוק לסוג הקשר שלו</h2>
+  <p class="sub st" style="font-size:18px">קראו כל חוק, ושאלו שתי שאלות: לאחד מהצד הראשון, כמה מהשני? ולהפך. שימו לב לשני החוקים האחרונים.</p>
+  <div class="dg st" id="dg-rules"><div class="dg-pool"></div><div class="dg-zones"></div>
+    <div class="dg-bar"><button class="btn dg-check">✔ בדיקה</button><button class="btn ghost dg-reset">↺ ערבוב מחדש</button><span class="dg-msg"></span></div></div>
+</section>
+
+<section class="slide" id="e6-rule2db" data-title="הסבר: מחוק עסקי לאילוץ">
+  <div class="kick">חלק 3 · הסבר</div>
+  <h2>מחוק עסקי, דרך ה-ERD, אל אילוץ בבסיס הנתונים</h2>
+  <table class="l6-r2">
+    <tr><th>החוק העסקי (בשפת המנהלים)</th><th></th><th>ב-ERD</th><th></th><th>בבסיס הנתונים: <span class="term" data-t="constr">אילוץ</span></th></tr>
+    <tr class="st"><td>📜 ״לכל לקוח מספר לקוח משלו.״</td><td>⟵</td><td>📐 תכונת מפתח (קו תחתון)</td><td>⟵</td><td>🛡️ מפתח ראשי: המערכת תסרב לשמור שני לקוחות עם אותו מספר.</td></tr>
+    <tr class="st"><td>📜 ״כל הזמנה שייכת ללקוח אחד, וללקוח הזמנות רבות.״</td><td>⟵</td><td>📐 לקוח 1 : N הזמנה</td><td>⟵</td><td>🛡️ מפתח זר בטבלת ההזמנות: חייב להצביע על לקוח קיים.</td></tr>
+    <tr class="st"><td>📜 ״אי אפשר לשמור הזמנה בלי לקוח.״</td><td>⟵</td><td>📐 השתתפות חובה בקשר</td><td>⟵</td><td>🛡️ שדה חובה: ״מספר לקוח״ אינו יכול להיות ריק.</td></tr>
+    <tr class="st"><td>📜 ״הזמנה כוללת מוצרים רבים, ומוצר מופיע בהזמנות רבות.״</td><td>⟵</td><td>📐 הזמנה N : M מוצר</td><td>⟵</td><td>🛡️ טבלה מקשרת, ״פרטי הזמנה״, עם שני מפתחות זרים.</td></tr>
+  </table>
+  <div class="card ez-bot st">🛡️ <b><span class="term" data-t="constr">אילוץ</span>:</b> כלל שבסיס הנתונים אוכף, ומסרב לשמור נתונים שסותרים אותו. הוא נאכף בשכבת הנתונים, ולכן חל על כל המסכים.</div>
+</section>
+
+<section class="slide" id="e6-clab" data-title="מעבדה: אילוצים">
+  <div class="kick">חלק 3 · מעבדה</div>
+  <h2>מעבדת אילוצים: נסו לשמור הזמנה, ובסיס הנתונים יחליט</h2>
+  <div class="l6-clab st" id="clab">
+    <div class="card cl-form"><b>🧾 הזמנה חדשה בקפה ״גפן״</b><label>מספר הזמנה<input name="on" value="5008"></label><label>מספר לקוח<input name="cn" value="101"></label><button class="btn cl-save">💾 שמירה</button>
+      <p class="hint">הציעו בצ׳אט: הזמנה 5003? לקוח 999? שדה ריק?</p></div>
+    <div class="card cl-res"><b>🛡️ תשובת בסיס הנתונים</b><div class="cl-out"><p class="hint">לחצו ״שמירה״.</p></div></div>
+    <div class="card cl-ref"><b>📋 מה קיים כרגע</b><p>לקוחות: 101, 102, 103, 104</p><p>הזמנות: 5001 עד 5007</p><p class="hint">שמרתם הזמנה בהצלחה? נסו לשמור אותה שוב.</p></div>
+  </div>
+</section>
+
 <section class="slide" id="e6-build" data-title="הדגמה: בונים ERD צעד אחר צעד">
-  <div class="kick">חלק 4 · הדגמה</div>
+  <div class="kick">חלק 3 · הדגמה</div>
   <h2>בונים יחד ERD של קפה ״גפן״, צעד אחר צעד</h2>
-  <div class="l6-erdw" data-k data-caps="לחצו ״הבא״ כדי להתחיל.|ישות ראשונה: לקוח. מלבן.|התכונות של לקוח. מספר הלקוח עם קו תחתון: זה המפתח.|ישות שנייה: הזמנה, עם התכונות שלה.|קשר: ״לקוח מבצע הזמנה״. לקוח אחד מבצע הזמנות רבות (N), וכל הזמנה שייכת ללקוח אחד (1).|ישות שלישית: מוצר, עם התכונות שלו.|קשר: ״הזמנה כוללת מוצר״. רבים לרבים: הזמנה כוללת מוצרים רבים (N), ומוצר מופיע בהזמנות רבות (M).">
+  <div class="l6-erdw" data-steps data-caps="לחצו ״הבא״ כדי להתחיל.|ישות ראשונה: לקוח. מלבן.|התכונות של לקוח. מספר הלקוח עם קו תחתון: זה המפתח.|ישות שנייה: הזמנה, עם התכונות שלה.|קשר: ״לקוח מבצע הזמנה״. לקוח אחד מבצע הזמנות רבות (N), וכל הזמנה שייכת ללקוח אחד (1).|ישות שלישית: מוצר, עם התכונות שלו.|קשר: ״הזמנה כוללת מוצר״. רבים לרבים: הזמנה כוללת מוצרים רבים (N), ומוצר מופיע בהזמנות רבות (M).">
     <svg viewBox="0 0 1100 400" class="l6-svg erd">
       <g class="st"><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g>
       <g class="st"><g class="ln"><line x1="945" y1="202" x2="880" y2="70"/><line x1="945" y1="202" x2="1030" y2="70"/><line x1="945" y1="202" x2="880" y2="335"/><line x1="945" y1="202" x2="1030" y2="335"/></g>
@@ -2473,7 +2642,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-totab" data-title="הסבר: מהציור לטבלאות">
-  <div class="kick">חלק 4 · הסבר</div>
+  <div class="kick">חלק 3 · הסבר</div>
   <h2>מהציור לטבלאות: ארבעה כללים</h2>
   <div class="l6-rules">
     <div class="st"><i class="s-rect">לקוח</i><b>⟵</b><span>🗄️ טבלה</span><p>כל ישות הופכת לטבלה.</p></div>
@@ -2485,8 +2654,35 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> בקשר ״מחלקה מעסיקה עובדים״ (כל עובד שייך למחלקה אחת), באיזו טבלה יישמר המפתח הזר? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>בטבלת העובדים.</b> זה צד ה״רבים״: בכל רשומה של עובד נרשם מספר המחלקה שלו.</div></div>
 </section>
 
+<section class="slide" id="e6-struct" data-title="הסבר: מבנה הטבלאות">
+  <div class="kick">חלק 3 · מבנה הטבלאות</div>
+  <h2>התוצאה: ארבע טבלאות של קפה ״גפן״, ומאיפה כל אחת הגיעה</h2>
+  <div class="l6-sts">
+    <div class="st l6-st"><div class="h">🗄️ לקוחות</div><div class="c pk">🔑 מספר לקוח</div><div class="c ">שם</div><div class="c ">טלפון</div><div class="c ">עיר</div></div>
+    <div class="st l6-st"><div class="h">🗄️ הזמנות</div><div class="c pk">🔑 מספר הזמנה</div><div class="c ">תאריך</div><div class="c fk">🔗 מספר לקוח</div></div>
+    <div class="st l6-st"><div class="h">🗄️ פרטי הזמנה</div><div class="c fk">🔗 מספר הזמנה</div><div class="c fk">🔗 מספר מוצר</div><div class="c ">כמות</div></div>
+    <div class="st l6-st"><div class="h">🗄️ מוצרים</div><div class="c pk">🔑 מספר מוצר</div><div class="c ">שם מוצר</div><div class="c ">מחיר</div></div>
+  </div>
+  <div class="l6-stx">
+    <div class="st">📐 <b>לקוחות, הזמנות, מוצרים:</b> שלוש ישויות מה-ERD, שלוש טבלאות.</div>
+    <div class="st">🔗 <b>״מספר לקוח״ בהזמנות:</b> הקשר ״לקוח מבצע הזמנה״, אחד לרבים. המפתח הזר בצד ה״רבים״.</div>
+    <div class="st">🧩 <b>פרטי הזמנה:</b> הקשר ״הזמנה כוללת מוצר״, רבים לרבים, הפך לטבלה משלו. ״כמות״ היא פרט של הקשר: כמה יחידות מכל מוצר בהזמנה.</div>
+  </div>
+</section>
+
+<section class="slide" id="e6-change" data-title="דוגמה: כשהחוק העסקי משתנה">
+  <div class="kick">חלק 3 · דוגמה</div>
+  <h2>כשהחוק העסקי משתנה, גם מבנה הטבלאות משתנה</h2>
+  <div class="l6-chg">
+    <div class="card st"><small>לפני</small><b>📜 ״לכל מטופל רופא משפחה אחד.״</b><p>📐 רופא 1 : N מטופל</p><p>🛡️ בטבלת המטופלים: שדה ״מספר רופא״, מפתח זר.</p></div>
+    <div class="l6-arr st">⟵<small>החוק השתנה</small></div>
+    <div class="card st new"><small>אחרי</small><b>📜 ״מטופל יכול להיות רשום אצל כמה רופאים.״</b><p>📐 רופא N : M מטופל</p><p>🛡️ טבלה חדשה, ״שיוך מטופל לרופא״, עם שני מפתחות זרים. השדה בטבלת המטופלים מתבטל.</p></div>
+  </div>
+  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> למה זה חשוב למנתחת מערכות? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">לפני שבונים, שואלים את הארגון מה החוקים שלו, ומה עשוי להשתנות. שינוי חוק אחרי שהמערכת נבנתה מחייב לשנות את הטבלאות, ואת כל המסכים שקוראים מהן. זה חלק מהאפיון שלמדנו ב-ERP.</div></div>
+</section>
+
 <section class="slide" id="s-erdw" data-title="משחק: ישות, תכונה או קשר?">
-  <div class="kick">חלק 4 · משחק</div>
+  <div class="kick">חלק 3 · משחק</div>
   <h2>בית ספר לנהיגה: ישות, תכונה או קשר? 10 מילים</h2>
   <div class="row" style="margin-top:12px;gap:22px;align-items:flex-start">
     <div style="flex:1.3">
@@ -2503,7 +2699,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="s-cards" data-title="משחק: איזה סוג קשר?">
-  <div class="kick">חלק 4 · משחק</div>
+  <div class="kick">חלק 3 · משחק</div>
   <h2>אחד לאחד, אחד לרבים, או רבים לרבים? 10 זוגות</h2>
   <div class="row" style="margin-top:12px;gap:22px;align-items:flex-start">
     <div style="flex:1.3">
@@ -2520,7 +2716,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="e6-erpdb" data-title="חיבור: ERP ובסיס הנתונים">
-  <div class="kick">חלק 4 · סוגרים מעגל</div>
+  <div class="kick">חלק 3 · סוגרים מעגל</div>
   <h2>ומה הקשר ל-ERP? אינטגרציה היא טבלאות מקושרות</h2>
   <p class="sub st" style="font-size:18px">כשרינה יוצרת הזמנת רכש, נוצרת רשומה חדשה. כך היא מתחברת לשאר הארגון:</p>
   <div class="l6-erpt">
@@ -2538,7 +2734,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 </section>
 
 <section class="slide" id="s-mc6d" data-title="בדיקת הבנה">
-  <div class="kick">חלק 4 · שאלה אמריקאית</div>
+  <div class="kick">חלק 3 · שאלה אמריקאית</div>
   <h2>בדיקת הבנה: אילו טענות נכונות?</h2>
   <div class="qz" id="mc6d"></div>
 </section>
@@ -2553,14 +2749,14 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   </div>
 </section>
 
-<section class="slide xs" id="x6-4" data-title="סיכום חלק 4: ERD: ציור של הנתונים" style="--pc:#e8960c">
-  <div class="kick">📌 סיכום חלק 4 · ERD: ציור של הנתונים</div>
-  <h2>מה לקחת מחלק 4</h2>
+<section class="slide xs" id="x6-3" data-title="סיכום חלק 3: ERD וחוקים עסקיים" style="--pc:#e8960c">
+  <div class="kick">📌 סיכום חלק 3 · ERD וחוקים עסקיים</div>
+  <h2>מה לקחת מחלק 3</h2>
   <div class="xs-grid">
-    <ol class="xs-pts"><li style="--i:0"><div><b>ERD (תרשים ישויות וקשרים):</b> תוכנית של בסיס הנתונים, לפני שבונים אותו.</div></li><li style="--i:1"><div><b>ישות</b> (מלבן) הופכת לטבלה. <b>תכונה</b> (אליפסה) הופכת לשדה. תכונה עם קו תחתון הופכת למפתח הראשי.</div></li><li style="--i:2"><div><b>קשר</b> (מעוין) הוא פועל בין שתי ישויות: ״לקוח מבצע הזמנה״.</div></li><li style="--i:3"><div><b>ריבוי:</b> אחד לאחד, אחד לרבים, או רבים לרבים. תמיד שתי שאלות, אחת מכל צד.</div></li><li style="--i:4"><div><b>אחד לרבים:</b> המפתח הזר נשמר בצד של ה״רבים״. וב-ERP: אינטגרציה היא טבלאות מקושרות במפתחות.</div></li></ol>
+    <ol class="xs-pts"><li style="--i:0"><div><b>ERD (תרשים ישויות וקשרים):</b> תוכנית של בסיס הנתונים. ישות (מלבן), תכונה (אליפסה), קשר (מעוין).</div></li><li style="--i:1"><div><b>חוק עסקי</b> הוא כלל של הארגון. הוא קובע את הריבוי: אחד לאחד, אחד לרבים, או רבים לרבים.</div></li><li style="--i:2"><div><b>אילוץ</b> הוא החוק בתוך בסיס הנתונים: מפתח ראשי ייחודי, מפתח זר שמצביע על רשומה קיימת, ושדה חובה.</div></li><li style="--i:3"><div><b>מהציור לטבלאות:</b> ישות לטבלה, תכונה לשדה, אחד לרבים למפתח זר אצל ה״רבים״, ורבים לרבים לטבלה מקשרת.</div></li><li style="--i:4"><div><b>חוק שמשתנה</b> משנה את מבנה הטבלאות. לכן שואלים עליו כבר באפיון.</div></li></ol>
     <div class="xs-side">
-      <div class="card xs-terms"><b>המושגים של החלק</b><div class="xs-tl"><span class="term" data-t="erd">ERD</span><span class="term" data-t="entity">ישות</span><span class="term" data-t="attr">תכונה</span><span class="term" data-t="rel">קשר</span><span class="term" data-t="card">ריבוי</span><span class="term" data-t="fk">מפתח זר</span></div></div>
-      <div class="card xs-chk"><b>✔ בדקו את עצמכם</b><p class="xs-st">״בקשר אחד לרבים בין לקוח להזמנות, המפתח הזר נשמר בטבלת הלקוחות.״</p><p class="hint" style="font-size:15px;margin:6px 0 8px">כתבו בצ׳אט: נכון או לא נכון?</p><button class="btn xs-rev">🔍 חשיפת התשובה</button><div class="xs-ans"><b>לא נכון.</b> המפתח הזר נשמר בצד של ה״רבים״, כלומר בטבלת ההזמנות: בכל הזמנה נרשם מספר הלקוח.</div></div>
+      <div class="card xs-terms"><b>המושגים של החלק</b><div class="xs-tl"><span class="term" data-t="erd">ERD</span><span class="term" data-t="entity">ישות</span><span class="term" data-t="attr">תכונה</span><span class="term" data-t="rel">קשר</span><span class="term" data-t="brule">חוק עסקי</span><span class="term" data-t="card">ריבוי</span><span class="term" data-t="constr">אילוץ</span></div></div>
+      <div class="card xs-chk"><b>✔ בדקו את עצמכם</b><p class="xs-st">״בקשר אחד לרבים בין לקוח להזמנות, המפתח הזר נשמר בטבלת הלקוחות.״</p><p class="hint" style="font-size:15px;margin:6px 0 8px">כתבו בצ׳אט: נכון או לא נכון?</p><button class="btn xs-rev">🔍 חשיפת התשובה</button><div class="xs-ans"><b>לא נכון.</b> המפתח הזר נשמר בצד של ה״רבים״, כלומר בטבלת ההזמנות.</div></div>
     </div>
   </div>
   <div class="xs-next">➜ עכשיו: תרגול מסכם, ושיעור 6 בשקף אחד.</div>
@@ -2568,7 +2764,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 
 <section class="slide" id="s-prac6" data-title="תרגול מסכם: 12 שאלות">
   <div class="kick">תרגול מסכם · שיעור 6</div>
-  <h2>12 שאלות על השיעור: ארבע קלות, ארבע בינוניות, ארבע קשות</h2>
+  <h2>12 שאלות על השיעור, מהקל אל הקשה</h2>
   <div class="qz" id="q6"></div>
 </section>
 
@@ -2576,12 +2772,12 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="kick">סיכום השיעור</div>
   <h2>שיעור 6 בשקף אחד</h2>
   <div class="l5-sum4">
-    <div class="card st" style="border-top:6px solid #3f6fe0"><b style="color:#2b53b8">⚖️ CRM מול ERP</b><p>CRM: מי הלקוח ומה הוא צריך. ERP: מה מתרחש בתוך הארגון. מודול או ממשק מחברים ביניהן.</p></div>
+    <div class="card st" style="border-top:6px solid #3f6fe0"><b style="color:#2b53b8">🔁 מערכת מידע כתהליך</b><p>קלט, עיבוד, אחסון, פלט. כל מערכת שלמדנו פועלת כך.</p></div>
     <div class="card st" style="border-top:6px solid #6d4df2"><b style="color:#4f33c9">🏗️ שלוש השכבות</b><p>תצוגה: מה שרואים. לוגיקה: כללים וחישובים. נתונים: מה שנשמר. שינוי בשכבה אחת אינו נוגע באחרות.</p></div>
-    <div class="card st" style="border-top:6px solid var(--asset)"><b style="color:#087469">🗄️ בסיס נתונים</b><p>טבלה, רשומה (שורה), שדה (עמודה), ערך (תא). מפתח ראשי מזהה, מפתח זר מחבר, ופיצול מונע כפילות.</p></div>
-    <div class="card st" style="border-top:6px solid #e8960c"><b style="color:#a86500">📐 ERD</b><p>ישות (מלבן), תכונה (אליפסה), קשר (מעוין). ריבוי בשתי שאלות. אחד לרבים: המפתח הזר אצל ה״רבים״.</p></div>
+    <div class="card st" style="border-top:6px solid var(--asset)"><b style="color:#087469">🗄️ בסיס נתונים</b><p>טבלה, רשומה, שדה, ערך. מפתח ראשי מזהה, מפתח זר מחבר, ופיצול מונע כפילות.</p></div>
+    <div class="card st" style="border-top:6px solid #e8960c"><b style="color:#a86500">📐 ERD וחוקים עסקיים</b><p>ישות, תכונה, קשר. החוק העסקי קובע את הריבוי, והאילוץ אוכף אותו בבסיס הנתונים.</p></div>
   </div>
-  <div class="card st" style="margin-top:10px;font-size:18px;line-height:1.5;background:var(--navy2);color:#fff">🔗 <b>החוט המקשר:</b> כל מסך שראינו ב-CRM וב-ERP יושב על שכבת נתונים: טבלאות מקושרות במפתחות. זו האינטגרציה של המידע.</div>
+  <div class="card st" style="margin-top:10px;font-size:18px;line-height:1.5;background:var(--navy2);color:#fff">🔗 <b>החוט המקשר:</b> כל מסך שראינו ב-CRM וב-ERP הוא שכבת תצוגה, מעל כללים, מעל טבלאות מקושרות במפתחות. זו האינטגרציה של המידע.</div>
 </section>
 
 <section class="slide" id="s-hw" data-title="עד השיעור הבא">
@@ -2589,9 +2785,9 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <h2>ארבע משימות לשבוע הקרוב</h2>
   <div class="route" style="grid-template-columns:repeat(4,1fr)">
     <div class="rcard"><div class="n">1</div><b>לקרוא</b><span>את סיכום שיעור 6 (PDF באתר). כל מושג במילון: הגדרה בשורה אחת, ודוגמה משלכם.</span></div>
-    <div class="rcard"><div class="n">2</div><b>לשחק</b><span>״באיזו שכבה?״ (שקף 20), ״ישות, תכונה או קשר?״ (שקף 42) ו״איזה סוג קשר?״ (שקף 43).</span></div>
-    <div class="rcard"><div class="n">3</div><b>לנסות בעצמכם</b><span>לחצו על לקוחות בטבלה (שקף 29). אחר כך ציירו על דף ERD של חדר כושר: מנויים, מאמנים ושיעורים.</span></div>
-    <div class="rcard"><div class="n">4</div><b>לתרגל</b><span>חמש השאלות על טבלה (שקף 31) ו-12 השאלות המסכמות (שקף 48). קוראים את ההסבר לכל אפשרות.</span></div>
+    <div class="rcard"><div class="n">2</div><b>לשחק ולגרור</b><span>״אתם צוות התמיכה״ (שקף 20), הגרירות (שקפים 8, 17 ו-44) ו״ישות, תכונה או קשר?״ (שקף 51).</span></div>
+    <div class="rcard"><div class="n">3</div><b>לנסות בעצמכם</b><span>מעבדת הלוגיקה (שקף 13) ומעבדת האילוצים (שקף 46). אחר כך ציירו על דף ERD של חדר כושר: מנויים, מאמנים ושיעורים, וכתבו לידו שלושה חוקים עסקיים.</span></div>
+    <div class="rcard"><div class="n">4</div><b>לתרגל</b><span>חמש השאלות על טבלה (שקף 34) ו-12 השאלות המסכמות (שקף 57). קוראים את ההסבר לכל אפשרות.</span></div>
   </div>
   <div class="card" style="margin-top:22px;font-size:19px;line-height:1.55;background:var(--navy2);color:#fff">👋 <b>בשיעור הבא:</b> ממשיכים בעולם הנתונים.</div>
 </section>
@@ -3837,6 +4033,81 @@ const Q6=[
 ];
 mvAns(QT6,[1,2,0,3,4]);
 mvAns(Q6,[1,3,2,0,4,1,0,2,3,4,2,0]);
+
+/* ===== lesson 6, rebuilt 4.12.2026 at Shay's request: a gradual opening flowchart, information systems as a
+   process, a long and careful three-layer part with mockups, drag activities and labs, then databases and ERD
+   very slowly, with business rules expressed as constraints. ===== */
+Object.assign(G,{
+ipo:{h:'מערכת מידע כתהליך: קלט, עיבוד, אחסון, פלט',en:'Input, Processing, Storage, Output',p:'כל מערכת מידע מקבלת נתונים, מעבדת אותם, שומרת אותם, ומוציאה תוצאה.',f:'תיאור של מערכת מידע כתהליך בארבעה שלבים: קלט (הנתונים שנכנסים), עיבוד (חישובים, בדיקות והחלטות לפי כללים), אחסון (שמירה של הנתונים לאורך זמן) ופלט (המידע שהמערכת מוציאה למשתמש). שלוש השכבות הן הדרך לבנות את התהליך הזה.',ex:'בהזמנת פיצה: בוחרים מנה (קלט), המחיר מחושב (עיבוד), ההזמנה נשמרת (אחסון), ומתקבל אישור (פלט).',tr:'קלט ופלט עוברים דרך שכבת התצוגה. עיבוד: לוגיקה. אחסון: נתונים.'},
+brule:{h:'חוק עסקי',en:'Business rule',p:'כלל של הארגון, שקובע מה מותר ומה קשור למה.',f:'הוראה שהארגון קבע לגבי האופן שבו הוא פועל, למשל ״כל הזמנה שייכת ללקוח אחד בדיוק״. חוקים עסקיים קובעים את הריבוי בתרשים ה-ERD, ובבסיס הנתונים הם הופכים לאילוצים.',ex:'״לכל עובד מחלקה אחת״, ״סטודנט יכול להירשם לכמה קורסים״, ״אי אפשר לשמור הזמנה בלי לקוח״.',tr:'החוק נקבע בידי הארגון, לא בידי המחשב. אם החוק משתנה, גם מבנה הטבלאות עשוי להשתנות.'},
+constr:{h:'אילוץ',en:'Constraint',p:'כלל שבסיס הנתונים אוכף: הוא מסרב לשמור נתונים שסותרים אותו.',f:'הגבלה המוגדרת בבסיס הנתונים, שמבטיחה שהנתונים יתאימו לחוקים העסקיים: מפתח ראשי ייחודי, מפתח זר שמצביע על רשומה קיימת, ושדה חובה שאינו ריק.',ex:'ניסיון לשמור הזמנה של ״לקוח 999״, שאינו קיים בטבלת הלקוחות, נדחה.',tr:'אילוץ אינו הודעה על המסך. הוא נאכף בשכבת הנתונים, ולכן חל על כל המסכים.'}
+});
+
+const DG_IPO={keys:[['in','📥 קלט','מה נכנס'],['proc','⚙️ עיבוד','מה מחושב ונבדק'],['store','🗄️ אחסון','מה נשמר'],['out','📤 פלט','מה יוצא למשתמש']],
+ items:[['הלקוח בוחר פיצה זוגית ותוספת זיתים','in','הלקוח מזין בחירה: קלט.'],['הלקוח מקליד כתובת למשלוח','in','נתון שנכנס למערכת: קלט.'],
+ ['חישוב המחיר: 62 + 6 תוספת + 12 משלוח','proc','חישוב: עיבוד.'],['בדיקה שהכתובת נמצאת באזור המשלוח','proc','בדיקה לפי כלל: עיבוד.'],
+ ['ההזמנה נרשמת ברשימת ההזמנות של הפיצרייה','store','נשמר לאורך זמן: אחסון.'],['הכתובת נשמרת לפעם הבאה','store','נשמר לאורך זמן: אחסון.'],
+ ['הודעה: ״ההזמנה התקבלה, תגיע בעוד 40 דקות״','out','המידע שהמשתמש מקבל: פלט.'],['קבלה נשלחת לדואר האלקטרוני','out','המידע שיוצא מהמערכת: פלט.']]};
+const DG_REST={keys:[['w','🧾 המלצר','מה רואים'],['k','👨‍🍳 המטבח','מה מחליטים'],['p','🥫 המזווה','מה שומרים']],
+ items:[['מציג את התפריט','w','מה שהלקוח רואה: המלצר.'],['רושם את ההזמנה מהלקוח','w','קבלת ההזמנה מול הלקוח: המלצר.'],['מגיש את החשבון','w','מה שהלקוח מקבל: המלצר.'],
+ ['מכין פסטה לפי מתכון','k','עבודה לפי כללים: המטבח.'],['מוסיף 12 ש״ח על תוספת גבינה','k','חישוב לפי כלל: המטבח.'],['מסרב להכין פסטה אחרי 23:00','k','החלטה לפי כלל: המטבח.'],
+ ['שומר קמח, רוטב וגבינה','p','מה שנשמר: המזווה.'],['מחזיק את המלאי של כל השבוע','p','שמירה לאורך זמן: המזווה.']]};
+const DG_CINE={keys:[['pres','📱 תצוגה','מה רואים ולוחצים'],['logic','⚙️ לוגיקה','כללים וחישובים'],['data','🗄️ נתונים','מה נשמר']],
+ items:[['מפת המושבים באולם, עם המושבים הפנויים בירוק','pres','מה שהמשתמש רואה: תצוגה.'],['הכפתור ״לתשלום״','pres','כפתור: תצוגה.'],['ההודעה ״המושב נבחר״','pres','הודעה על המסך: תצוגה.'],
+ ['כלל: אי אפשר להזמין מושב תפוס','logic','בדיקה לפי כלל: לוגיקה.'],['חישוב הנחת סטודנט של 20%','logic','חישוב: לוגיקה.'],['כלל: עד 10 כרטיסים בהזמנה אחת','logic','כלל: לוגיקה.'],
+ ['רשימת כל ההקרנות, האולמות והשעות','data','נשמר לאורך זמן: נתונים.'],['כל ההזמנות שבוצעו החודש','data','היסטוריה: נתונים.'],['פרטי הלקוחות הרשומים','data','נשמר לאורך זמן: נתונים.']]};
+const mt=(hl)=>{const c=(r,k)=>`<td class="${hl==='t'||(hl==='r'&&r===1)||(hl==='f'&&k===1)||(hl==='v'&&r===2&&k===2)||(hl==='k'&&k===0)?'h':''}"></td>`;return `<table class="mt">${[0,1,2].map(r=>`<tr>${[0,1,2,3].map(k=>c(r,k)).join('')}</tr>`).join('')}</table>`;};
+const DG_WORDS={keys:[['t',mt('t'),''],['r',mt('r'),''],['f',mt('f'),''],['v',mt('v'),''],['k',mt('k'),'']],
+ items:[['טבלה','t','כל המבנה מסומן: טבלה.'],['רשומה (שורה)','r','שורה אחת מסומנת: רשומה.'],['שדה (עמודה)','f','עמודה אחת מסומנת: שדה.'],['ערך (תא)','v','תא אחד מסומן: ערך.'],['מפתח ראשי','k','העמודה הראשונה, המזהה: מפתח ראשי.']]};
+const DG_RULES={keys:[['11','1 : 1','אחד לאחד'],['1n','1 : N','אחד לרבים'],['nm','N : M','רבים לרבים']],
+ items:[['כל הזמנה שייכת ללקוח אחד בדיוק, ולקוח יכול לבצע הזמנות רבות','1n','לקוח אחד, הזמנות רבות; הזמנה אחת, לקוח אחד.'],
+ ['לכל עובד כרטיס עובד אחד, וכל כרטיס שייך לעובד אחד','11','אחד מכל צד.'],
+ ['סטודנט יכול להירשם לכמה קורסים, ובכל קורס לומדים כמה סטודנטים','nm','הרבה מכל צד.'],
+ ['כל דירה נמצאת בבניין אחד, ובבניין דירות רבות','1n','בניין אחד, דירות רבות.'],
+ ['כל משמרת מאוישת בכמה עובדים, ועובד עובד בכמה משמרות בשבוע','nm','הרבה מכל צד.'],
+ ['לכל חשבון בנק מספר אחד, וכל מספר שייך לחשבון אחד','11','אחד מכל צד.'],
+ ['בחברה א׳: כל פריט נקנה מספק אחד בלבד, וספק מספק פריטים רבים','1n','כך קבעה חברה א׳: אחד לרבים.'],
+ ['בחברה ב׳: כל פריט נקנה מכמה ספקים, וכל ספק מספק פריטים רבים','nm','חוק אחר, ריבוי אחר: רבים לרבים.']]};
+
+const BUGS={keys:[['pres','תצוגה','מה רואים'],['logic','לוגיקה','כללים וחישובים'],['data','נתונים','מה נשמר']],
+ items:[['הכפתור ״הזמן״ מוסתר מאחורי תמונה בטלפונים קטנים','pres','בעיה במה שרואים: תצוגה.'],
+ ['אחרי עדכון, לקוחות חוזרים אינם מקבלים הנחה, גם באפליקציה וגם באתר','logic','כלל שהפסיק לעבוד בכל המסכים: לוגיקה.'],
+ ['ההזמנות של אתמול נעלמו, ואף מסך אינו מציג אותן','data','מה שנשמר אבד: נתונים.'],
+ ['המחיר מחושב בלי דמי משלוח, בכל המסכים','logic','חישוב שגוי בכל המסכים: לוגיקה.'],
+ ['האתר מציג טקסט באנגלית במקום בעברית','pres','בעיה במה שרואים: תצוגה.'],
+ ['שני לקוחות קיבלו אותו מספר הזמנה, וההזמנה של אחד מהם נמחקה','data','מספר מזהה שחזר, ורשומה שנדרסה: נתונים.'],
+ ['אפשר להזמין 50 כרטיסים לאותו מושב','logic','כלל שלא נבדק: לוגיקה.'],
+ ['כתובת שלקוח עדכן לפני חודש חזרה לכתובת הישנה','data','נתון שנשמר לא נכון: נתונים.']]};
+
+const SYS3=[
+ {ic:'🏦',t:'אפליקציית בנק',l:['האפליקציה, האתר, הכספומט ומוקד הטלפון','בדיקת יתרה ותקרת העברה, חישוב עמלות וריבית','חשבונות, תנועות, הלוואות ופרטי לקוחות']},
+ {ic:'🎬',t:'הזמנת כרטיסים לקולנוע',l:['מפת המושבים, הכפתור ״לתשלום״ וההודעות','מושב תפוס, הנחת סטודנט, עד 10 כרטיסים','הקרנות, אולמות, מושבים והזמנות']},
+ {ic:'🗂️',t:'CRM: המסך של נועה',l:['תיק הלקוח של 360 מעלות, הכפתור ״חיוג״','ציון ליד חם או קר, תזכורת אוטומטית לחזור ללקוח','לקוחות, פניות, שיחות ורכישות']},
+ {ic:'🏭',t:'ERP: המסך של רינה',l:['המסך ״הזמנת רכש״ והכפתור ״יצירת הזמנה״','ספק עם הסכם, הנחה של 6%, אישור אוטומטי עד 10,000 ש״ח','ספקים, פריטים, הזמנות רכש וחשבוניות']}];
+
+const Q3T=[
+ {lv:1,pic:'📝',topic:'תצוגה',stem:'בטופס ההרשמה לאתר, סטודנט מקליד שם ומספר טלפון בשדות, ולוחץ ״שלח״.',claims:[],ask:'לאיזו שכבה שייכים השדות והכפתור?',
+  o:['שכבת התצוגה','שכבת הלוגיקה העסקית','שכבת הנתונים','לכל השכבות באותה מידה','לאף שכבה'],a:0,
+  ex:['נכונה. שדות וכפתורים הם מה שהמשתמש רואה ומפעיל.','הלוגיקה תבדוק את הנתונים אחרי הלחיצה, אבל הטופס עצמו אינו כלל.','הפרטים יישמרו בשכבת הנתונים, אבל הטופס עצמו אינו נשמר.','לכל שכבה תפקיד אחר.','הטופס הוא חלק מהמערכת.'],fb:'📝',tip:'רואים ולוחצים: תצוגה.'},
+ {lv:2,pic:'🏷️',topic:'לוגיקה',stem:'רשת חנויות רוצה שהמחיר בקופה, באתר ובאפליקציה יחושב תמיד באותו אופן, גם כשהמבצעים משתנים כל שבוע.',claims:[],ask:'היכן נכון לממש את חישוב המבצעים?',
+  o:['בכל מסך בנפרד: בקופה, באתר ובאפליקציה','בשכבת הלוגיקה, פעם אחת, וכל המסכים ישתמשו בה','בשכבת הנתונים, כטבלה של מחירים סופיים לכל לקוח','במחשב של כל קופאי','אין צורך: כל מסך יחשב כרצונו'],a:1,
+  ex:['שלושה חישובים נפרדים עלולים לתת שלושה מחירים שונים.','נכונה. כלל אחד, במקום אחד, וכל המסכים מציגים את אותה תוצאה.','שכבת הנתונים שומרת את המחירים והמבצעים, אבל החישוב עצמו הוא לוגיקה.','זה מחזיר אותנו לכלל שונה בכל מקום.','זה בדיוק מה שהרשת רוצה למנוע.'],fb:'🏷️',tip:'כלל אחד, במקום אחד.'},
+ {lv:3,pic:'🔁',topic:'טענות',stem:'לפניכם מספר טענות על מערכת מידע כתהליך ועל שלוש השכבות:',claims:['קלט ופלט עוברים דרך שכבת התצוגה.','העיבוד, כמו חישוב מחיר, מתבצע בשכבת הלוגיקה.','האחסון לאורך זמן מתבצע בשכבת התצוגה, משום שהמשתמש רואה בה את ההזמנה.'],ask:CLQ,
+  o:['טענה 1 בלבד','טענות 1 ו-2','טענות 2 ו-3','כל הטענות נכונות','כל יתר האפשרויות שגויות'],a:1,
+  ex:['גם טענה 2 נכונה.','נכונה. טענה 3 שגויה: האחסון מתבצע בשכבת הנתונים. התצוגה רק מציגה את מה שנשמר שם.','טענה 3 שגויה.','טענה 3 שגויה.','אחת האפשרויות האחרות נכונה.'],fb:'🔁',tip:'קלט ופלט: תצוגה. עיבוד: לוגיקה. אחסון: נתונים.'}];
+mvAns(Q3T,[0,3,1]);
+
+/* closing practice: drop the two CRM/ERP questions (that part moved out of this lesson), add two on business rules */
+Q6.splice(Q6.findIndex(q=>q.topic==='הסקה'),1);Q6.splice(Q6.findIndex(q=>q.topic==='CRM מול ERP'),1);
+Q6.push(
+ {lv:2,pic:'📜',topic:'חוק עסקי',stem:'בחברת הסעות נקבע: ״כל נסיעה מבוצעת ברכב אחד, ורכב מבצע נסיעות רבות.״',claims:[],ask:'מה הריבוי בין רכב לנסיעה, ובאיזו טבלה יישמר המפתח הזר?',
+  o:['אחד לאחד; בשתי הטבלאות','אחד לרבים; בטבלת הנסיעות יישמר מספר הרכב','אחד לרבים; בטבלת הרכבים יישמרו כל מספרי הנסיעות','רבים לרבים; בטבלה מקשרת','אין קשר בין רכב לנסיעה'],a:1,
+  ex:['רכב מבצע נסיעות רבות, ולכן זה אינו אחד לאחד.','נכונה. החוק העסקי קובע אחד לרבים, והמפתח הזר נשמר בצד של ה״רבים״.','שדה אחד אינו יכול להכיל רשימה של מספרים.','כל נסיעה ברכב אחד בלבד, ולכן זה אינו רבים לרבים.','החוק מתאר קשר ברור.'],fb:'📜',tip:'החוק העסקי קובע את הריבוי.'},
+ {lv:3,pic:'🛡️',topic:'אילוצים',stem:'לפניכם מספר טענות על אילוצים בבסיס נתונים:',claims:['ניסיון לשמור שני לקוחות עם אותו מספר לקוח יידחה, משום שזה המפתח הראשי.','ניסיון לשמור הזמנה של לקוח שאינו קיים בטבלת הלקוחות יידחה, משום שהמפתח הזר חייב להצביע על רשומה קיימת.','אילוץ הוא הודעה שמופיעה רק באפליקציה, ולכן אפשר לעקוף אותו דרך האתר.'],ask:CLQ,
+  o:['טענה 1 בלבד','טענות 1 ו-2','טענות 2 ו-3','כל הטענות נכונות','כל הטענות שגויות'],a:1,
+  ex:['גם טענה 2 נכונה.','נכונה. טענה 3 שגויה: האילוץ נאכף בשכבת הנתונים, ולכן הוא חל על כל המסכים.','טענה 3 שגויה.','טענה 3 שגויה.','טענות 1 ו-2 נכונות.'],fb:'🛡️',tip:'אילוץ נאכף בשכבת הנתונים, לכולם.'});
+mvAns(Q6,[,,,,,,,,,,3,2]);
+Q6.sort((a,b)=>a.lv-b.lv);
 /* ---------- helpers ---------- */
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -4262,7 +4533,7 @@ new MutationObserver(ms=>ms.forEach(m=>{const el=m.target;if(el.classList&&el.cl
   setTimeout(()=>{el.classList.add('gone');delete el.dataset.t;},6500);}})).observe(stage,{attributes:true,subtree:true,attributeFilter:['class']});
 
 /* ---------- fit: enlarge the body of a static slide until it uses the height of the slide ---------- */
-function fitSlides(){const SKIP='.gcard,.swdeck,#pq,#locks,#pollq,.erpx,.sim,.qz,#casesteps,#jrn,.dch,#tftxt,.tedin,.defin,.pd-in';
+function fitSlides(){const SKIP='.dg,.l6-rlab,.l6-dlab,.l6-clab,.l6-sys,.gcard,.swdeck,#pq,#locks,#pollq,.erpx,.sim,.qz,#casesteps,#jrn,.dch,#tftxt,.tedin,.defin,.pd-in';
  slides.forEach(s=>{if(s.classList.contains('dark')||s.classList.contains('ted')||s.querySelector(SKIP)||s.querySelector(':scope>.fit'))return;
   const h2=s.querySelector(':scope>h2');if(!h2)return;const w=document.createElement('div');w.className='fit';
   let n=h2.nextSibling;const mv=[];while(n){if(!(n.nodeType===1&&(n.classList.contains('ft')||n.classList.contains('l2-pop'))))mv.push(n);n=n.nextSibling;}
@@ -4400,7 +4671,7 @@ quizL3('qt6',QT6);quizL3('q6',Q6);
 /* step-driven highlights: a [data-k] box inside a slide gets data-k = number of revealed steps (.st.show) in that
    slide, so CSS can highlight rows, columns and cells as the lecturer clicks. An optional [data-caps] list of
    captions (separated by |) shows the caption of the current step. */
-$$('[data-k]').forEach(box=>{const sl=box.closest('.slide');if(!sl)return;const caps=(box.dataset.caps||'').split('|');const cap=$('.l6-cap',sl);
+$$('[data-steps]').forEach(box=>{const sl=box.closest('.slide');if(!sl)return;const caps=(box.dataset.caps||'').split('|');const cap=$('.l6-cap',sl);
  const sync=()=>{const k=$$('.st.show',sl).length;box.dataset.k=k;if(cap&&caps.length>1){const t=caps[Math.min(k,caps.length-1)];cap.innerHTML=t;cap.classList.toggle('on',!!t);}};
  new MutationObserver(sync).observe(sl,{attributes:true,subtree:true,attributeFilter:['class']});sync();});
 
@@ -4413,6 +4684,65 @@ $$('[data-k]').forEach(box=>{const sl=box.closest('.slide');if(!sl)return;const 
   const mine=CAFE.ord.filter(o=>o[4]===cur),c=CAFE.cust.find(x=>x[0]===cur);
   $('.dbx-r',root).innerHTML=cur?`<b>${c[1]} (לקוח ${cur})</b>: ${mine.length} הזמנות, סך הכול ${money(mine.reduce((s,o)=>s+o[3],0))}. המערכת מצאה אותן לפי המפתח הזר: כל הזמנה שבה ״מספר לקוח״ = ${cur}.`:'👆 לחצו על לקוח בטבלה הימנית, וראו אילו הזמנות שלו.';}
  root.addEventListener('click',e=>{const r=e.target.closest('[data-c]');if(r){cur=+r.dataset.c;draw();}});draw();})();
+
+/* ===== rebuilt 4.12.2026: drag-and-drop sorting, the rules lab, the growing orders table, systems tabs, constraint lab ===== */
+clsGame('s-bugs',BUGS,6);quizL3('q3t',Q3T);
+
+/* drag-and-drop sorter: drag a card (mouse or finger) into a box, or click a card and then a box; "בדיקה" marks every card */
+function dragSort(id,set){const root=$('#'+id);if(!root)return;const NM={};set.keys.forEach(k=>NM[k[0]]=k);
+ const pool=$('.dg-pool',root),zones=$('.dg-zones',root),msg=$('.dg-msg',root);let sel=null;
+ function build(){pool.innerHTML='';zones.style.gridTemplateColumns=`repeat(${set.keys.length},1fr)`;
+  zones.innerHTML=set.keys.map(k=>`<div class="dz" data-k="${k[0]}"><div class="dz-h">${k[1]}${k[2]?`<small>${k[2]}</small>`:''}</div><div class="dz-l"></div></div>`).join('');
+  shuffleA(set.items.map((_,j)=>j)).forEach(j=>{const it=set.items[j];const c=document.createElement('div');c.className='dg-c';c.dataset.k=it[1];c.dataset.x=it[2];c.innerHTML=`<span>${it[0]}</span>`;pool.appendChild(c);});
+  msg.textContent='גררו כל כרטיס לתיבה המתאימה, או לחצו על כרטיס ואז על תיבה.';sel=null;}
+ function place(c,dz){(dz?$('.dz-l',dz):pool).appendChild(c);c.classList.remove('ok','bad','sel');const s=c.querySelector('small');if(s)s.remove();sel=null;}
+ root.addEventListener('pointerdown',e=>{const c=e.target.closest('.dg-c');if(!c)return;e.preventDefault();const r=c.getBoundingClientRect();
+  const g=c.cloneNode(true);g.className='dg-c dg-ghost';g.style.width=r.width+'px';document.body.appendChild(g);
+  const ox=e.clientX-r.left,oy=e.clientY-r.top;let moved=false;const mv=ev=>{moved=moved||Math.abs(ev.clientX-e.clientX)+Math.abs(ev.clientY-e.clientY)>6;g.style.left=(ev.clientX-ox)+'px';g.style.top=(ev.clientY-oy)+'px';};mv(e);c.classList.add('drag');
+  const up=ev=>{document.removeEventListener('pointermove',mv);document.removeEventListener('pointerup',up);g.remove();c.classList.remove('drag');
+   if(!moved){if(sel===c){c.classList.remove('sel');sel=null;}else{if(sel)sel.classList.remove('sel');sel=c;c.classList.add('sel');}return;}
+   const t=document.elementFromPoint(ev.clientX,ev.clientY);const dz=t&&t.closest('.dz');if(dz&&root.contains(dz))place(c,dz);else if(t&&t.closest('.dg-pool'))place(c,null);};
+  document.addEventListener('pointermove',mv);document.addEventListener('pointerup',up);});
+ root.addEventListener('click',e=>{const dz=e.target.closest('.dz');if(dz&&sel&&!e.target.closest('.dg-c'))place(sel,dz);});
+ $('.dg-check',root).onclick=()=>{let ok=0,n=0;$$('.dz',root).forEach(dz=>$$('.dg-c',dz).forEach(c=>{n++;const good=c.dataset.k===dz.dataset.k;c.classList.toggle('ok',good);c.classList.toggle('bad',!good);if(good)ok++;
+   if(!c.querySelector('small'))c.insertAdjacentHTML('beforeend',`<small>${good?'✓ ':'✗ '}${c.dataset.x}</small>`);}));
+  const left=$$('.dg-c',pool).length;msg.innerHTML=`<b>${ok} מתוך ${n+left} נכונים.</b> ${left?`נותרו ${left} כרטיסים למיון. `:''}${ok===n+left?'כל הכבוד! 🎉':'כרטיס אדום: גררו אותו לתיבה אחרת.'}`;if(ok===n+left)confetti(18);};
+ $('.dg-reset',root).onclick=build;build();}
+dragSort('dg-ipo',DG_IPO);dragSort('dg-rest',DG_REST);dragSort('dg-cine',DG_CINE);dragSort('dg-words',DG_WORDS);dragSort('dg-rules',DG_RULES);
+
+/* the logic lab: the same screen, different inputs, and the rules decide */
+(function(){const root=$('#rlab');if(!root)return;const v=n=>$('[name="'+n+'"]',root);
+ function run(){const sum=+v('sum').value||0,ret=v('ret').checked,zone=v('zone').value,late=v('late').value==='1';
+  const rules=[];let block='';
+  rules.push([sum>=50,`מינימום הזמנה 50 ש״ח: ${sum>=50?'עומד':'לא עומד'} (${sum} ש״ח)`]);if(sum<50)block='מינימום הזמנה: 50 ש״ח';
+  rules.push([zone==='in',`אזור משלוח: ${zone==='in'?'בתוך האזור':'מחוץ לאזור'}`]);if(zone!=='in')block=block||'אין משלוחים לכתובת זו';
+  rules.push([!late,`שעה: ${late?'אחרי 23:00, המטבח סגור':'לפני 23:00'}`]);if(late)block=block||'המטבח סגור. נתראה מחר!';
+  const fee=sum>=100?0:12,disc=ret?Math.round(sum*0.10*100)/100:0,tot=Math.round((sum-disc+fee)*100)/100;
+  rules.push([true,`דמי משלוח: ${fee?'12 ש״ח (הזמנה מתחת ל-100)':'חינם (הזמנה מ-100 ש״ח)'}`]);rules.push([true,`הנחת לקוח חוזר: ${ret?`10%, כלומר ${disc} ש״ח`:'אין'}`]);
+  $('.rl-rules',root).innerHTML=rules.map(r=>`<li class="${r[0]?'y':'n'}"><i>${r[0]?'✓':'✗'}</i>${r[1]}</li>`).join('');
+  $('.rl-phone',root).innerHTML=block?`<div class="ph-err">⛔ ${block}</div>`:`<div class="ph-ok">✅ ההזמנה התקבלה!</div><div class="ph-sum">סכום: ${sum} ש״ח<br>${ret?`הנחה: ${disc}−<br>`:''}משלוח: ${fee}<br><b>לתשלום: ${tot} ש״ח</b></div>`;}
+ root.addEventListener('input',run);root.addEventListener('change',run);run();})();
+
+/* the data layer: every new order becomes a row that stays */
+(function(){const root=$('#dlab');if(!root)return;let n=5512;const names=['נועה','אבי','מאיה','יוסי','דנה','עומר','שירה'],dishes=['פסטה','פיצה','סלט','המבורגר','סושי'];
+ const rows=[[5510,'מאיה','סלט',46],[5511,'אבי','פיצה',62]];
+ function draw(nw){$('tbody',root).innerHTML=rows.map((r,i)=>`<tr class="${nw&&i===rows.length-1?'new':''}"><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');$('.dl-n',root).textContent=rows.length;}
+ $('.dl-add',root).onclick=()=>{n++;rows.push([n,names[n%names.length],dishes[n%dishes.length],40+(n*7)%50]);if(rows.length>7)rows.shift();draw(1);};
+ $('.dl-close',root).onclick=()=>{const p=$('.dl-app',root);p.classList.add('off');setTimeout(()=>p.classList.remove('off'),1600);};draw();})();
+
+/* three layers in systems you know: tabs */
+(function(){const root=$('#sys3');if(!root)return;let cur=0;
+ function draw(){$('.s3-tabs',root).innerHTML=SYS3.map((s,i)=>`<button class="${i===cur?'on':''}" data-s="${i}">${s.ic} ${s.t}</button>`).join('');
+  const s=SYS3[cur];$('.s3-body',root).innerHTML=[['📱','תצוגה','l1'],['⚙️','לוגיקה','l2'],['🗄️','נתונים','l3']].map((x,i)=>`<div class="s3-row ${x[2]}" style="--i:${i}"><b>${x[0]} ${x[1]}</b><span>${s.l[i]}</span></div>`).join('');}
+ root.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){cur=+b.dataset.s;draw();}});draw();})();
+
+/* constraint lab: try to save an order; the database checks the rules */
+(function(){const root=$('#clab');if(!root)return;const ids=new Set(CAFE.ord.map(o=>o[0])),cust=new Set(CAFE.cust.map(c=>c[0]));
+ $('.cl-save',root).onclick=()=>{const on=$('[name="on"]',root).value.trim(),cn=$('[name="cn"]',root).value.trim();const out=[];let ok=true;
+  if(!on){ok=false;out.push(['✗','מספר הזמנה ריק','מפתח ראשי אינו יכול להיות ריק.']);}else if(ids.has(+on)){ok=false;out.push(['✗',`הזמנה ${on} כבר קיימת`,'מפתח ראשי ייחודי: ״לכל הזמנה מספר משלה״.']);}else out.push(['✓',`מספר ${on} פנוי`,'מפתח ראשי ייחודי.']);
+  if(!cn){ok=false;out.push(['✗','מספר לקוח ריק','שדה חובה: ״אין הזמנה בלי לקוח״.']);}else if(!cust.has(+cn)){ok=false;out.push(['✗',`לקוח ${cn} אינו קיים`,'מפתח זר חייב להצביע על לקוח קיים.']);}else out.push(['✓',`לקוח ${cn} קיים`,'המפתח הזר מצביע על רשומה קיימת.']);
+  if(ok)ids.add(+on);
+  $('.cl-out',root).innerHTML=`<div class="cl-v ${ok?'y':'n'}">${ok?'✅ נשמר בבסיס הנתונים':'⛔ בסיס הנתונים סירב לשמור'}</div>`+out.map(o=>`<p class="${o[0]==='✓'?'y':'n'}"><b>${o[0]} ${o[1]}</b><small>${o[2]}</small></p>`).join('');};})();
 /* ---------- escape room (guarded) */
 try{
 (function(){const WORD='לקוחות';let k=0;const tried=ESC.map(()=>new Set());
