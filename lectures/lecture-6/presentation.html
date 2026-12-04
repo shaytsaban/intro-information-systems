@@ -2155,6 +2155,10 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 .l6-cou .cou-pic img{height:100%;width:100%;object-fit:contain;display:block}
 .l6-cou .cou-meme .mb{font-size:24px;padding:10px 18px 12px}
 .l6-cou .cou-meme .mb small{font-size:19px}
+/* claim-by-claim solution (4.12.2026) */
+.qz-cx{border-radius:12px;background:#f6f8fc;padding:8px 10px;margin:4px 0 8px}
+.qz-cx p{margin:0 0 5px;font-size:15px;line-height:1.42}.qz-cx p:last-child{margin-bottom:0}
+.qz-cx p.t b{color:#167a43}.qz-cx p.f b{color:#b3261e}
 </style>
 </head>
 <body>
@@ -2667,541 +2671,25 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
       <div class="card xs-chk"><b>✔ בדקו את עצמכם</b><p class="xs-st">״בגיליון אחד לכל הנתונים, עדכון טלפון בשורה אחת מספיק.״</p><p class="hint" style="font-size:15px;margin:6px 0 8px">כתבו בצ׳אט: נכון או לא נכון?</p><button class="btn xs-rev">🔍 חשיפת התשובה</button><div class="xs-ans"><b>לא נכון.</b> הטלפון רשום בכל שורה של הלקוח. עדכון חלקי יוצר סתירה.</div></div>
     </div>
   </div>
-  <div class="xs-next">➜ בחלק הבא: כיצד יודעים בוודאות על איזה לקוח מדובר, ואיך המספר מחבר בין הטבלאות.</div>
+  <div class="xs-next">➜ עכשיו: תרגול עצמי, ושיעור 6 בשקף אחד. בשיעור הבא: מפתחות, ותוכנית לבסיס הנתונים.</div>
 </section>
 
-<section class="slide dark pd" id="p6-3" data-title="פתיחת חלק 3: מפתחות: ראשי וזר" style="--pc:#3f6fe0">
-  <div class="pd-num">3</div>
-  <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 6 · חלק 3 מתוך 4</div>
-    <h1 class="pd-h">מפתחות: ראשי וזר</h1>
-    <p class="pd-q"><b>שאלת החלק:</b> כיצד יודעים בוודאות על איזו רשומה מדובר, וכיצד מחברים בין טבלאות?</p><p class="pd-prev">בחלק הקודם נולד ״מספר לקוח״. עכשיו נבין למה הוא כל כך חשוב.</p>
-    <div class="pd-cols">
-      <div class="pd-box"><b>מה נלמד בחלק הזה</b><ul><li>כיצד מזהים דבר אחד מתוך רבים, בחיים</li><li>מפתח ראשי: שלושה תנאים, ובודק מפתחות</li><li>למה לקשר בין טבלאות, ואיך נולד מפתח זר</li><li>עוקבים אחרי החוט, ומה קורה כשהוא נקרע</li></ul></div>
-      <div class="pd-box" style="flex:.7"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="pk">מפתח ראשי</span><span class="term" data-t="fk">מפתח זר</span><span class="term" data-t="dbase">בסיס נתונים</span><span class="term" data-t="dbms">מערכת לניהול בסיס נתונים</span></div></div>
-    </div>
-  </div>
-  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>מערכת מידע מבפנים</span></div><div class="pd-st past"><i>2</i><span>בסיס נתונים: מגיליון לטבלאות</span></div><div class="pd-st cur"><i>3</i><span>מפתחות: ראשי וזר</span></div><div class="pd-st "><i>4</i><span>ERD וחוקים עסקיים</span></div></div>
-</section>
-
-<section class="slide" id="e6-idlife" data-title="כיצד מזהים דבר אחד מתוך רבים">
-  <div class="kick">חלק 3 · מהחיים</div>
-  <h2>כיצד מזהים דבר אחד מתוך רבים? מתחילים בחדר ההמתנה</h2>
-  <div class="l6-idl">
-    <div class="card st l6-wait"><b>🏥 בחדר ההמתנה של קופת החולים</b><p>האחות קוראת: ״יוסי כהן, להיכנס בבקשה!״, ו<b>שני אנשים קמים</b>.</p><div class="l6-twins"><span>👨‍🦱 יוסי כהן</span><span>👨‍🦱 יוסי כהן</span></div></div>
-    <div class="card st l6-wait2"><b>🪪 הפתרון של האחות</b><p>״מה מספר תעודת הזהות?״ עכשיו ברור מי נכנס. השם אינו מזהה בוודאות. המספר מזהה.</p></div>
-    <div class="st l6-ids"><div><i>🪪</i><b>תעודת זהות</b><small>אדם</small></div><div><i>🎓</i><b>מספר סטודנט</b><small>סטודנט במכללה</small></div><div><i>🚗</i><b>מספר רישוי</b><small>רכב</small></div><div><i>📦</i><b>מספר משלוח</b><small>חבילה בדואר</small></div><div><i>🧾</i><b>מספר הזמנה</b><small>הזמנה באתר</small></div><div><i>🏦</i><b>מספר חשבון</b><small>חשבון בנק</small></div></div>
-    <div class="card st l6-idk">🔑 <b>הרעיון:</b> כשחשוב לדעת בוודאות על מי, או על מה, מדובר, נותנים לכל אחד <b>מספר משלו</b>. בבסיס נתונים קוראים לזה <b>מפתח</b>.</div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> איזה מספר מזהה אתכם במכללה? ובקופת החולים? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">במכללה: מספר הסטודנט. בקופת החולים: מספר תעודת הזהות. בשני המקרים, השם אינו מספיק: שמות חוזרים.</div></div>
-</section>
-
-<section class="slide" id="e6-pkwhy" data-title="גם אצל יעל: שני יוסי כהן">
-  <div class="kick">חלק 3 · הבעיה</div>
-  <h2>גם אצל יעל: נרשם לקוח חדש, וגם הוא יוסי כהן</h2>
-  <div class="l6-pkw">
-    <div class="st"><div class="l6-tt">👥 טבלת הלקוחות של ״גפן״ · <span>לקוח 104 נרשם היום</span></div><table class="l6-tb pkw"><tr><th>מספר לקוח</th><th>שם</th><th>עיר</th><th>טלפון</th></tr>
-      <tr><td>101</td><td>דנה לוי</td><td>חיפה</td><td dir="ltr">050-7654321</td></tr><tr><td>102</td><td>אבי כהן</td><td>תל אביב</td><td dir="ltr">052-3456789</td></tr>
-      <tr><td>103</td><td>יוסי כהן</td><td>באר שבע</td><td dir="ltr">054-9876543</td></tr><tr class="nw"><td>104</td><td>יוסי כהן</td><td>חיפה</td><td dir="ltr">053-1112223</td></tr></table>
-      <div class="card l6-inv">📨 יעל רוצה לשלוח חשבונית ל״יוסי כהן״. <b>לאיזה מהם?</b></div></div>
-    <div class="l6-try">
-      <div class="st n"><b>לפי שם?</b><span>✗ שני ״יוסי כהן״.</span></div>
-      <div class="st n"><b>לפי עיר?</b><span>✗ שני לקוחות גרים בחיפה.</span></div>
-      <div class="st w"><b>לפי טלפון?</b><span>⚠️ שונה כרגע, אבל מספר טלפון מתחלף.</span></div>
-      <div class="st y"><b>לפי מספר לקוח?</b><span>✓ 103 או 104. בלי שום ספק.</span></div>
-      <div class="card st l6-def"><b>🔑 <span class="term" data-t="pk">מפתח ראשי</span> <span class="ltr">(Primary key)</span></b><p>השדה שמזהה <b>כל רשומה בוודאות</b>. בטבלת הלקוחות: מספר לקוח.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" id="e6-pk3" data-title="שלושה תנאים למפתח ראשי">
-  <div class="kick">חלק 3 · הגדרה</div>
-  <h2>מפתח ראשי: שלושה תנאים, וכל אחד עם דוגמה</h2>
-  <div class="l6-conds">
-    <div class="card st l6-cond"><span class="cn">1</span><b>ייחודי</b><p>אין שתי רשומות עם אותו ערך.</p><div class="cd-demo"><table class="l6-tb mini"><tr><th>שם</th></tr><tr><td class="bad">יוסי כהן</td></tr><tr><td class="bad">יוסי כהן</td></tr></table></div><div class="cd-v">✗ שם חוזר, ולכן אינו מפתח.</div></div>
-    <div class="card st l6-cond"><span class="cn">2</span><b>תמיד מלא</b><p>אין רשומה שבה השדה ריק.</p><div class="cd-demo"><table class="l6-tb mini"><tr><th>דואר אלקטרוני</th></tr><tr><td dir="ltr">dana@mail.com</td></tr><tr><td class="bad">ריק</td></tr></table></div><div class="cd-v">✗ לאבי אין דואר אלקטרוני.</div></div>
-    <div class="card st l6-cond"><span class="cn">3</span><b>אינו משתנה</b><p>הערך נשאר כל עוד הרשומה קיימת.</p><div class="cd-demo"><table class="l6-tb mini"><tr><th>הטלפון של דנה</th></tr><tr><td dir="ltr"><s>050-1234567</s></td></tr><tr><td class="bad" dir="ltr">050-7654321</td></tr></table></div><div class="cd-v">✗ דנה החליפה מספר.</div></div>
-  </div>
-  <div class="card st l6-auto">💡 <b>וכשאין שדה טבעי שעומד בשלושת התנאים?</b> המערכת ממציאה אחד: <b>מספר רץ</b>. לקוחה חדשה נרשמת, והמערכת נותנת לה את המספר הבא: <span class="l6-105">105</span> ייחודי, תמיד מלא, ולעולם אינו משתנה.</div>
-</section>
-
-<section class="slide" id="e6-pktest" data-title="בודק המפתחות">
-  <div class="kick">חלק 3 · מעבדה</div>
-  <h2>בודק המפתחות: לחצו על שדה, ובדקו אם הוא יכול להיות מפתח ראשי</h2>
-  <p class="sub st" style="font-size:18px">טבלת הסטודנטים של המכללה. לחצו על כותרת של עמודה, והבודק יעבור על שלושת התנאים.</p>
-  <div class="l6-pkt st" id="pkt"><div class="pk-tb"></div><div class="card pk-res"><p class="hint" style="font-size:18px">👆 לחצו על כותרת של עמודה.</p></div></div>
-  <div class="card ez-bot st">💬 <b>בזום:</b> לפני כל לחיצה, כתבו בצ׳אט: ״מתאים״ או ״לא מתאים״, ולמה. נסו את כל חמשת השדות.</div>
-</section>
-
-<section class="slide" id="s-qpk" data-title="שאלות בסגנון הבחינה: מפתח ראשי">
-  <div class="kick">חלק 3 · שאלות בסגנון הבחינה</div>
-  <h2>חמש שאלות בסגנון הבחינה על מפתח ראשי, מהקל אל הקשה</h2>
-  <div class="qz" id="qpk"></div>
-</section>
-
-<section class="slide" id="e6-whylink" data-title="למה בכלל לקשר בין טבלאות">
-  <div class="kick">חלק 3 · מבוא</div>
-  <h2>למה בכלל צריך לקשר בין טבלאות?</h2>
-  <div class="l6-wl">
-    <div class="card st l6-wlq">🛵 <b>השליח של ״גפן״ צריך להתקשר למי שהזמין את 5003.</b> ההזמנה נמצאת בטבלת ההזמנות. הטלפון נמצא בטבלת הלקוחות. איך עוברים מאחת לשנייה?</div>
-    <div class="st l6-wlt"><table class="l6-tb mini"><tr><th>מס׳ הזמנה</th><th>מוצר</th></tr><tr class="hl"><td>5003</td><td>כריך טונה</td></tr></table><span class="gap">❓</span><table class="l6-tb mini"><tr><th>מספר לקוח</th><th>שם</th><th>טלפון</th></tr><tr><td>101</td><td>דנה לוי</td><td dir="ltr">050-7654321</td></tr><tr><td>102</td><td>אבי כהן</td><td dir="ltr">052-3456789</td></tr></table></div>
-    <div class="card st n">✗ <b>רעיון א: להעתיק לכל הזמנה את השם והטלפון.</b> חזרנו לכפילות, ולכל חמש הבעיות של הגיליון.</div>
-    <div class="card st y">✓ <b>רעיון ב: לרשום בכל הזמנה רק את מספר הלקוח, 101.</b> מספר קצר אחד, שמוביל לכל הפרטים.</div>
-    <div class="card st l6-wlk">🔗 לשדה הזה, שמחבר הזמנה ללקוח, קוראים <b><span class="term" data-t="fk">מפתח זר</span></b>. בשקף הבא: איך הוא נולד.</div>
-  </div>
-</section>
-
-<section class="slide" id="e6-fkbirth" data-title="הדגמה: כך נולד מפתח זר">
-  <div class="kick">חלק 3 · הדגמה</div>
-  <h2>כך נולד מפתח זר: המפתח הראשי ״עובר״ לטבלה האחרת</h2>
-  <div class="l6-fb" data-steps data-caps="לחצו ״הבא״.|בטבלת הלקוחות: המפתח הראשי, מספר לקוח.|בטבלת ההזמנות: עמודה חדשה, ״מספר לקוח״. בינתיים ריקה.|המפתח של דנה, 101, נכתב בכל הזמנה שלה: 5001, 5003 ו-5005.|וכך לכל לקוח: 102 לאבי, 103 ליוסי.|זה מפתח זר: מפתח ראשי של טבלה אחת, שנשמר בטבלה אחרת.|ו-101 חוזר שלוש פעמים בטבלת ההזמנות. זה תקין.">
-    <div class="st"><div class="l6-tt">👥 לקוחות</div><table class="l6-tb"><tr><th class="pkh">🔑 מספר לקוח</th><th>שם</th><th>טלפון</th></tr><tr><td class="pkc a">101</td><td>דנה לוי</td><td dir="ltr">050-7654321</td></tr><tr><td class="pkc b">102</td><td>אבי כהן</td><td dir="ltr">052-3456789</td></tr><tr><td class="pkc b">103</td><td>יוסי כהן</td><td dir="ltr">054-9876543</td></tr></table></div>
-    <div class="fb-mid"><span class="st fb-a">101 ⟵</span><span class="st fb-b">102, 103 ⟵</span></div>
-    <div class="st"><div class="l6-tt">🧾 הזמנות</div><table class="l6-tb"><tr><th>מס׳ הזמנה</th><th>מוצר</th><th class="fkh">🔗 מספר לקוח</th></tr><tr><td>5001</td><td>קפה הפוך</td><td class="fkv a"><span>101</span></td></tr><tr><td>5002</td><td>עוגת גבינה</td><td class="fkv b"><span>102</span></td></tr><tr><td>5003</td><td>כריך טונה</td><td class="fkv a"><span>101</span></td></tr><tr><td>5004</td><td>קפה הפוך</td><td class="fkv b"><span>103</span></td></tr><tr><td>5005</td><td>סלט יווני</td><td class="fkv a"><span>101</span></td></tr></table></div>
-  </div>
-  <div class="l6-cap"></div>
-  <div class="l6-fbd"><div class="card st">🔗 <b><span class="term" data-t="fk">מפתח זר</span> <span class="ltr">(Foreign key)</span>:</b> שדה בטבלה אחת, שמכיל ערך של מפתח ראשי מטבלה אחרת. הוא אומר: ״ההזמנה הזו שייכת ללקוח הזה״.</div>
-    <div class="card st w">🔁 <b>101 חוזר שלוש פעמים</b> בטבלת ההזמנות, כי דנה הזמינה שלוש פעמים. בטבלת הלקוחות הוא מופיע פעם אחת בלבד.</div></div>
-</section>
-
-<section class="slide" id="e6-pkfk" data-title="השוואה: מפתח ראשי ומפתח זר">
-  <div class="kick">חלק 3 · השוואה</div>
-  <h2>מפתח ראשי ומפתח זר, זה לצד זה</h2>
-  <table class="l6-pf"><tr><th></th><th>🔑 מפתח ראשי</th><th>🔗 מפתח זר</th></tr>
-    <tr class="st"><th>מה תפקידו?</th><td>מזהה כל רשומה בטבלה שלו</td><td>מחבר רשומה לרשומה בטבלה אחרת</td></tr>
-    <tr class="st"><th>היכן הוא נמצא?</th><td>בטבלה שהוא מזהה: ״מספר לקוח״ בטבלת הלקוחות</td><td>בטבלה אחרת: ״מספר לקוח״ בטבלת ההזמנות</td></tr>
-    <tr class="st"><th>האם הערך חוזר?</th><td>לעולם לא</td><td>כן, כמה פעמים שצריך</td></tr>
-    <tr class="st"><th>על איזו שאלה הוא עונה?</th><td>״מי אני?״</td><td>״למי אני שייך?״</td></tr>
-    <tr class="st"><th>מהחיים</th><td>מספר תעודת הזהות שלכם, בתעודה עצמה</td><td>אותו מספר, כשאתם רושמים אותו בטופס של קופת החולים</td></tr>
-  </table>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> בטבלת ״תורים״ של מרפאה יש שדות: מספר תור, תאריך, ומספר מטופל. מי המפתח הראשי, ומי המפתח הזר? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>מספר תור:</b> המפתח הראשי, כי הוא מזהה כל תור. <b>מספר מטופל:</b> מפתח זר, שמצביע על טבלת המטופלים. למטופל אחד יכולים להיות תורים רבים, ולכן הוא חוזר.</div></div>
-</section>
-
-<section class="slide" id="e6-fk" data-title="הדגמה: מפתח זר">
-  <div class="kick">חלק 3 · הדגמה</div>
-  <h2>עוקבים אחרי החוט: לחצו על לקוח, וראו את ההזמנות שלו</h2>
-  <div class="card st l6-fkdef">🔗 <b><span class="term" data-t="fk">מפתח זר</span></b> <span class="ltr">(Foreign key)</span>: שדה בטבלה אחת, שמכיל את המפתח הראשי של טבלה אחרת. בטבלת ההזמנות, <b>״מספר לקוח״</b> הוא מפתח זר: הוא מצביע על הלקוח שביצע את ההזמנה.</div>
-  <div class="l6-dbx st" id="dbx"><div class="l6-res dbx-r"></div>
-    <div><div class="l6-tt">👥 לקוחות</div><table class="l6-tb dbx-c"></table></div>
-    <div><div class="l6-tt">🧾 הזמנות</div><table class="l6-tb dbx-o"></table></div>
-  </div>
-  
-</section>
-
-<section class="slide" id="e6-fkbreak" data-title="כשהחוט נקרע">
-  <div class="kick">חלק 3 · מה יכול להשתבש</div>
-  <h2>ומה קורה כשהחוט מוביל לשום מקום?</h2>
-  <div class="l6-brk">
-    <div class="card st"><b>🧾 הזמנה של לקוח שאינו קיים</b><p>הזמנה 5008 נרשמה עם מספר לקוח <b>999</b>. בטבלת הלקוחות אין לקוח 999.</p><div class="l6-orph">5008 ⟵ 999 ⟵ ❓</div><p class="r">למי לשלוח? ממי לגבות? ההזמנה ״יתומה״.</p></div>
-    <div class="card st"><b>🗑️ לקוח שנמחק</b><p>יעל מוחקת את דנה מטבלת הלקוחות. ההזמנות 5001, 5003 ו-5005 עדיין מצביעות על <b>101</b>.</p><div class="l6-orph">5001, 5003, 5005 ⟵ 101 ⟵ ❓</div><p class="r">החוט נקרע: ההזמנות מצביעות על לקוח שכבר אינו קיים.</p></div>
-  </div>
-  <div class="card st l6-guard">🛡️ <b>הפתרון:</b> בסיס הנתונים <b>שומר על החוטים</b>. הוא יסרב לשמור הזמנה של לקוח שאינו קיים, ויסרב למחוק לקוח שיש לו הזמנות. נראה את זה במעבדה, בחלק הבא.</div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> מה עדיף לחברה: שהמערכת תסרב מיד, או שתשמור ותתקנו אחר כך? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>שתסרב מיד.</b> נתון שגוי שנשמר מתגלה מאוחר, כשכבר נשלחו חשבונית או משלוח לכתובת לא נכונה.</div></div>
-</section>
-
-<section class="slide" id="s-qfk" data-title="שאלות בסגנון הבחינה: מפתח זר">
-  <div class="kick">חלק 3 · שאלות בסגנון הבחינה</div>
-  <h2>חמש שאלות בסגנון הבחינה על מפתח זר, מהקל אל הקשה</h2>
-  <div class="qz" id="qfk"></div>
-</section>
-
-<section class="slide" id="e6-db" data-title="הסבר: בסיס נתונים">
-  <div class="kick">חלק 3 · הסבר</div>
-  <h2>בסיס נתונים, והתוכנה שמנהלת אותו</h2>
-  <div class="l6-dbw">
-    <div class="card st l6-dbc"><b>🗃️ <span class="term" data-t="dbase">בסיס נתונים</span> <small><span class="ltr">Database</span></small></b><p>אוסף של טבלאות שקשורות זו לזו באמצעות מפתחות.</p><div class="l6-mini"><span>👥 לקוחות</span><i>🔗</i><span>🧾 הזמנות</span><i>🔗</i><span>☕ מוצרים</span><i>🔗</i><span>🚚 ספקים</span></div><div class="eg">☕ בסיס הנתונים של קפה ״גפן״</div></div>
-    <div class="card st l6-dbc"><b>🛡️ <span class="term" data-t="dbms">מערכת לניהול בסיס נתונים</span></b><p>התוכנה ששומרת את הנתונים, מוצאת אותם, אוכפת כללים (למשל שמפתח ראשי אינו חוזר), ומגינה עליהם בהרשאות ובגיבויים. באנגלית: <span class="ltr">DBMS, Database Management System</span>.</p><div class="eg">🏷️ למשל: Oracle Database, Microsoft SQL Server, MySQL</div></div>
-    <div class="card st l6-dbc q"><b>❓ שאילתא: שאלה לבסיס הנתונים</b><p class="he">״אילו הזמנות ביצעה דנה, לקוח 101?״</p><pre dir="ltr">SELECT * FROM orders WHERE customer_id = 101</pre><p class="res">⟵ 3 הזמנות: 5001, 5003, 5005</p><div class="eg">להעשרה: כך נראית שאילתא בשפת <span class="ltr">SQL</span>. כפתורי הפילוח שראינו ב-CRM מנסחים שאילתות כאלה עבורכם.</div></div>
-  </div>
-  <div class="card ez-bot st">🏭 <b>וה-ERP?</b> מאחורי המסכים של ״אלון״ יש בסיס נתונים אחד, עם מאות טבלאות מקושרות במפתחות. זו שכבת הנתונים, וזו האינטגרציה.</div>
-</section>
-
-<section class="slide" id="s-qt6" data-title="תרגול: שאלות על טבלה">
-  <div class="kick">חלק 3 · תרגול</div>
-  <h2>חמש שאלות על טבלה אחת, מהקל אל הקשה</h2>
-  <div class="qz" id="qt6"></div>
-</section>
-
-<section class="slide memes" id="s-meme-6c" data-title="רגע של הומור">
-  <div class="kick">הפסקת מם · נתונים</div>
-  <h2>בסיס נתונים, בלי פילטרים</h2>
-  <div class="meme-row">
-    <div class="meme drake st"><div class="dr"><span>🙅</span><p>״נרשום את הטלפון של דנה בכל הזמנה״</p></div><div class="dr st"><span>😎👉</span><p>״הטלפון פעם אחת, ומספר לקוח בכל הזמנה״</p></div></div>
-    <div class="meme st"><div class="mt">״שלחו חשבונית ליוסי כהן״</div><div class="ma">👨‍🦱👨‍🦱❓</div><div class="mb st">בסיס הנתונים: ״איזה מהם?״<small>לכן צריך מפתח ראשי</small></div></div>
-    <div class="meme st"><div class="mt">המפתח הזר, כשמבקשים את ההזמנות של לקוח 101</div><div class="ma">🔗🕵️</div><div class="mb st">״אני יודע בדיוק היכן הן״<small>מפתח זר מחבר בין טבלאות</small></div></div>
-  </div>
-</section>
-
-<section class="slide xs" id="x6-3" data-title="סיכום חלק 3: מפתחות: ראשי וזר" style="--pc:#3f6fe0">
-  <div class="kick">📌 סיכום חלק 3 · מפתחות: ראשי וזר</div>
-  <h2>מה לקחת מחלק 3</h2>
-  <div class="xs-grid">
-    <ol class="xs-pts"><li style="--i:0"><div><b>מזהים בוודאות:</b> כשחשוב לדעת על מי מדובר, נותנים לכל אחד מספר משלו.</div></li><li style="--i:1"><div><b>מפתח ראשי:</b> מזהה כל רשומה. שלושה תנאים: ייחודי, תמיד מלא, ואינו משתנה. כשאין כזה, מספר רץ.</div></li><li style="--i:2"><div><b>מפתח זר:</b> מפתח ראשי של טבלה אחת, שנשמר בטבלה אחרת. הוא מחבר, ויכול לחזור.</div></li><li style="--i:3"><div><b>חוט שנקרע:</b> הזמנה של לקוח שאינו קיים. בסיס הנתונים יסרב לשמור אותה.</div></li><li style="--i:4"><div><b>בסיס נתונים:</b> טבלאות שמחוברות במפתחות. התוכנה שמנהלת אותו שומרת, מוצאת ומגינה.</div></li></ol>
-    <div class="xs-side">
-      <div class="card xs-terms"><b>המושגים של החלק</b><div class="xs-tl"><span class="term" data-t="pk">מפתח ראשי</span><span class="term" data-t="fk">מפתח זר</span><span class="term" data-t="dbase">בסיס נתונים</span><span class="term" data-t="dbms">מערכת לניהול בסיס נתונים</span></div></div>
-      <div class="card xs-chk"><b>✔ בדקו את עצמכם</b><p class="xs-st">״מפתח זר חייב להיות ייחודי, בדיוק כמו מפתח ראשי.״</p><p class="hint" style="font-size:15px;margin:6px 0 8px">כתבו בצ׳אט: נכון או לא נכון?</p><button class="btn xs-rev">🔍 חשיפת התשובה</button><div class="xs-ans"><b>לא נכון.</b> לקוח 101 הזמין שלוש פעמים, ולכן 101 חוזר שלוש פעמים בטבלת ההזמנות.</div></div>
-    </div>
-  </div>
-  <div class="xs-next">➜ בחלק הבא: לפני שבונים טבלאות, מציירים אותן, ושואלים את הארגון מה החוקים שלו.</div>
-</section>
-
-<section class="slide dark pd" id="p6-4" data-title="פתיחת חלק 4: ERD וחוקים עסקיים" style="--pc:#e8960c">
-  <div class="pd-num">4</div>
-  <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 6 · חלק 4 מתוך 4</div>
-    <h1 class="pd-h">ERD וחוקים עסקיים</h1>
-    <p class="pd-q"><b>שאלת החלק:</b> כיצד מתכננים בסיס נתונים, ומי קובע איך הנתונים קשורים?</p><p class="pd-prev">יודעים ממה בנויה טבלה ואיך מפתחות מחברים. עכשיו: איך מתכננים את כל הטבלאות יחד.</p>
-    <div class="pd-cols">
-      <div class="pd-box"><b>מה נלמד בחלק הזה</b><ul><li>כך עובדת מנתחת מערכות: ראיון, ציור, אישור</li><li>ישות, תכונה וקשר. חוק עסקי וריבוי</li><li>בונים ERD של ״גפן״, צעד אחר צעד</li><li>מהציור לטבלאות, ואילוצים במעבדה</li></ul></div>
-      <div class="pd-box" style="flex:.7"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="erd">ERD</span><span class="term" data-t="entity">ישות</span><span class="term" data-t="attr">תכונה</span><span class="term" data-t="rel">קשר</span><span class="term" data-t="brule">חוק עסקי</span><span class="term" data-t="card">ריבוי</span><span class="term" data-t="constr">אילוץ</span></div></div>
-    </div>
-  </div>
-  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>מערכת מידע מבפנים</span></div><div class="pd-st past"><i>2</i><span>בסיס נתונים: מגיליון לטבלאות</span></div><div class="pd-st past"><i>3</i><span>מפתחות: ראשי וזר</span></div><div class="pd-st cur"><i>4</i><span>ERD וחוקים עסקיים</span></div></div>
-</section>
-
-<section class="slide" id="e6-practice" data-title="כך זה נעשה בעבודה">
-  <div class="kick">חלק 4 · מהפרקטיקה</div>
-  <h2>כך זה נעשה בעבודה: מנתחת מערכות בונה בסיס נתונים בחמישה צעדים</h2>
-  <div class="l6-pss">
-    <div class="card st l6-ps"><span>1</span><i>🎤</i><b>ראיון</b><p>יושבים עם בעלת העסק: מה קורה אצלך? מה את רוצה לדעת?</p></div>
-    <div class="card st l6-ps"><span>2</span><i>🖍️</i><b>סימון</b><p>מסמנים בדברים שנאמרו: שמות עצם, פרטים ופעלים.</p></div>
-    <div class="card st l6-ps"><span>3</span><i>📐</i><b>ציור</b><p>מציירים תרשים: ״דברים״, הפרטים שלהם, ואיך הם קשורים.</p></div>
-    <div class="card st l6-ps"><span>4</span><i>✅</i><b>אישור</b><p>מראים את הציור לבעלת העסק: ״זה נכון?״ ומתקנים.</p></div>
-    <div class="card st l6-ps"><span>5</span><i>🗄️</i><b>בנייה</b><p>רק עכשיו: בונים מהציור טבלאות בבסיס הנתונים.</p></div>
-  </div>
-  <div class="card st l6-psn">🏭 <b>מוכר לכם?</b> זה האפיון שלמדנו בהטמעת ERP: קודם מבינים את הארגון, ורק אחר כך בונים. בשקפים הבאים נעבור את חמשת הצעדים עם יעל.</div>
-</section>
-
-<section class="slide" id="e6-plan" data-title="דוגמה: תוכנית לפני בנייה">
-  <div class="kick">חלק 4 · דוגמה מהחיים</div>
-  <h2>לפני שבונים בית, מציירים תוכנית</h2>
-  <div class="l6-plan">
-    <div class="card st"><i>🏠</i><b>אדריכל</b><p>לא יוצקים בטון לפני שיש תוכנית: אילו חדרים, מה בכל חדר, ואיזה חדר מחובר לאיזה.</p></div>
-    <div class="l6-arr st">⟵</div>
-    <div class="card st"><i>📐</i><b><span class="term" data-t="erd">ERD</span>: תרשים ישויות וקשרים</b><p><span class="ltr">Entity Relationship Diagram</span>. ציור פשוט של בסיס הנתונים: אילו ״דברים״ שומרים, מה הפרטים של כל אחד, ואיך הם קשורים.</p></div>
-  </div>
-  <div class="l6-sym st"><span><i class="s-rect">לקוח</i><b>ישות</b><small>״דבר״. הופכת לטבלה</small></span><span><i class="s-oval">שם</i><b>תכונה</b><small>פרט. הופכת לשדה</small></span><span><i class="s-dia">מבצע</i><b>קשר</b><small>פועל בין שתי ישויות</small></span></div>
-  <div class="card ez-bot st">🗣️ <b>למה זה טוב:</b> את הציור אפשר להראות למנהל או ללקוח, ולשאול ״זה נכון?״, לפני שכותבים שורת קוד אחת.</div>
-</section>
-
-<section class="slide" id="e6-iview" data-title="ראיון עם יעל">
-  <div class="kick">חלק 4 · צעדים 1 ו-2: ראיון וסימון</div>
-  <h2>הראיון עם יעל: סמנו את ה״דברים״ שיש מהם הרבה</h2>
-  <div class="l6-iv" id="iview">
-    <div class="card iv-q"><b>🎤 יעל מספרת:</b><p>״ב״גפן״ יש לי <span class="w e">לקוחות</span>. לכל לקוח אני רושמת <span class="w a">שם</span>, <span class="w a">טלפון</span> ו<span class="w a">עיר</span>. הלקוחות <span class="w r">מבצעים</span> <span class="w e">הזמנות</span>. לכל הזמנה יש <span class="w a">מספר</span> ו<span class="w a">תאריך</span>, וכל הזמנה <span class="w r">כוללת</span> <span class="w e">מוצרים</span>. לכל מוצר יש <span class="w a">שם</span> ו<span class="w a">מחיר</span>.״</p>
-      <div class="iv-bar"><button class="btn iv-rev">🔍 חשיפת הצבעים</button><button class="btn ghost iv-re">↺ מחדש</button><span class="hint">לחצו על מילה כדי לסמן אותה.</span></div></div>
-    <div class="iv-leg">
-      <div class="e"><b>▭ ישות</b><p>שם עצם שיש ממנו הרבה, ולכל אחד פרטים: לקוח, הזמנה, מוצר.</p></div>
-      <div class="a"><b>⬭ תכונה</b><p>פרט שמתאר ישות: שם, טלפון, מחיר.</p></div>
-      <div class="r"><b>◇ קשר</b><p>פועל שמחבר שתי ישויות: מבצעים, כוללת.</p></div>
-    </div>
-  </div>
-  <div class="card ez-bot st">💬 <b>בצ׳אט:</b> אילו שלוש מילים הן ה״דברים״ של ״גפן״? רק אחרי התשובות, לוחצים ״חשיפת הצבעים״.</div>
-</section>
-
-<section class="slide" id="e6-ent" data-title="הסבר: ישות">
-  <div class="kick">חלק 4 · הסבר</div>
-  <h2>ישות: ה״דבר״ שרוצים לשמור עליו מידע</h2>
-  <div class="card st l6-story">☕ <b>קפה ״גפן״:</b> <u class="n1">לקוחות</u> מבצעים <u class="n2">הזמנות</u>. כל הזמנה כוללת <u class="n3">מוצרים</u>, ולכל מוצר יש מחיר.</div>
-  <div class="l6-ents">
-    <div class="st"><i class="s-rect big">לקוח</i></div><div class="st"><i class="s-rect big">הזמנה</i></div><div class="st"><i class="s-rect big">מוצר</i></div>
-  </div>
-  <div class="row st" style="gap:12px;margin-top:12px">
-    <div class="card" style="flex:1.3;font-size:18px;line-height:1.5">📏 <b><span class="term" data-t="entity">ישות</span>:</b> שם עצם, שיש ממנו <b>הרבה</b>, ולכל אחד <b>כמה פרטים</b>. בתרשים: מלבן. בבסיס הנתונים: <b>טבלה</b>.</div>
-    <div class="card" style="flex:1;font-size:17px;line-height:1.5;background:#fff7e0">⚠️ <b>לא ישויות:</b> ״מחיר״ הוא פרט של מוצר (תכונה). ״מבצעים״ הוא פועל (קשר).</div>
-  </div>
-</section>
-
-<section class="slide" id="e6-attr" data-title="הסבר: תכונה">
-  <div class="kick">חלק 4 · הסבר</div>
-  <h2>תכונה: פרט של ישות. והקו התחתון? זה המפתח</h2>
-  <div class="l6-attrw">
-    <svg viewBox="0 0 560 330" class="l6-svg st"><g class="ln"><line x1="280" y1="165" x2="120" y2="70"/><line x1="280" y1="165" x2="440" y2="70"/><line x1="280" y1="165" x2="120" y2="270"/><line x1="280" y1="165" x2="440" y2="270"/></g>
-      <rect x="190" y="135" width="180" height="60" rx="8" class="ent"/><text x="280" y="173" class="et">לקוח</text>
-      <ellipse cx="120" cy="70" rx="92" ry="30" class="att"/><text x="120" y="77" class="at"><tspan text-decoration="underline">מספר לקוח</tspan></text>
-      <ellipse cx="440" cy="70" rx="70" ry="30" class="att"/><text x="440" y="77" class="at">שם</text>
-      <ellipse cx="120" cy="270" rx="70" ry="30" class="att"/><text x="120" y="277" class="at">טלפון</text>
-      <ellipse cx="440" cy="270" rx="70" ry="30" class="att"/><text x="440" y="277" class="at">עיר</text></svg>
-    <div class="col" style="gap:10px">
-      <div class="card st" style="font-size:18px;line-height:1.5">🟡 <b><span class="term" data-t="attr">תכונה</span>:</b> פרט שמתאר ישות. בתרשים: אליפסה המחוברת לישות. בבסיס הנתונים: <b>שדה</b> (עמודה).</div>
-      <div class="card st" style="font-size:18px;line-height:1.5;background:#ece8ff">🔑 <b>קו תחתון</b> מסמן את התכונה שמזהה כל לקוח בוודאות. בבסיס הנתונים היא הופכת ל<b>מפתח הראשי</b>.</div>
-      <div class="card st" style="font-size:17px;line-height:1.5;background:#fff7e0">💬 <b>בצ׳אט:</b> אילו תכונות תתנו לישות ״מוצר״? ואיזו מהן תקבל קו תחתון?</div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" id="e6-rel" data-title="הסבר: קשר">
-  <div class="kick">חלק 4 · הסבר</div>
-  <h2>קשר: הפועל שמחבר בין שתי ישויות. קוראים אותו כמשפט</h2>
-  <div class="l6-rels">
-    <div class="st l6-relrow"><i class="s-rect">לקוח</i><span class="ln"></span><i class="s-dia">מבצע</i><span class="ln"></span><i class="s-rect">הזמנה</i><p>״לקוח <b>מבצע</b> הזמנה״</p></div>
-    <div class="st l6-relrow"><i class="s-rect">הזמנה</i><span class="ln"></span><i class="s-dia">כוללת</i><span class="ln"></span><i class="s-rect">מוצר</i><p>״הזמנה <b>כוללת</b> מוצר״</p></div>
-    <div class="st l6-relrow"><i class="s-rect">סטודנט</i><span class="ln"></span><i class="s-dia">נרשם</i><span class="ln"></span><i class="s-rect">קורס</i><p>״סטודנט <b>נרשם</b> לקורס״</p></div>
-  </div>
-  <div class="card ez-bot st">📏 <b><span class="term" data-t="rel">קשר</span>:</b> פועל בין שתי ישויות. בתרשים: מעוין. הדרך לבדוק: קראו בקול ״ישות, פועל, ישות״. אם יצא משפט הגיוני, זה קשר.</div>
-</section>
-
-<section class="slide" id="s-erdw" data-title="משחק: ישות, תכונה או קשר?">
-  <div class="kick">חלק 4 · משחק</div>
-  <h2>בית ספר לנהיגה: ישות, תכונה או קשר? 10 מילים</h2>
-  <div class="row" style="margin-top:12px;gap:22px;align-items:flex-start">
-    <div style="flex:1.3">
-      <div class="gcard" style="min-height:150px"><div class="nm" style="font-size:23px;line-height:1.4"></div></div>
-      <div class="gamecat l2-cat"></div>
-      <div class="fb"></div>
-    </div>
-    <div style="flex:.7" class="col">
-      <div class="stats"><div class="stat"><b class="cn">1/10</b><span>מילה</span></div><div class="stat"><b class="cok">0</b><span>נכונות</span></div><div class="stat"><b class="cst2">0</b><span>רצף</span></div></div>
-      <div class="card" style="font-size:16.5px;line-height:1.5"><b>שאלו על כל מילה:</b><br>״דבר״ שיש ממנו הרבה, עם פרטים? ⟵ ישות<br>פרט שמתאר ״דבר״? ⟵ תכונה<br>פועל שמחבר בין שני ״דברים״? ⟵ קשר</div>
-      <div class="row" style="gap:8px"><button class="btn cnext">הבא ←</button><button class="btn ghost cre">↺ מהתחלה</button></div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" id="e6-brule" data-title="הסבר: חוק עסקי">
-  <div class="kick">חלק 4 · הסבר</div>
-  <h2>חוק עסקי: הארגון קובע, והנתונים מצייתים</h2>
-  <div class="l6-brw">
-    <div class="card st l6-def"><b>📜 <span class="term" data-t="brule">חוק עסקי</span> <span class="ltr">(Business rule)</span></b><p>כלל שהארגון קבע לגבי האופן שבו הוא פועל. בדרך כלל הוא נשמע כמו משפט של מנהל, לא של מתכנת.</p></div>
-    <div class="l6-brs">
-      <div class="st"><span>🧾</span>״כל הזמנה שייכת ללקוח אחד בדיוק.״</div>
-      <div class="st"><span>🏢</span>״כל עובד שייך למחלקה אחת.״</div>
-      <div class="st"><span>🎓</span>״סטודנט יכול להירשם לכמה קורסים.״</div>
-      <div class="st"><span>⛔</span>״אי אפשר לשמור הזמנה בלי לקוח.״</div>
-    </div>
-  </div>
-  <div class="card ez-bot st">🔗 <b>מה הקשר ל-ERD?</b> כל חוק כזה קובע כמה מכל צד משתתפים בקשר: אחד, או רבים. זה ה<b>ריבוי</b>, ומיד נראה אותו.</div>
-</section>
-
-<section class="slide" id="e6-card" data-title="הסבר: ריבוי">
-  <div class="kick">חלק 4 · הסבר</div>
-  <h2>כמה מכל צד? שלושה סוגי קשרים, ושתי שאלות</h2>
-  <div class="l6-crows">
-    <div class="st l6-crow c1"><div class="nm">🪪 <b>אדם ותעודת זהות</b></div><div class="qq"><p>❓ לאדם אחד: כמה תעודות? <b>אחת.</b></p><p>❓ לתעודה אחת: כמה אנשים? <b>אחד.</b></p></div><div class="rs">אחד לאחד<small>1 : 1</small></div></div>
-    <div class="st l6-crow c2"><div class="nm">🧾 <b>לקוח והזמנות</b></div><div class="qq"><p>❓ ללקוח אחד: כמה הזמנות? <b>הרבה.</b></p><p>❓ להזמנה אחת: כמה לקוחות? <b>אחד.</b></p></div><div class="rs">אחד לרבים<small>1 : N</small></div></div>
-    <div class="st l6-crow c3"><div class="nm">🎓 <b>סטודנטים וקורסים</b></div><div class="qq"><p>❓ לסטודנט אחד: כמה קורסים? <b>הרבה.</b></p><p>❓ לקורס אחד: כמה סטודנטים? <b>הרבה.</b></p></div><div class="rs">רבים לרבים<small>N : M</small></div></div>
-  </div>
-  <div class="card ez-bot st">🔁 <b><span class="term" data-t="card">ריבוי</span>: תמיד שתי שאלות, אחת מכל צד.</b> מי שעוצר אחרי השאלה הראשונה טועה. האות N פירושה ״הרבה״.</div>
-</section>
-
-<section class="slide" id="s-cards" data-title="משחק: איזה סוג קשר?">
-  <div class="kick">חלק 4 · משחק</div>
-  <h2>אחד לאחד, אחד לרבים, או רבים לרבים? 10 זוגות</h2>
-  <div class="row" style="margin-top:12px;gap:22px;align-items:flex-start">
-    <div style="flex:1.3">
-      <div class="gcard" style="min-height:150px"><div class="nm" style="font-size:23px;line-height:1.4"></div></div>
-      <div class="gamecat l2-cat"></div>
-      <div class="fb"></div>
-    </div>
-    <div style="flex:.7" class="col">
-      <div class="stats"><div class="stat"><b class="cn">1/10</b><span>זוג</span></div><div class="stat"><b class="cok">0</b><span>נכונות</span></div><div class="stat"><b class="cst2">0</b><span>רצף</span></div></div>
-      <div class="card" style="font-size:16.5px;line-height:1.5"><b>שתי שאלות על כל זוג:</b><br>לאחד מהצד הראשון: כמה מהצד השני?<br>לאחד מהצד השני: כמה מהצד הראשון?<br>אחד ואחד ⟵ 1:1<br>הרבה ואחד ⟵ 1:N<br>הרבה והרבה ⟵ N:M</div>
-      <div class="row" style="gap:8px"><button class="btn cnext">הבא ←</button><button class="btn ghost cre">↺ מהתחלה</button></div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" id="s-dg-rules" data-title="גרירה: מחוק עסקי לריבוי">
-  <div class="kick">חלק 4 · תרגול בגרירה</div>
-  <h2>מחוק עסקי לריבוי: גררו כל חוק לסוג הקשר שלו</h2>
-  <p class="sub st" style="font-size:18px">קראו כל חוק, ושאלו שתי שאלות: לאחד מהצד הראשון, כמה מהשני? ולהפך. שימו לב לשני החוקים האחרונים.</p>
-  <div class="dg st" id="dg-rules"><div class="dg-pool"></div><div class="dg-zones"></div>
-    <div class="dg-bar"><button class="btn dg-check">✔ בדיקה</button><button class="btn ghost dg-reset">↺ ערבוב מחדש</button><span class="dg-msg"></span></div></div>
-</section>
-
-<section class="slide" id="e6-b1" data-title="בונים ERD: צעד 1 מתוך 6">
-  <div class="kick">חלק 4 · בונים ERD · צעד 1 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 1 מתוך 6: מוצאים את הישויות</h2>
-  <div class="l6-bs">
-    <ol class="bs-rail"><li class="cur"><span>1</span>מוצאים את הישויות</li><li class=""><span>2</span>מוסיפים תכונות</li><li class=""><span>3</span>מסמנים מפתח</li><li class=""><span>4</span>מחברים בקשרים</li><li class=""><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class="nw"><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class="nw"><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class="nw"><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> מהראיון עם יעל: שלושה שמות עצם שיש מהם הרבה, ולכל אחד פרטים משלו. כל אחד מקבל <b>מלבן</b>: לקוח, הזמנה, מוצר.</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> למה ״מחיר״ אינו ישות? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">מחיר הוא פרט של מוצר, כלומר תכונה. אין ״הרבה מחירים״ עם פרטים משלהם.</div></div>
-</section>
-
-<section class="slide" id="e6-b2" data-title="בונים ERD: צעד 2 מתוך 6">
-  <div class="kick">חלק 4 · בונים ERD · צעד 2 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 2 מתוך 6: מוסיפים תכונות</h2>
-  <div class="l6-bs">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="cur"><span>2</span>מוסיפים תכונות</li><li class=""><span>3</span>מסמנים מפתח</li><li class=""><span>4</span>מחברים בקשרים</li><li class=""><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class="nw"><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at">מספר לקוח</text></g><g class="nw"><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class="nw"><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class="nw"><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class="nw"><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at">מספר הזמנה</text></g><g class="nw"><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class="nw"><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at">מספר מוצר</text></g><g class="nw"><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class="nw"><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> לכל ישות, הפרטים שיעל אמרה שהיא רושמת. כל פרט ב<b>אליפסה</b>, מחובר בקו לישות שלו.</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> איזו תכונה הייתם מוסיפים ללקוח? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">למשל: דואר אלקטרוני, או תאריך ההצטרפות למועדון הלקוחות.</div></div>
-</section>
-
-<section class="slide" id="e6-b3" data-title="בונים ERD: צעד 3 מתוך 6">
-  <div class="kick">חלק 4 · בונים ERD · צעד 3 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 3 מתוך 6: מסמנים מפתח</h2>
-  <div class="l6-bs">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="past"><span>✓</span>מוסיפים תכונות</li><li class="cur"><span>3</span>מסמנים מפתח</li><li class=""><span>4</span>מחברים בקשרים</li><li class=""><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class=" nw"><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at"><tspan text-decoration="underline">מספר לקוח</tspan></text></g><g class=""><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class=""><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class=""><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class=" nw"><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at"><tspan text-decoration="underline">מספר הזמנה</tspan></text></g><g class=""><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class=" nw"><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at"><tspan text-decoration="underline">מספר מוצר</tspan></text></g><g class=""><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class=""><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> לכל ישות בוחרים תכונה אחת שמזהה בוודאות: ייחודית, תמיד מלאה, ואינה משתנה. מסמנים אותה ב<b>קו תחתון</b>.</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> למה לא ״שם״ ללקוח? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">יש שני ״יוסי כהן״. שם אינו ייחודי.</div></div>
-</section>
-
-<section class="slide" id="e6-b4" data-title="בונים ERD: צעד 4 מתוך 6">
-  <div class="kick">חלק 4 · בונים ERD · צעד 4 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 4 מתוך 6: מחברים בקשרים</h2>
-  <div class="l6-bs">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="past"><span>✓</span>מוסיפים תכונות</li><li class="past"><span>✓</span>מסמנים מפתח</li><li class="cur"><span>4</span>מחברים בקשרים</li><li class=""><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class=""><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at"><tspan text-decoration="underline">מספר לקוח</tspan></text></g><g class=""><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class=""><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class=""><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class=""><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at"><tspan text-decoration="underline">מספר הזמנה</tspan></text></g><g class=""><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class=""><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at"><tspan text-decoration="underline">מספר מוצר</tspan></text></g><g class=""><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class=""><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class="nw"><line x1="650" y1="202" x2="690" y2="202" class="lnx"/><line x1="790" y1="202" x2="860" y2="202" class="lnx"/><polygon points="690,202 740,170 790,202 740,234" class="dia"/><text x="740" y="209" class="dt">מבצע</text></g><g class="nw"><line x1="240" y1="202" x2="310" y2="202" class="lnx"/><line x1="410" y1="202" x2="480" y2="202" class="lnx"/><polygon points="310,202 360,170 410,202 360,234" class="dia"/><text x="360" y="209" class="dt">כוללת</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> מחפשים את הפעלים בראיון: לקוח <b>מבצע</b> הזמנה, הזמנה <b>כוללת</b> מוצר. כל פועל ב<b>מעוין</b>, בין שתי הישויות.</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> קראו בקול: ישות, פועל, ישות. יצא משפט? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">״לקוח מבצע הזמנה״, ״הזמנה כוללת מוצר״. כן, ולכן אלה קשרים.</div></div>
-</section>
-
-<section class="slide" id="e6-b5" data-title="בונים ERD: צעד 5 מתוך 6">
-  <div class="kick">חלק 4 · בונים ERD · צעד 5 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 5 מתוך 6: קובעים ריבוי</h2>
-  <div class="l6-bs">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="past"><span>✓</span>מוסיפים תכונות</li><li class="past"><span>✓</span>מסמנים מפתח</li><li class="past"><span>✓</span>מחברים בקשרים</li><li class="cur"><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class=""><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at"><tspan text-decoration="underline">מספר לקוח</tspan></text></g><g class=""><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class=""><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class=""><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class=""><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at"><tspan text-decoration="underline">מספר הזמנה</tspan></text></g><g class=""><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class=""><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at"><tspan text-decoration="underline">מספר מוצר</tspan></text></g><g class=""><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class=""><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class=""><line x1="650" y1="202" x2="690" y2="202" class="lnx"/><line x1="790" y1="202" x2="860" y2="202" class="lnx"/><polygon points="690,202 740,170 790,202 740,234" class="dia"/><text x="740" y="209" class="dt">מבצע</text></g><g class=""><line x1="240" y1="202" x2="310" y2="202" class="lnx"/><line x1="410" y1="202" x2="480" y2="202" class="lnx"/><polygon points="310,202 360,170 410,202 360,234" class="dia"/><text x="360" y="209" class="dt">כוללת</text></g><g class="nw"><text x="840" y="190" class="cd">1</text><text x="672" y="190" class="cd">N</text><text x="462" y="190" class="cd">N</text><text x="262" y="190" class="cd">M</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> שתי שאלות לכל קשר. לקוח אחד: כמה הזמנות? הרבה (N). הזמנה אחת: כמה לקוחות? אחד (1). הזמנה: מוצרים רבים, ומוצר: בהזמנות רבות (N : M).</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> ואם יעל תאפשר הזמנה משותפת לשני חברים? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">אז גם להזמנה יהיו לקוחות רבים, והקשר יהפוך לרבים לרבים. החוק העסקי קובע את הריבוי.</div></div>
-</section>
-
-<section class="slide" id="e6-b6" data-title="בונים ERD: צעד 6 מתוך 6">
-  <div class="kick">חלק 4 · בונים ERD · צעד 6 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 6 מתוך 6: בודקים עם יעל</h2>
-  <div class="l6-bs">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="past"><span>✓</span>מוסיפים תכונות</li><li class="past"><span>✓</span>מסמנים מפתח</li><li class="past"><span>✓</span>מחברים בקשרים</li><li class="past"><span>✓</span>קובעים ריבוי</li><li class="cur"><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class=""><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at"><tspan text-decoration="underline">מספר לקוח</tspan></text></g><g class=""><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class=""><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class=""><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class=""><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at"><tspan text-decoration="underline">מספר הזמנה</tspan></text></g><g class=""><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class=""><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at"><tspan text-decoration="underline">מספר מוצר</tspan></text></g><g class=""><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class=""><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class=""><line x1="650" y1="202" x2="690" y2="202" class="lnx"/><line x1="790" y1="202" x2="860" y2="202" class="lnx"/><polygon points="690,202 740,170 790,202 740,234" class="dia"/><text x="740" y="209" class="dt">מבצע</text></g><g class=""><line x1="240" y1="202" x2="310" y2="202" class="lnx"/><line x1="410" y1="202" x2="480" y2="202" class="lnx"/><polygon points="310,202 360,170 410,202 360,234" class="dia"/><text x="360" y="209" class="dt">כוללת</text></g><g class="nw"><text x="840" y="190" class="cd">1</text><text x="672" y="190" class="cd">N</text><text x="462" y="190" class="cd">N</text><text x="262" y="190" class="cd">M</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> מקריאים ליעל את התרשים כמשפטים: ״לקוח אחד יכול לבצע הזמנות רבות, וכל הזמנה שייכת ללקוח אחד.״ יעל מאשרת, או מתקנת. רק אחרי האישור בונים טבלאות.</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> מה הרווחנו מהבדיקה? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">תיקון על הנייר עולה דקה. תיקון אחרי שהמערכת נבנתה עולה שבועות, וכל המסכים מושפעים.</div></div>
-</section>
-
-<section class="slide" id="e6-totab" data-title="הסבר: מהציור לטבלאות">
-  <div class="kick">חלק 4 · הסבר</div>
-  <h2>מהציור לטבלאות: ארבעה כללים</h2>
-  <div class="l6-rules">
-    <div class="st"><i class="s-rect">לקוח</i><b>⟵</b><span>🗄️ טבלה</span><p>כל ישות הופכת לטבלה.</p></div>
-    <div class="st"><i class="s-oval">שם</i><b>⟵</b><span>❘ שדה</span><p>כל תכונה הופכת לשדה (עמודה).</p></div>
-    <div class="st"><i class="s-oval"><u>מספר לקוח</u></i><b>⟵</b><span>🔑 מפתח ראשי</span><p>תכונה עם קו תחתון הופכת למפתח הראשי.</p></div>
-    <div class="st"><i class="s-dia">מבצע</i><b>⟵</b><span>🔗 מפתח זר</span><p>בקשר של אחד לרבים, המפתח הזר נשמר בצד של ה״רבים״: בטבלת ההזמנות נרשם מספר הלקוח.</p></div>
-  </div>
-  <div class="card st" style="margin-top:12px;font-size:17.5px;line-height:1.5;background:#fff7e0">🧩 <b>ורבים לרבים?</b> הזמנה כוללת מוצרים רבים, ומוצר מופיע בהזמנות רבות. קשר כזה נשמר בטבלה נוספת, ״פרטי הזמנה״, ובה שני מפתחות זרים: מספר הזמנה ומספר מוצר. להעשרה.</div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> בקשר ״מחלקה מעסיקה עובדים״ (כל עובד שייך למחלקה אחת), באיזו טבלה יישמר המפתח הזר? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>בטבלת העובדים.</b> זה צד ה״רבים״: בכל רשומה של עובד נרשם מספר המחלקה שלו.</div></div>
-</section>
-
-<section class="slide" id="e6-struct" data-title="הסבר: מבנה הטבלאות">
-  <div class="kick">חלק 4 · מבנה הטבלאות</div>
-  <h2>התוצאה: ארבע טבלאות של קפה ״גפן״, ומאיפה כל אחת הגיעה</h2>
-  <div class="l6-sts">
-    <div class="st l6-st"><div class="h">🗄️ לקוחות</div><div class="c pk">🔑 מספר לקוח</div><div class="c ">שם</div><div class="c ">טלפון</div><div class="c ">עיר</div></div>
-    <div class="st l6-st"><div class="h">🗄️ הזמנות</div><div class="c pk">🔑 מספר הזמנה</div><div class="c ">תאריך</div><div class="c fk">🔗 מספר לקוח</div></div>
-    <div class="st l6-st"><div class="h">🗄️ פרטי הזמנה</div><div class="c fk">🔗 מספר הזמנה</div><div class="c fk">🔗 מספר מוצר</div><div class="c ">כמות</div></div>
-    <div class="st l6-st"><div class="h">🗄️ מוצרים</div><div class="c pk">🔑 מספר מוצר</div><div class="c ">שם מוצר</div><div class="c ">מחיר</div></div>
-  </div>
-  <div class="l6-stx">
-    <div class="st">📐 <b>לקוחות, הזמנות, מוצרים:</b> שלוש ישויות מה-ERD, שלוש טבלאות.</div>
-    <div class="st">🔗 <b>״מספר לקוח״ בהזמנות:</b> הקשר ״לקוח מבצע הזמנה״, אחד לרבים. המפתח הזר בצד ה״רבים״.</div>
-    <div class="st">🧩 <b>פרטי הזמנה:</b> הקשר ״הזמנה כוללת מוצר״, רבים לרבים, הפך לטבלה משלו. ״כמות״ היא פרט של הקשר: כמה יחידות מכל מוצר בהזמנה.</div>
-  </div>
-</section>
-
-<section class="slide" id="e6-rule2db" data-title="הסבר: מחוק עסקי לאילוץ">
-  <div class="kick">חלק 4 · הסבר</div>
-  <h2>מחוק עסקי, דרך ה-ERD, אל אילוץ בבסיס הנתונים</h2>
-  <table class="l6-r2">
-    <tr><th>החוק העסקי (בשפת המנהלים)</th><th></th><th>ב-ERD</th><th></th><th>בבסיס הנתונים: <span class="term" data-t="constr">אילוץ</span></th></tr>
-    <tr class="st"><td>📜 ״לכל לקוח מספר לקוח משלו.״</td><td>⟵</td><td>📐 תכונת מפתח (קו תחתון)</td><td>⟵</td><td>🛡️ מפתח ראשי: המערכת תסרב לשמור שני לקוחות עם אותו מספר.</td></tr>
-    <tr class="st"><td>📜 ״כל הזמנה שייכת ללקוח אחד, וללקוח הזמנות רבות.״</td><td>⟵</td><td>📐 לקוח 1 : N הזמנה</td><td>⟵</td><td>🛡️ מפתח זר בטבלת ההזמנות: חייב להצביע על לקוח קיים.</td></tr>
-    <tr class="st"><td>📜 ״אי אפשר לשמור הזמנה בלי לקוח.״</td><td>⟵</td><td>📐 השתתפות חובה בקשר</td><td>⟵</td><td>🛡️ שדה חובה: ״מספר לקוח״ אינו יכול להיות ריק.</td></tr>
-    <tr class="st"><td>📜 ״הזמנה כוללת מוצרים רבים, ומוצר מופיע בהזמנות רבות.״</td><td>⟵</td><td>📐 הזמנה N : M מוצר</td><td>⟵</td><td>🛡️ טבלה מקשרת, ״פרטי הזמנה״, עם שני מפתחות זרים.</td></tr>
-  </table>
-  <div class="card ez-bot st">🛡️ <b><span class="term" data-t="constr">אילוץ</span>:</b> כלל שבסיס הנתונים אוכף, ומסרב לשמור נתונים שסותרים אותו. הוא נאכף בשכבת הנתונים, ולכן חל על כל המסכים.</div>
-</section>
-
-<section class="slide" id="e6-clab" data-title="מעבדה: אילוצים">
-  <div class="kick">חלק 4 · מעבדה</div>
-  <h2>מעבדת אילוצים: נסו לשמור הזמנה, ובסיס הנתונים יחליט</h2>
-  <div class="l6-clab st" id="clab">
-    <div class="card cl-form"><b>🧾 הזמנה חדשה בקפה ״גפן״</b><label>מספר הזמנה<input name="on" value="5008"></label><label>מספר לקוח<input name="cn" value="101"></label><button class="btn cl-save">💾 שמירה</button>
-      <p class="hint">הציעו בצ׳אט: הזמנה 5003? לקוח 999? שדה ריק?</p></div>
-    <div class="card cl-res"><b>🛡️ תשובת בסיס הנתונים</b><div class="cl-out"><p class="hint">לחצו ״שמירה״.</p></div></div>
-    <div class="card cl-ref"><b>📋 מה קיים כרגע</b><p>לקוחות: 101, 102, 103, 104</p><p>הזמנות: 5001 עד 5007</p><p class="hint">שמרתם הזמנה בהצלחה? נסו לשמור אותה שוב.</p></div>
-  </div>
-</section>
-
-<section class="slide" id="e6-change" data-title="דוגמה: כשהחוק העסקי משתנה">
-  <div class="kick">חלק 4 · דוגמה</div>
-  <h2>כשהחוק העסקי משתנה, גם מבנה הטבלאות משתנה</h2>
-  <div class="l6-chg">
-    <div class="card st"><small>לפני</small><b>📜 ״לכל מטופל רופא משפחה אחד.״</b><p>📐 רופא 1 : N מטופל</p><p>🛡️ בטבלת המטופלים: שדה ״מספר רופא״, מפתח זר.</p></div>
-    <div class="l6-arr st">⟵<small>החוק השתנה</small></div>
-    <div class="card st new"><small>אחרי</small><b>📜 ״מטופל יכול להיות רשום אצל כמה רופאים.״</b><p>📐 רופא N : M מטופל</p><p>🛡️ טבלה חדשה, ״שיוך מטופל לרופא״, עם שני מפתחות זרים. השדה בטבלת המטופלים מתבטל.</p></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> למה זה חשוב למנתחת מערכות? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">לפני שבונים, שואלים את הארגון מה החוקים שלו, ומה עשוי להשתנות. שינוי חוק אחרי שהמערכת נבנתה מחייב לשנות את הטבלאות, ואת כל המסכים שקוראים מהן. זה חלק מהאפיון שלמדנו ב-ERP.</div></div>
-</section>
-
-<section class="slide" id="e6-erpdb" data-title="חיבור: ERP ובסיס הנתונים">
-  <div class="kick">חלק 4 · סוגרים מעגל</div>
-  <h2>ומה הקשר ל-ERP? אינטגרציה היא טבלאות מקושרות</h2>
-  <p class="sub st" style="font-size:18px">כשרינה יוצרת הזמנת רכש, נוצרת רשומה חדשה. כך היא מתחברת לשאר הארגון:</p>
-  <div class="l6-erpt">
-    <div class="st"><b>🚚 ספקים</b><small>🔑 מספר ספק</small></div>
-    <div class="st l6-k">⟵ מספר ספק ⟶</div>
-    <div class="st hl"><b>🛒 הזמנות רכש</b><small>🔑 מספר הזמנה · 🔗 מספר ספק · 🔗 מספר פריט</small></div>
-    <div class="st l6-k">⟵ מספר פריט ⟶</div>
-    <div class="st"><b>📦 פריטים</b><small>🔑 מספר פריט · כמות במלאי</small></div>
-  </div>
-  <div class="row st" style="gap:12px;margin-top:12px">
-    <div class="card" style="flex:1;font-size:17.5px;line-height:1.5">📦 <b>המחסן</b> קולט סחורה, ומעדכן את ״כמות במלאי״ בטבלת הפריטים.</div>
-    <div class="card" style="flex:1;font-size:17.5px;line-height:1.5">💰 <b>הכספים</b> מקבלים חשבונית, שמצביעה על אותה הזמנה במפתח זר.</div>
-  </div>
-  <div class="card ez-bot st">🔗 <b>אינטגרציה של מידע = טבלאות משותפות, מקושרות במפתחות.</b> עכשיו אפשר להבין מה באמת עומד מאחורי המשפט ״מערכת אחת, על אותם נתונים״.</div>
-</section>
-
-<section class="slide" id="s-qx4" data-title="שאלות בסגנון הבחינה: חלק 4">
-  <div class="kick">חלק 4 · שאלות בסגנון הבחינה</div>
-  <h2>חמש שאלות בסגנון הבחינה על חלק 4, מהקל אל הקשה</h2>
-  <div class="qz" id="qx4"></div>
-</section>
-
-<section class="slide" id="s-mc6d" data-title="בדיקת הבנה">
-  <div class="kick">חלק 4 · שאלה אמריקאית</div>
-  <h2>בדיקת הבנה: אילו טענות נכונות?</h2>
-  <div class="qz" id="mc6d"></div>
-</section>
-
-<section class="slide memes" id="s-meme-6d" data-title="רגע של הומור">
-  <div class="kick">הפסקת מם · ERD</div>
-  <h2>תוכנית לפני בנייה</h2>
-  <div class="meme-row">
-    <div class="meme drake st"><div class="dr"><span>🙅</span><p>״נתחיל לבנות טבלאות, ונראה מה ייצא״</p></div><div class="dr st"><span>😎👉</span><p>״קודם ERD, ואחר כך טבלאות״</p></div></div>
-    <div class="meme st"><div class="mt">״לקוח מבצע הזמנה״</div><div class="ma">▭ ◇ ▭</div><div class="mb st">ישות, פועל, ישות<small>כך קוראים קשר בתרשים</small></div></div>
-    <div class="meme st"><div class="mt">מי ששאל רק ״ללקוח אחד, כמה הזמנות?״</div><div class="ma">🤔1️⃣</div><div class="mb st">ושכח לשאול את השאלה השנייה<small>ריבוי: תמיד שתי שאלות</small></div></div>
-  </div>
-</section>
-
-<section class="slide xs" id="x6-4" data-title="סיכום חלק 4: ERD וחוקים עסקיים" style="--pc:#e8960c">
-  <div class="kick">📌 סיכום חלק 4 · ERD וחוקים עסקיים</div>
-  <h2>מה לקחת מחלק 4</h2>
-  <div class="xs-grid">
-    <ol class="xs-pts"><li style="--i:0"><div><b>בעבודה:</b> ראיון, סימון, ציור, אישור, ורק אז בנייה.</div></li><li style="--i:1"><div><b>ERD:</b> ישות (מלבן), תכונה (אליפסה, ומפתח עם קו תחתון), קשר (מעוין).</div></li><li style="--i:2"><div><b>חוק עסקי</b> קובע את הריבוי: אחד לאחד, אחד לרבים, רבים לרבים. תמיד שתי שאלות.</div></li><li style="--i:3"><div><b>מהציור לטבלאות:</b> ישות לטבלה, תכונה לשדה, אחד לרבים למפתח זר אצל ה״רבים״, רבים לרבים לטבלה מקשרת.</div></li><li style="--i:4"><div><b>אילוץ</b> הוא החוק בתוך בסיס הנתונים: הוא מסרב לשמור נתונים שסותרים אותו.</div></li></ol>
-    <div class="xs-side">
-      <div class="card xs-terms"><b>המושגים של החלק</b><div class="xs-tl"><span class="term" data-t="erd">ERD</span><span class="term" data-t="entity">ישות</span><span class="term" data-t="attr">תכונה</span><span class="term" data-t="rel">קשר</span><span class="term" data-t="brule">חוק עסקי</span><span class="term" data-t="card">ריבוי</span><span class="term" data-t="constr">אילוץ</span></div></div>
-      <div class="card xs-chk"><b>✔ בדקו את עצמכם</b><p class="xs-st">״בקשר אחד לרבים בין לקוח להזמנות, המפתח הזר נשמר בטבלת הלקוחות.״</p><p class="hint" style="font-size:15px;margin:6px 0 8px">כתבו בצ׳אט: נכון או לא נכון?</p><button class="btn xs-rev">🔍 חשיפת התשובה</button><div class="xs-ans"><b>לא נכון.</b> המפתח הזר נשמר בצד של ה״רבים״, כלומר בטבלת ההזמנות.</div></div>
-    </div>
-  </div>
-  <div class="xs-next">➜ עכשיו: שאלות בסגנון הבחינה לתרגול עצמי, ושיעור 6 בשקף אחד.</div>
-</section>
-
-<section class="slide" id="s-prac6" data-title="תרגול עצמי: 18 שאלות בסגנון הבחינה">
-  <div class="kick">תרגול מסכם · שיעור 6</div>
-  <h2>18 שאלות בסגנון הבחינה על כל השיעור, מהקל אל הקשה</h2>
-  <div class="qz" id="q6"></div>
+<section class="slide" id="s-prac6" data-title="תרגול עצמי: 14 שאלות בסגנון הבחינה">
+  <div class="kick">תרגול עצמי · שיעור 6</div>
+  <h2>14 שאלות בסגנון הבחינה על מה שלמדנו היום, מהקל אל הקשה</h2>
+  <div class="qz" id="q6a"></div>
 </section>
 
 <section class="slide" id="s-sum6" data-title="שיעור 6 בשקף אחד">
   <div class="kick">סיכום השיעור</div>
   <h2>שיעור 6 בשקף אחד</h2>
   <div class="l5-sum4">
-    <div class="card st" style="border-top:6px solid #3f6fe0"><b style="color:#2b53b8">🔁 מערכת מידע כתהליך</b><p>קלט, עיבוד, אחסון, פלט. כל מערכת שלמדנו פועלת כך.</p></div>
-    <div class="card st" style="border-top:6px solid #6d4df2"><b style="color:#4f33c9">🏗️ שלוש השכבות</b><p>תצוגה: מה שרואים. לוגיקה: כללים וחישובים. נתונים: מה שנשמר. שינוי בשכבה אחת אינו נוגע באחרות.</p></div>
-    <div class="card st" style="border-top:6px solid var(--asset)"><b style="color:#087469">🗄️ בסיס נתונים</b><p>מהגיליון של יעל לטבלאות: טבלה, רשומה, שדה, ערך. מפתח ראשי מזהה, ומפתח זר מחבר.</p></div>
-    <div class="card st" style="border-top:6px solid #e8960c"><b style="color:#a86500">📐 ERD וחוקים עסקיים</b><p>ישות, תכונה, קשר. החוק העסקי קובע את הריבוי, והאילוץ אוכף אותו בבסיס הנתונים.</p></div>
+    <div class="card st" style="border-top:6px solid #3f6fe0"><b style="color:#2b53b8">🖥️ שרת, ומערכת מידע כתהליך</b><p>ההזמנה נשמרת בשרת של החברה, והטלפון הוא רק חלון. כל מערכת: קלט, עיבוד, אחסון, פלט.</p></div>
+    <div class="card st" style="border-top:6px solid #6d4df2"><b style="color:#4f33c9">🏗️ שלוש השכבות</b><p>תצוגה: מה שרואים. לוגיקה: כללים וחישובים. נתונים: מה שנשמר. התצוגה אינה ניגשת לנתונים בעצמה: היא עוברת דרך הלוגיקה.</p></div>
+    <div class="card st" style="border-top:6px solid #ff6a4d"><b style="color:#c4472c">📗 הגיליון של יעל</b><p>שורה לכל הזמנה, ובה גם פרטי הלקוח. חמש בעיות: כפילות, עדכון חלקי, שגיאת הקלדה, אין מקום ללקוחה בלי הזמנה, ומחיקה שמוחקת יותר מדי.</p></div>
+    <div class="card st" style="border-top:6px solid var(--asset)"><b style="color:#087469">🗄️ הפתרון: טבלאות</b><p>טבלה לכל סוג של דבר, ומספר לקוח שמחבר. טבלה, רשומה (שורה), שדה (עמודה), ערך (תא).</p></div>
   </div>
-  <div class="card st" style="margin-top:10px;font-size:18px;line-height:1.5;background:var(--navy2);color:#fff">🔗 <b>החוט המקשר:</b> כל מסך שראינו ב-CRM וב-ERP הוא שכבת תצוגה, מעל כללים, מעל טבלאות מקושרות במפתחות. זו האינטגרציה של המידע.</div>
+  <div class="card st" style="margin-top:10px;font-size:18px;line-height:1.5;background:var(--navy2);color:#fff">➜ <b>בשיעור הבא:</b> כיצד יודעים בוודאות על איזה לקוח מדובר (מפתח ראשי), כיצד מספר הלקוח מחבר בין הטבלאות (מפתח זר), ואיך מתכננים את כל הטבלאות יחד (ERD).</div>
 </section>
 
 <section class="slide" id="s-hw" data-title="עד השיעור הבא">
@@ -3209,11 +2697,11 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <h2>ארבע משימות לשבוע הקרוב</h2>
   <div class="route" style="grid-template-columns:repeat(4,1fr)">
     <div class="rcard"><div class="n">1</div><b>לקרוא</b><span>את סיכום שיעור 6 (PDF באתר). כל מושג במילון: הגדרה בשורה אחת, ודוגמה משלכם.</span></div>
-    <div class="rcard"><div class="n">2</div><b>לנסות בעצמכם</b><span>ציד בטבלה (שקף 39), בודק המפתחות (שקף 46), הראיון עם יעל (שקף 61) ומעבדת האילוצים (שקף 79).</span></div>
-    <div class="rcard"><div class="n">3</div><b>לתרגל שאלות בסגנון הבחינה</b><span>השאלות שבסוף כל חלק (שקפים 27, 40, 47, 53 ו-82), ו-18 השאלות לתרגול עצמי (שקף 86). קוראים את ההסבר לכל אפשרות.</span></div>
+    <div class="rcard"><div class="n">2</div><b>לנסות בעצמכם</b><span>מעבדת הלוגיקה (שקף 17), מעבדת הנתונים (שקף 18), משחק התקלות (שקף 25) וציד בטבלה (שקף 39).</span></div>
+    <div class="rcard"><div class="n">3</div><b>לתרגל שאלות בסגנון הבחינה</b><span>השאלות שבסוף כל חלק (שקפים 27 ו-40), ו-14 השאלות לתרגול עצמי (שקף 42). קוראים את ההסבר לכל אפשרות.</span></div>
     <div class="rcard"><div class="n">4</div><b>להגיש</b><span>תרגיל הגשה 5: עשר שאלות בסגנון הבחינה. להגשה עד 15.12.2026 בשעה 8:00 בבוקר, דרך ידיעון המכללה.</span></div>
   </div>
-  <div class="card" style="margin-top:22px;font-size:19px;line-height:1.55;background:var(--navy2);color:#fff">👋 <b>בשיעור הבא:</b> ממשיכים מהנקודה שבה עצרנו, בעולם הנתונים.</div>
+  <div class="card" style="margin-top:22px;font-size:19px;line-height:1.55;background:var(--navy2);color:#fff">👋 <b>בשיעור הבא:</b> ממשיכים מהנקודה שבה עצרנו: מפתח ראשי, מפתח זר, ותוכנית לבסיס הנתונים (ERD).</div>
 </section>
 
 <section class="slide dark s1" id="s-end" data-title="סיום">
@@ -4625,9 +4113,18 @@ const QX2=[
  {lv:2,pic:'🧾',topic:'גיליון אחד',stem:'בגיליון של יעל, כל שורה היא הזמנה, ובה גם שם הלקוח והטלפון שלו. מיכל נרשמה למועדון הלקוחות של ״גפן״, אבל עדיין לא הזמינה דבר.',claims:[],ask:'איזו בעיה זה יוצר?',
   o:['אין היכן לרשום אותה, כי כל שורה היא הזמנה','הטלפון שלה יימחק ברגע שתזמין בפעם הראשונה','הגיליון יסרב לשמור שם שכבר קיים אצל לקוח אחר','אין בעיה: רושמים אותה בשורה בלי הזמנה, וכך מקובל','מיכל תקבל אוטומטית את מספר ההזמנה הקודם'],a:0,
   ex:['נכונה. בגיליון שבו כל שורה היא הזמנה, לקוח בלי הזמנה ״אינו קיים״. בטבלת לקוחות נפרדת, יש לה שורה משלה.','אין לכך בסיס.','גיליון אינו בודק שמות.','שורה בלי הזמנה, בגיליון של הזמנות, היא שורה חסרה ומבלבלת.','אין לכך בסיס.'],fb:'🧾',tip:'כשטבלה אחת מערבבת שני סוגים של דברים, אחד מהם נשאר בלי מקום.'},
- {lv:3,pic:'✂️',topic:'טענות',stem:'יעל מתלבטת בין גיליון אחד לכל הנתונים לבין שתי טבלאות: לקוחות והזמנות. לפניכם מספר טענות:',claims:['בגיליון אחד, עדכון של הטלפון בשורה אחת בלבד יוצר סתירה.','הפיצול לשתי טבלאות מבטל את הצורך לרשום בכל הזמנה מי ביצע אותה.','בטבלת לקוחות נפרדת, הטלפון של כל לקוח רשום פעם אחת בלבד.'],ask:CLQ,
-  o:['טענה 1 בלבד','טענות 1 ו-2','טענות 2 ו-3','כל הטענות נכונות','כל יתר האפשרויות שגויות'],a:4,
-  ex:['גם טענה 3 נכונה.','טענה 2 שגויה.','טענה 2 שגויה.','טענה 2 שגויה.','נכונה. הצירוף הנכון הוא טענות 1 ו-3, והוא אינו מופיע באפשרויות א עד ד. טענה 2 שגויה: בכל הזמנה עדיין רושמים את מספר הלקוח.'],fb:'✂️',tip:'מפצלים את הפרטים, אבל משאירים חוט: מספר הלקוח.'}];
+ {lv:3,pic:'✂️',topic:'טענות',stem:'יעל מפצלת את הגיליון של ״גפן״ לשתי טבלאות: לקוחות והזמנות. לפניכם ארבע טענות:',
+  claims:['בגיליון האחד, הטלפון של דנה נרשם בכל הזמנה שלה. כשהיא מחליפה מספר, תיקון של חלק מהשורות בלבד יוצר סתירה.',
+   'אחרי הפיצול, אין צורך לרשום בכל הזמנה מי הלקוח שביצע אותה.',
+   'אחרי הפיצול, בכל הזמנה רושמים רק את מספר הלקוח, בלי שמו ובלי הטלפון שלו.',
+   'בטבלת הלקוחות, לשני לקוחות לעולם לא יהיה אותו מספר טלפון.'],ask:CLQ,
+  o:['טענות 1 ו-2 בלבד','טענות 1 ו-3 בלבד','טענות 1, 3 ו-4 בלבד','טענות 2 ו-4 בלבד','כל הטענות נכונות'],a:1,
+  cx:[[1,'פרט שנרשם פעמים רבות צריך להתעדכן בכל המקומות. מי שמתקן רק חלק מהם יוצר עדכון חלקי, וסתירה.'],
+   [0,'כל הזמנה חייבת לציין מי ביצע אותה. לכן רושמים בה את מספר הלקוח.'],
+   [1,'בהזמנה רושמים את מספר הלקוח, אבל לא את שמו ולא את יתר פרטיו. הם רשומים פעם אחת, בטבלת הלקוחות.'],
+   [0,'ככלל, לכל לקוח טלפון משלו. אבל ייתכנו חריגים: למשל, אם ובנה שנרשמו עם אותו מספר. ״לעולם״ חזק מדי.']],
+  ex:['טענה 2 שגויה: בכל הזמנה עדיין רושמים את מספר הלקוח.','נכונה. טענות 1 ו-3 נכונות, וטענות 2 ו-4 שגויות.','טענה 4 שגויה: ייתכנו שני לקוחות עם אותו טלפון, למשל אם ובנה.','טענות 2 ו-4 הן דווקא השגויות.','טענות 2 ו-4 שגויות.'],
+  fb:'✂️',tip:'מפצלים את הפרטים, ומשאירים חוט: מספר הלקוח. בטענה עם ״לעולם״, חפשו את החריג.'}];
 
 /* part 4: five questions on ERD and business rules */
 const QX4=[
@@ -4646,7 +4143,7 @@ const QX4=[
  {lv:3,pic:'📐',topic:'טענות',stem:'לפניכם מספר טענות על המעבר מה-ERD לבסיס הנתונים:',claims:['כל ישות ב-ERD הופכת לטבלה בבסיס הנתונים.','קשר של רבים לרבים נשמר בטבלה מקשרת, ובה שני מפתחות זרים.','כשהחוק ״לכל מטופל רופא אחד״ משתנה ל״מטופל יכול להיות רשום אצל כמה רופאים״, מבנה הטבלאות אינו משתנה.','אילוץ בבסיס הנתונים יסרב לשמור הזמנה של לקוח שאינו קיים.'],ask:CLQ,
   o:['טענות 1 ו-2 בלבד','טענות 1, 2 ו-4','טענות 2 ו-4 בלבד','כל הטענות נכונות','טענות 1, 3 ו-4'],a:1,
   ex:['גם טענה 4 נכונה.','נכונה. טענה 3 שגויה: הקשר הופך מאחד לרבים לרבים לרבים, ונדרשת טבלה מקשרת חדשה.','גם טענה 1 נכונה.','טענה 3 שגויה.','טענה 3 שגויה, וטענה 2 נכונה.'],fb:'📐',tip:'חוק שמשתנה, משנה את הטבלאות.'}];
-mvAns(QX4,[2,4,1,3,1]);mvAns(QX2,[3,2,0,4]);
+mvAns(QX4,[2,4,1,3,1]);mvAns(QX2,[3,2,0,1]);
 
 /* closing practice: six more, so the set covers every part, with more claim questions */
 Q6.push(
@@ -4680,6 +4177,46 @@ BUGS.items=[['הכפתור ״הזמן״ מוסתר מאחורי תמונה בט�
  ['אפשר להזמין 50 כרטיסים בהזמנה אחת, למרות שהכלל הוא עד 10','logic','כלל שלא נבדק: לוגיקה.'],
  ['לקוחות שנרשמו השבוע אינם קיימים במערכת למחרת, באף מסך','data','מה שהוזן לא נשמר: נתונים.']];
 mvAns(Q3T,[0,4,3,0]);
+
+/* ---------- 4.12.2026 cut: lesson 6 was taught to slide 40 (s-qx2). Q6A = self-practice on parts 1 and 2 only;
+   Q7 = the parts 3 and 4 questions, for the lesson 7 draft. */
+const Q6P12=['הכלל ״דמי משלוח','נועה לוחצת ״הזמן״','חברת ביטוח מעצבת','סטודנט החליף טלפון','לפניכם מספר טענות לגבי שלוש השכבות'];
+const Q6A=Q6.filter(q=>Q6P12.some(x=>q.stem.startsWith(x))).concat([
+ {lv:1,pic:'❘',topic:'מושג: שדה',stem:'חנות ספרים מנהלת טבלת ספרים. לכל ספר יש שורה, ובה העמודות: מספר ספר, שם הספר, מחבר ומחיר.',claims:[],ask:'מהי העמודה ״מחיר״ בטבלה הזו?',
+  o:['שדה: סוג אחד של פרט, לכל הספרים','רשומה: ספר אחד, עם כל הפרטים שלו','ערך: המחיר של ספר אחד מסוים','טבלה: כל המידע על הספרים בחנות','כפילות: אותו פרט שנשמר בכמה מקומות'],a:0,
+  ex:['נכונה. עמודה היא שדה: אותו סוג של פרט, בכל הרשומות.','רשומה היא שורה, לא עמודה.','ערך הוא תא אחד, למשל המחיר של ספר מסוים.','טבלה היא כל המבנה.','כפילות היא בעיה של רישום חוזר, ולא חלק ממבנה הטבלה.'],fb:'❘',tip:'עמודה: שדה. שורה: רשומה. תא: ערך.'},
+ {lv:1,pic:'▫️',topic:'מושג: ערך',stem:'בטבלת הסטודנטים של המכללה, בשורה של נועה כהן ובעמודה ״חוג״, כתוב ״מערכות מידע״.',claims:[],ask:'מהו ״מערכות מידע״ בטבלה הזו?',
+  o:['ערך: פרט אחד של רשומה אחת','שדה: העמודה של כל החוגים','רשומה: כל הפרטים של נועה','טבלה: כל הסטודנטים במכללה','שם הטבלה, שמתאר את התוכן שלה'],a:0,
+  ex:['נכונה. תא אחד: הפרט ״חוג״ של הרשומה של נועה.','השדה הוא העמודה ״חוג״ כולה, לכל הסטודנטים.','הרשומה היא כל השורה של נועה.','הטבלה היא כל המבנה.','שם הטבלה הוא ״סטודנטים״.'],fb:'▫️',tip:'ערך: תא, המקום שבו שורה אחת פוגשת עמודה אחת.'},
+ {lv:2,pic:'💐',topic:'עדכון חלקי',stem:'חנות הפרחים ״ורד״ רושמת את המשלוחים בגיליון אחד. בכל שורה: מספר משלוח, תאריך, שם הלקוחה, הטלפון שלה וסוג הזר. הלקוחה רותם החליפה מספר טלפון, ועובד עדכן את המספר החדש רק בשורה של המשלוח האחרון שלה. השליח מחפש בגיליון את הטלפון של רותם.',claims:[],ask:'מה הוא ימצא?',
+  o:['שני מספרים שונים, ואין דרך לדעת מהגיליון איזה מהם נכון','רק את המספר החדש, כי הגיליון מחליף את הישן מעצמו','רק את המספר הישן, כי הוא נרשם בגיליון ראשון','שורה ריקה, כי שינוי של פרט מוחק את השורה','הודעת שגיאה, כי גיליון אינו מאפשר לרשום שני מספרים לאותה לקוחה'],a:0,
+  ex:['נכונה. הטלפון נרשם בכל משלוח מחדש. עדכון של שורה אחת בלבד הוא עדכון חלקי, והוא יוצר סתירה.','גיליון אינו יודע ששורות שונות מתארות את אותה לקוחה.','שני המספרים נשארים בגיליון, והשליח אינו יודע במה לבחור.','שינוי של ערך אינו מוחק שורה.','גיליון אינו בודק סתירות. זו בדיוק הבעיה.'],fb:'💐',tip:'פרט שנרשם בכמה מקומות חייב להתעדכן בכולם. עדכון של חלק מהם יוצר סתירה.'},
+ {lv:2,pic:'🧘',topic:'מחיקה',stem:'סטודיו הפילאטיס ״גמיש״ רושם את השיעורים הפרטיים בגיליון אחד. בכל שורה: מספר שיעור, תאריך, שם המתאמן והטלפון שלו. לעומר נקבע שיעור אחד בלבד. הוא ביטל אותו, והמזכירה מחקה את השורה.',claims:[],ask:'מה עוד נמחק מהגיליון?',
+  o:['השם והטלפון של עומר, כי הם היו רשומים רק בשורה הזו','כל השיעורים הפרטיים שנקבעו לאותו תאריך','שום דבר נוסף: נמחקה רק השורה של השיעור הפרטי שעומר ביטל','השיעורים של כל המתאמנים האחרים ששמם עומר','רק הטלפון של עומר, והשם שלו נשאר בגיליון'],a:0,
+  ex:['נכונה. בגיליון אחד, המתאמן קיים רק בתוך השיעורים שלו. מחיקת השיעור מוחקת גם אותו.','מוחקים שורה אחת, לא תאריך שלם.','השורה כללה גם את הפרטים של עומר. הם נמחקו איתה.','מחיקה של שורה אחת אינה נוגעת בשורות אחרות.','השם והטלפון היו באותה שורה, ונמחקו יחד.'],fb:'🧘',tip:'כשלקוח והזמנה גרים באותה שורה, מחיקת ההזמנה מוחקת גם את הלקוח.'},
+ {lv:2,pic:'⌨️',topic:'שגיאת הקלדה',stem:'בגיליון ההזמנות של פיצרייה, השם של כל לקוחה נרשם בכל הזמנה מחדש. בשתי הזמנות נכתב ״רוני לוי״, ובהזמנה שלישית נכתב ״רוני לווי״.',claims:[],ask:'על איזו שאלה כבר אי אפשר לענות בוודאות מתוך הגיליון?',
+  o:['כמה הזמנות ביצעה רוני לוי','מה המחיר של פיצה זוגית','כמה הזמנות נרשמו בגיליון בסך הכול','באילו תאריכים נרשמו ההזמנות בגיליון','מה הוזמן בכל אחת משלוש ההזמנות'],a:0,
+  ex:['נכונה. אולי שתיים, ואולי שלוש: הגיליון אינו יודע אם ״רוני לווי״ היא אותה לקוחה.','המחיר אינו תלוי בשם הלקוחה.','את מספר השורות אפשר לספור.','התאריך רשום בכל שורה.','המוצר רשום בכל שורה.'],fb:'⌨️',tip:'כל הקלדה חוזרת היא עוד הזדמנות לטעות. בטבלת לקוחות, השם מוקלד פעם אחת.'},
+ {lv:2,pic:'🚲',topic:'אחרי הפיצול',stem:'חנות האופניים ״פדל״ פיצלה את הגיליון שלה לשתי טבלאות: לקוחות (מספר לקוח, שם, טלפון) ותיקונים (מספר תיקון, תאריך, סוג התיקון, מחיר, מספר לקוח). שירה נרשמה היום לחנות, אבל עוד לא הביאה אופניים לתיקון.',claims:[],ask:'מה נרשם עכשיו בטבלאות?',
+  o:['שורה חדשה בטבלת הלקוחות בלבד','שורה חדשה בשתי הטבלאות, ובטבלת התיקונים שורה ריקה','שורה חדשה בטבלת התיקונים בלבד','שום דבר, עד שתביא אופניים לתיקון','השם שלה נוסף כעמודה חדשה בטבלת הלקוחות'],a:0,
+  ex:['נכונה. לקוחה היא ״דבר״ בפני עצמו. היא מקבלת רשומה בטבלת הלקוחות, גם בלי תיקון.','אין תיקון, ולכן אין מה לרשום בטבלת התיקונים.','טבלת התיקונים מתארת תיקונים, ולשירה עדיין אין.','זו בדיוק הבעיה של הגיליון האחד, והפיצול פותר אותה.','לקוחה חדשה היא שורה, לא עמודה.'],fb:'🚲',tip:'טבלה לכל סוג של דבר: לקוח נרשם בטבלת הלקוחות, גם בלי הזמנה.'},
+ {lv:2,pic:'🗄️',topic:'טבלאות ושכבות',stem:'יעל העבירה את טבלת הלקוחות ואת טבלת ההזמנות של קפה ״גפן״ לאפליקציית הזמנות. הלקוחות מזמינים דרך האפליקציה בטלפון שלהם, והקופה ליד הדלפק רואה את אותן הזמנות.',claims:[],ask:'היכן נשמרות הטבלאות?',
+  o:['בשכבת הנתונים, בשרת של המערכת','בשכבת התצוגה, על המסך של כל לקוח','בשכבת הלוגיקה, יחד עם כללי ההנחות','בטלפון של כל לקוח, בזיכרון של האפליקציה','בקופה הרושמת שליד הדלפק בבית הקפה'],a:0,
+  ex:['נכונה. טבלאות נשמרות בשכבת הנתונים, בשרת. כך כל הטלפונים והקופה רואים את אותם נתונים.','התצוגה מציגה נתונים, אבל אינה שומרת אותם.','הלוגיקה בודקת ומחשבת. היא אינה המקום שבו הנתונים נשמרים לאורך זמן.','הטלפון הוא רק חלון. אם הנתונים היו בו, הקופה לא הייתה רואה אותם.','גם הקופה היא רק תצוגה מול אותו שרת.'],fb:'🗄️',tip:'הטבלאות הן התוכן של שכבת הנתונים.'},
+ {lv:3,pic:'🦷',topic:'טענות',stem:'מרפאת השיניים ״חיוך״ רושמת את התורים בגיליון אחד. בכל שורה: מספר תור, תאריך, שם המטופל והטלפון שלו. לפניכם ארבע טענות:',
+  claims:['כשמטופל מחליף מספר טלפון, צריך לעדכן אותו בכל השורות של התורים שלו.','מטופל חדש שעדיין לא קבע תור אינו יכול להופיע בגיליון, כפי שהוא בנוי.','אם מטופל מבטל את התור היחיד שלו ומוחקים את השורה, לא נמחק שום פרט נוסף.','הקלדה חוזרת של שם המטופל בכל תור מגדילה את הסיכוי לשגיאת הקלדה.'],ask:CLQ,
+  o:['טענות 1 ו-2 בלבד','טענות 1, 2 ו-4 בלבד','טענות 3 ו-4 בלבד','טענות 2 ו-3 בלבד','כל הטענות נכונות'],a:1,
+  cx:[[1,'הטלפון רשום בכל תור מחדש. עדכון של חלק מהשורות בלבד יוצר סתירה.'],[1,'כל שורה היא תור. מי שאין לו תור, אין לו שורה.'],[0,'השם והטלפון שלו היו רשומים רק בשורה הזו, ונמחקים איתה.'],[1,'כל הקלדה חוזרת היא עוד הזדמנות לכתוב ״לווי״ במקום ״לוי״.']],
+  ex:['גם טענה 4 נכונה.','נכונה. שלוש בעיות של גיליון אחד: עדכון חלקי, אין מקום למטופל בלי תור, ושגיאת הקלדה.','טענה 3 שגויה, וטענות 1 ו-2 נכונות.','טענה 3 שגויה.','טענה 3 שגויה: המחיקה מוחקת גם את פרטי המטופל.'],fb:'🦷',tip:'חמש הבעיות של גיליון אחד: כפילות, עדכון חלקי, שגיאת הקלדה, אין מקום, ומחיקה שמוחקת יותר מדי.'},
+ {lv:3,pic:'📚',topic:'טענות',stem:'בספרייה העירונית יש טבלת ספרים. כל שורה מתארת ספר אחד, ויש בטבלה ארבע עמודות: מספר ספר, שם הספר, מחבר ושנת הוצאה. לפניכם ארבע טענות:',
+  claims:['בטבלה יש ארבעה שדות.','כל ספר בספרייה הוא רשומה אחת בטבלה.','״הארי פוטר״, בשורה של ספר מסוים ובעמודה ״שם הספר״, הוא שדה.','אפשר להוסיף לאותה טבלה גם שורות של קוראים, כי גם הם חלק מהספרייה.'],ask:CLQ,
+  o:['טענה 1 בלבד','טענות 1, 2 ו-3 בלבד','טענות 2 ו-4 בלבד','טענות 1 ו-2 בלבד','כל הטענות נכונות'],a:3,
+  cx:[[1,'כל עמודה היא שדה: ארבע עמודות, ארבעה שדות.'],[1,'כל שורה היא רשומה: ספר אחד, עם כל הפרטים שלו.'],[0,'זה ערך: תא אחד, ״שם הספר״ של ספר אחד. השדה הוא העמודה ״שם הספר״ כולה.'],[0,'טבלה מתארת סוג אחד של דבר. לקוראים תהיה טבלה משלהם.']],
+  ex:['גם טענה 2 נכונה.','טענה 3 שגויה: ״הארי פוטר״ הוא ערך.','טענה 4 שגויה, וטענה 1 נכונה.','נכונה. ארבע עמודות הן ארבעה שדות, וכל ספר הוא רשומה. ״הארי פוטר״ הוא ערך, ולקוראים תהיה טבלה משלהם.','טענות 3 ו-4 שגויות.'],fb:'📚',tip:'טבלה: סוג אחד של דבר. רשומה: שורה. שדה: עמודה. ערך: תא.'}]);
+Q6A.sort((x,y)=>x.lv-y.lv);
+mvAns(Q6A,[3,0,4,1,2,4,0,3,1,4,2]);
+(q=>{const i=q.o.indexOf('תרשים ה-ERD של המערכת');q.o[i]='הטלפון של הלקוח שמזמין';q.ex[i]='הטלפון הוא רק חלון. הכללים נמצאים בשרת, בשכבת הלוגיקה.';})(Q6A.find(q=>q.stem.startsWith('הכלל ״דמי משלוח')));
+const Q7=Q6.filter(q=>!Q6P12.some(x=>q.stem.startsWith(x))&&!q.stem.startsWith('שורה אחת בטבלה'));
 /* ---------- helpers ---------- */
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -5092,7 +4629,7 @@ function quizL3(id,QS){const root=$('#'+id);if(!root)return;let k=0;const ans={}
    <div class="opts">${q.o.map((o,i)=>`<button class="opt ${a===undefined?'':(i===q.a?'ok':(i===a?'bad':'dim'))}" data-o="${i}"><span class="l">${HEB[i]}</span>${o}</button>`).join('')}</div></div>
    <div class="qz-fb ${a===undefined?'':'show'}">${a===undefined?`<div class="qz-wait"><span>🤔</span>ההסבר יופיע כאן אחרי שתבחרו.</div>`:
     `<div class="qz-ver ${a===q.a?'ok':'bad'}"><span>${q.fb}</span><b>${a===q.a?'נכון!':'התשובה הנכונה: '+HEB[q.a]}</b></div>
-     ${q.o.map((o,i)=>`<p class="${i===q.a?'ok':''}"><b>${HEB[i]}.</b> ${q.ex[i]}</p>`).join('')}<div class="qz-tip">💡 <b>טיפ לבחינה:</b> ${q.tip}</div>
+     ${q.cx?`<div class="qz-cx">${q.cx.map((c,i)=>`<p class="${c[0]?'t':'f'}"><b>טענה ${i+1}: ${c[0]?'✓ נכונה':'✗ שגויה'}.</b> ${c[1]}</p>`).join('')}</div><p class="ok"><b>${HEB[q.a]}.</b> ${q.ex[q.a]}</p>${a!==q.a?`<p><b>${HEB[a]}.</b> ${q.ex[a]}</p>`:''}`:q.o.map((o,i)=>`<p class="${i===q.a?'ok':''}"><b>${HEB[i]}.</b> ${q.ex[i]}</p>`).join('')}<div class="qz-tip">💡 <b>טיפ לבחינה:</b> ${q.tip}</div>
      ${QS.length>1&&k<QS.length-1?'<button class="btn qz-next">לשאלה הבאה ←</button>':''}`}</div></div>`;}
  root.addEventListener('click',e=>{const nb=e.target.closest('[data-q]');if(nb){k=+nb.dataset.q;draw();return;}
   const ob=e.target.closest('[data-o]');if(ob&&ans[k]===undefined){ans[k]=+ob.dataset.o;if(ans[k]===QS[k].a)confetti(8);draw();return;}
@@ -5238,7 +4775,7 @@ quizL3('qw',QW);quizL3('qc',QC);
  root.addEventListener('click',e=>{if(e.target.closest('a'))return;const c=e.target.closest('.wl-card');if(c)c.classList.toggle('flip');});})();
 /* ===== lesson 6: games, quizzes, the café explorer, and step-driven highlights ===== */
 clsGame('s-layers',LAYERS,8);clsGame('s-erdw',ERDW,8);clsGame('s-cards',CARDS,8);
-quizL3('qt6',QT6);quizL3('q6',Q6);
+quizL3('qt6',QT6);quizL3('q6',Q6);quizL3('q6a',Q6A);quizL3('q7',Q7);
 
 /* step-driven highlights: a [data-k] box inside a slide gets data-k = number of revealed steps (.st.show) in that
    slide, so CSS can highlight rows, columns and cells as the lecturer clicks. An optional [data-caps] list of
