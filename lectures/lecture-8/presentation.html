@@ -2272,6 +2272,9 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 .l8-fx .l8-dv{background:#fff6c4}.l8-fx .l8-dv img{float:left;width:70px;height:auto;margin:-6px 6px 0 0}
 
 .l8q{display:grid;grid-template-columns:1fr 1.15fr;gap:16px;margin-top:4px;align-items:start}
+.l8w{display:grid;grid-template-columns:1fr 1fr;gap:16px}.l8w-c{display:flex;gap:14px;align-items:center;font-size:25px}.l8w-c i{flex:none;width:46px;height:46px;border-radius:50%;background:#1c2b52;color:#fff;display:grid;place-items:center;font:800 24px sans-serif}
+.l8w-t b{font-size:26px}.l8w-t div{display:flex;gap:10px;margin-top:12px}.l8w-t span{flex:1;text-align:center;border:3px solid #e8960c;background:#fff7e3;border-radius:99px;padding:10px 4px;font-size:21px;font-weight:700}
+.l8w-end{margin-top:16px;font-size:25px;background:#1c2b52;color:#fff;text-align:center}.l8w-end b{color:#ffd36b}
 .l8q-l{position:relative}
 .l8q-fig{position:absolute;inset:0 0 -96px 0;display:flex;justify-content:center;align-items:flex-start;pointer-events:none;transition:opacity .35s ease}
 .l8q-fig img,.l8q-fig svg{width:100%;height:100%;max-height:470px;object-fit:contain;object-position:top}
@@ -2564,8 +2567,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div style="position:relative;max-width:900px;margin-top:40px">
     <div class="kick" style="color:#ffb199">מבוא למערכות מידע וניהול נתונים · שיעור 8 · טיוטה, בשינויים מתחייבים</div>
     <h1><span>תוכנית</span> <span style="color:#c9bfff">לפני בנייה</span></h1>
-    <p class="sub" style="font-size:24px;margin-top:18px">ממשיכים מהנקודה שבה עצרנו: לפני שבונים טבלאות, מציירים אותן. ראיון עם הארגון, תרשים ישויות וקשרים, וחוקים עסקיים שהופכים לכללים בבסיס הנתונים.</p>
-    <div class="chipbar" style="margin-top:26px"><span class="chip">🔁 מה למדנו</span><span class="chip">🎤 ראיון</span><span class="chip l8ce">▭ ישות</span><span class="chip l8ca">⬭ תכונה</span><span class="chip l8cr">◇ קשר</span><span class="chip">📜 חוק עסקי</span><span class="chip">📐 תרשים ישויות וקשרים</span><span class="chip">🗄️ מהתרשים לטבלאות</span><span class="chip">🛡️ אילוץ</span></div>
+    <p class="sub" style="font-size:24px;margin-top:18px">ממשיכים מהנקודה שבה עצרנו: לפני שבונים טבלאות, מציירים אותן. ראיון עם הארגון, ושלוש צורות: ישות, תכונה וקשר.</p>
+    <div class="chipbar" style="margin-top:26px"><span class="chip">🔁 מה למדנו</span><span class="chip">🎤 ראיון</span><span class="chip l8ce">▭ ישות</span><span class="chip l8ca">⬭ תכונה</span><span class="chip l8cr">◇ קשר</span></div>
     <p class="sub" style="font-size:18px;margin-top:36px"><b style="color:#fff">ד״ר שי צבאן</b> · המרכז האקדמי פרס · סמסטר א׳ תשפ״ז · <span class="ltr">18.12.2026</span></p>
   </div>
 </section>
@@ -2620,27 +2623,16 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
 
 <section class="slide l8s" id="s-route" data-title="מסלול השיעור">
   <div class="kick">מסלול השיעור</div>
-  <h2>היום: מהשיחה עם בעלת העסק ועד הטבלאות</h2>
+  <h2>היום: מהשיחה עם בעלת העסק ועד שלוש צורות</h2>
   <div class="card l8-from">🔁 <b>בשיעור 7</b> עבדנו עם טבלאות מוכנות: לקוחות והזמנות, ומפתח זר שמחבר ביניהן. <b>היום נשאל: מי החליט שאלה יהיו הטבלאות, ואיך?</b></div>
-  <div class="l8-pipe">
-    <div class="l8-pst"><span>1</span><i>🎤</i><b>למה מציירים לפני שבונים</b><small>מנתחת מערכות מראיינת את יעל</small></div><em>⟵</em>
-    <div class="l8-pst"><span>2</span><i>▭</i><b>שלוש צורות</b><small>ישות, תכונה וקשר: מה מציירים</small></div><em>⟵</em>
-    <div class="l8-pst"><span>3</span><i>📜</i><b>חוק עסקי וריבוי</b><small>כמה מכל צד: אחד, או רבים</small></div><em>⟵</em>
-    <div class="l8-pst"><span>4</span><i>📐</i><b>בונים תרשים</b><small>תרשים ישויות וקשרים (ERD): ״גפן״ יחד, ״דולפין״ לבד</small></div><em>⟵</em>
-    <div class="l8-pst"><span>5</span><i>🗄️</i><b>טבלאות ואילוצים</b><small>מהתרשים לטבלאות, ומה בסיס הנתונים שומר</small></div>
-  </div>
-  <div class="l8-lad"><b>🪜 סרגל התרגול של היום</b>
-    <div class="l8-st1"><span>רמה 1 · מזהים</span><small>שני משחקים: ישות, תכונה או קשר? ואיזה סוג קשר?</small></div>
-    <div class="l8-st2"><span>רמה 2 · מיישמים</span><small>גרירה מחוק עסקי לריבוי, ומעבדת אילוצים</small></div>
-    <div class="l8-st3"><span>רמה 3 · בונים לבד</span><small>בית הספר לשחייה ״דולפין״: תרשים, ואז טבלאות</small></div>
-    <div class="l8-st4"><span>רמה 4 · שאלות מסכמות</span><small>15 שאלות, מהקל אל הקשה, עם הסבר לכל אפשרות</small></div>
-  </div>
+  <div class="l8-pipe"><div class="l8-pst"><span>1</span><i>🎤</i><b>למה מציירים לפני שבונים</b><small>מנתחת מערכות מראיינת את יעל</small></div><em>⟵</em><div class="l8-pst"><span>2</span><i>▭</i><b>שלוש צורות</b><small>ישות, תכונה וקשר: מה מציירים</small></div></div>
+  <div class="l8-lad"><b>🪜 סרגל התרגול של היום</b><div class="l8-st1"><span>מסמנים ומזהים</span><small>הראיון עם יעל, והמשחק של בית הספר לנהיגה</small></div><div class="l8-st2"><span>23 שאלות</span><small>מהמקרה הברור ועד סיבוב הקומיקס, עם פתרון בשלבים</small></div></div>
 </section>
 
 <section class="slide dark pd l8op l8s" id="p8-1" data-title="פתיחת חלק 1: למה מציירים לפני שבונים" style="--pc:#6d4df2">
   <div class="pd-num">1</div>
   <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 8 · חלק 1 מתוך 5</div>
+    <div class="kick" style="color:#ffb199">שיעור 8 · חלק 1 מתוך 2</div>
     <h1 class="pd-h">למה מציירים לפני שבונים</h1>
     <p class="pd-q"><b>שאלת החלק:</b> מי מחליט אילו טבלאות יהיו בבסיס הנתונים, ומתי?</p>
     <div class="l8-tr"><div><i>✓</i><b>עד כאן</b><span>בשיעור 7 עבדנו עם טבלאות מוכנות, ועם מפתחות שמחברים ביניהן.</span></div><div><i>➜</i><b>עכשיו</b><span>נכיר את התרשים שמתכננים בו את הטבלאות, ואת מי שמצייר אותו.</span></div><div><i>💡</i><b>למה זה חשוב</b><span>תיקון בתרשים עולה דקה. תיקון במערכת שכבר נבנתה עולה שבועות.</span></div></div>
@@ -2649,10 +2641,10 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
       <div class="pd-box" style="flex:.62"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="erd">ERD</span><span class="term" data-t="analyst">מנתחת מערכות</span></div></div>
     </div>
   </div>
-  <div class="pd-rail"><div class="pd-st cur"><i>1</i><span>למה מציירים</span></div><div class="pd-st "><i>2</i><span>ישות, תכונה, קשר</span></div><div class="pd-st "><i>3</i><span>חוק עסקי וריבוי</span></div><div class="pd-st "><i>4</i><span>בונים ERD</span></div><div class="pd-st "><i>5</i><span>טבלאות ואילוצים</span></div></div>
+  <div class="pd-rail"><div class="pd-st cur"><i>1</i><span>למה מציירים</span></div><div class="pd-st "><i>2</i><span>ישות, תכונה, קשר</span></div></div>
 </section>
 
-<section class="slide l8s" id="e6-plan" data-title="דוגמה: תוכנית לפני בנייה"><div class="l8pb"><i class="cur" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
+<section class="slide l8s" id="e6-plan" data-title="דוגמה: תוכנית לפני בנייה"><div class="l8pb"><i class="cur" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
   <div class="kick">חלק 1 · דוגמה מהחיים</div>
   <h2>לפני שבונים בית, מציירים תוכנית</h2>
   <div class="l6-plan">
@@ -2665,7 +2657,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> מה ההבדל בין ERD לבין הטבלאות עצמן? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>ERD הוא ציור:</b> תוכנית על הנייר, בלי נתונים. <b>הטבלאות</b> נבנות בבסיס הנתונים לפי הציור, ובהן נשמרים הנתונים עצמם, למשל ״דנה לוי, 101״.</div></div>
 </section>
 
-<section class="slide l8s" id="e6-practice" data-title="כך זה נעשה בעבודה"><div class="l8pb"><i class="cur" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
+<section class="slide l8s" id="e6-practice" data-title="כך זה נעשה בעבודה"><div class="l8pb"><i class="cur" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
   <div class="kick">חלק 1 · כך זה נעשה בעבודה</div>
   <h2>כך זה נעשה בעבודה: מנתחת מערכות, בחמישה צעדים</h2>
   <div class="card st l8-def">👩‍💻 <b><span class="term" data-t="analyst">מנתחת מערכות</span>:</b> אשת מקצוע שמבררת מה הארגון צריך, ומתרגמת את זה לתוכנית של מערכת מידע. היא אינה כותבת את הקוד: היא מתכננת.</div>
@@ -2679,7 +2671,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l6-psn">🏭 <b>מוכר לכם?</b> זה האפיון שלמדנו בהטמעת ERP: קודם מבינים את הארגון, ורק אחר כך בונים. היום נעבור את הצעדים עם יעל, בעלת ״גפן״. מתחילים בצעד 1: הראיון.</div>
 </section>
 
-<section class="slide l8s" id="e8-yael" data-title="צעד 1: הראיון עם יעל"><div class="l8pb"><i class="cur" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
+<section class="slide l8s" id="e8-yael" data-title="צעד 1: הראיון עם יעל"><div class="l8pb"><i class="cur" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
   <div class="kick">חלק 1 · צעד 1 של המנתחת: ראיון</div>
   <h2>צעד 1: הראיון. המנתחת שואלת, ויעל עונה</h2>
   <div class="l8-chat">
@@ -2688,14 +2680,14 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
     <div class="card st l8-qa"><span class="l8qn">3</span><p class="q">🧑‍💻 <small>המנתחת:</small> מה יש בכל הזמנה?</p><span class="l8tp"><i></i><i></i><i></i></span><p class="a">👩 <small>יעל:</small> ״כל הזמנה כוללת מוצר אחד או יותר. לכל מוצר יש שם ומחיר, וכל מוצר נמכר בהרבה הזמנות.״</p></div>
     <div class="card st l8-qa"><span class="l8qn">4</span><p class="q">🧑‍💻 <small>המנתחת:</small> הזמנה אחת יכולה להיות של שני לקוחות?</p><span class="l8tp"><i></i><i></i><i></i></span><p class="a">👩 <small>יעל:</small> ״לא. כל הזמנה שייכת ללקוח אחד. אבל לקוח אחד מזמין הרבה פעמים.״</p></div>
     <div class="card st l8-qa"><span class="l8qn">5</span><p class="q">🧑‍💻 <small>המנתחת:</small> אפשר לשמור הזמנה בלי לקוח?</p><span class="l8tp"><i></i><i></i><i></i></span><p class="a">👩 <small>יעל:</small> ״לא. כל הזמנה נרשמת על לקוח, כדי שיצבור נקודות במועדון.״</p></div>
-    <div class="card st l8-qn">📝 <b>מה המנתחת עושה עכשיו?</b> רק מקשיבה ורושמת. בחלק 2 נלמד שלוש צורות, ונסמן בעזרתן את התשובות. <b>בתשובות 3, 4 ו-5 יש חוקים עסקיים:</b> נחזור אליהן בחלק 3.</div>
+    <div class="card st l8-qn">📝 <b>מה המנתחת עושה עכשיו?</b> רק מקשיבה ורושמת. בחלק 2 נלמד שלוש צורות, ונסמן בעזרתן את התשובות. <b>בתשובות 3, 4 ו-5 יש חוקים עסקיים:</b> נחזור אליהן בשיעור הבא.</div>
   </div>
 </section>
 
 <section class="slide dark pd l8op l8s" id="p8-2" data-title="פתיחת חלק 2: שלוש צורות: ישות, תכונה, קשר" style="--pc:#0f9d90">
   <div class="pd-num">2</div>
   <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 8 · חלק 2 מתוך 5</div>
+    <div class="kick" style="color:#ffb199">שיעור 8 · חלק 2 מתוך 2</div>
     <h1 class="pd-h">שלוש צורות: ישות, תכונה, קשר</h1>
     <p class="pd-q"><b>שאלת החלק:</b> מה מציירים בתרשים, ואיך יודעים איזו צורה מתאימה לכל מילה?</p>
     <div class="l8-tr"><div><i>✓</i><b>עד כאן</b><span>יש לנו ראיון עם יעל: מה היא שומרת, ומה החוקים שלה.</span></div><div><i>➜</i><b>עכשיו</b><span>שלוש צורות. לכל אחת: הגדרה, דוגמה מ״גפן״, ובדיקה בצ׳אט.</span></div><div><i>💡</i><b>למה זה חשוב</b><span>כל צורה תהפוך בסוף לחלק אחר בבסיס הנתונים: טבלה, שדה, או חיבור בין טבלאות.</span></div></div>
@@ -2704,10 +2696,10 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
       <div class="pd-box" style="flex:.62"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="entity">ישות</span><span class="term" data-t="attr">תכונה</span><span class="term" data-t="rel">קשר</span></div></div>
     </div>
   </div>
-  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>למה מציירים</span></div><div class="pd-st cur"><i>2</i><span>ישות, תכונה, קשר</span></div><div class="pd-st "><i>3</i><span>חוק עסקי וריבוי</span></div><div class="pd-st "><i>4</i><span>בונים ERD</span></div><div class="pd-st "><i>5</i><span>טבלאות ואילוצים</span></div></div>
+  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>למה מציירים</span></div><div class="pd-st cur"><i>2</i><span>ישות, תכונה, קשר</span></div></div>
 </section>
 
-<section class="slide l8s" id="e6-ent" data-title="הסבר: ישות"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
+<section class="slide l8s" id="e6-ent" data-title="הסבר: ישות"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
   <div class="kick">חלק 2 · הסבר</div>
   <h2>ישות: ה״דבר״ שרוצים לשמור עליו מידע</h2>
   <div class="card st l6-story">☕ <b>מהראיון עם יעל:</b> <u class="n1">לקוחות</u> מבצעים <u class="n2">הזמנות</u>. כל הזמנה כוללת <u class="n3">מוצרים</u>, ולכל מוצר יש מחיר.</div>
@@ -2722,7 +2714,19 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8-gs" style="margin-top:10px"><div class="l8gs-q"><b>🎯 בחרו:</b> ״קפה גפן״ עצמו: ישות?</div><div class="l8gs-st"><div class="l8gs-o"><button class="l8gs-b" data-ok="0" data-why="פרטים יש לו, אבל שאלה 2 נכשלת: יש רק ״גפן״ אחד, ואין ממנו ״הרבה״.">כן: יש לו שם וכתובת</button><button class="l8gs-b" data-ok="1" data-why="">לא: יש רק בית קפה ״גפן״ אחד</button><button class="l8gs-b" data-ok="0" data-why="לא כל שם עצם הוא ישות. צריך שלוש פעמים ״כן״, ובשאלה 2 התשובה ״לא״.">כן: כל שם עצם בראיון הוא ישות</button></div><div class="l8gs-f">✅ <b>לא.</b> שאלה 2 נכשלת: יש רק בית קפה אחד, ואין ממנו ״הרבה״. ״גפן״ הוא הארגון כולו, ולא טבלה בתוך בסיס הנתונים שלו.</div></div><div class="l8gs-tip"></div></div>
 </section>
 
-<section class="slide l8s" id="e6-attr" data-title="הסבר: תכונה"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
+<section class="slide l8s" id="m8-when" data-title="מתי פותחים טבלה שלמה"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · במילים פשוטות</div>
+  <h2>ישות היא טבלה. מתי פותחים טבלה שלמה ונפרדת?</h2>
+  <div class="l8w">
+    <div class="card st l8w-c"><i>א</i><p>כשמדובר בסוג מידע <b>חשוב ומרכזי</b> לארגון.</p></div>
+    <div class="card st l8w-c"><i>ב</i><p>כשלכל פריט יש <b>נתונים רבים</b> לגביו.</p></div>
+    <div class="card st"><div class="l8w-t"><b>👥 טבלת לקוחות</b><div><span>שם מלא</span><span>טלפון</span><span>מקום מגורים</span></div></div></div>
+    <div class="card st"><div class="l8w-t"><b>🚗 טבלת כלי רכב במוסך</b><div><span>דגם</span><span>בעלים</span><span>קילומטרז׳</span></div></div></div>
+  </div>
+  <div class="card st l8w-end">הטבלה היא ה<b>ישות</b>. כל אחד מהנתונים שבתוכה הוא <b>תכונה</b>: אין לו טבלה משלו.</div>
+</section>
+
+<section class="slide l8s" id="e6-attr" data-title="הסבר: תכונה"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
   <div class="kick">חלק 2 · הסבר</div>
   <h2>תכונה: פרט של ישות. והקו התחתון? זה המפתח</h2>
   <div class="l6-attrw">
@@ -2743,7 +2747,7 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> אילו תכונות תתנו לישות ״מוצר״? ואיזו מהן תקבל קו תחתון? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">מספר מוצר, שם מוצר ומחיר. <b>הקו התחתון: מספר מוצר.</b> הוא ייחודי, תמיד מלא, ואינו משתנה. שם מוצר עלול להשתנות, למשל כשיעל מעדכנת את התפריט.</div></div>
 </section>
 
-<section class="slide l8s" id="e6-rel" data-title="הסבר: קשר"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
+<section class="slide l8s" id="e6-rel" data-title="הסבר: קשר"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
   <div class="kick">חלק 2 · הסבר</div>
   <h2>קשר: הפועל שמחבר בין שתי ישויות. קוראים אותו כמשפט</h2>
   <div class="l6-rels">
@@ -2755,8 +2759,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8-gs" style="margin-top:10px"><div class="l8gs-q"><b>🎯 בחרו:</b> בחברת שליחויות: ״שליח מוסר חבילה״. מה הישויות, ומה הקשר?</div><div class="l8gs-st"><div class="l8gs-o"><button class="l8gs-b" data-ok="0" data-why="״מוסר״ הוא פועל. פועל שמחבר בין שתי ישויות הוא קשר, והוא נכנס למעוין.">ישות: מוסר. קשר: שליח וחבילה</button><button class="l8gs-b" data-ok="0" data-why="יש הרבה שליחים, ולכל אחד פרטים: שליח הוא ישות. ו״מוסר״ הוא פועל, כלומר קשר.">ישות: חבילה. שליח ומוסר הם תכונות שלה</button><button class="l8gs-b" data-ok="1" data-why="">ישויות: שליח וחבילה. קשר: מוסר</button></div><div class="l8gs-f">✅ ישויות: <b>שליח</b> ו<b>חבילה</b>, בשני מלבנים. קשר: <b>״מוסר״</b>, במעוין ביניהם. קראו בקול: ״שליח מוסר חבילה״. יצא משפט, ולכן זה קשר.</div></div><div class="l8gs-tip"></div></div>
 </section>
 
-<section class="slide l8s" id="e6-iview" data-title="תרגול: סימון בראיון עם יעל"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · צעד 2 של המנתחת: סימון · <span class="l8lv l8lv1">🪜 תרגול · רמה 1 מתוך 4: מזהים</span></div>
+<section class="slide l8s" id="e6-iview" data-title="תרגול: סימון בראיון עם יעל"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · צעד 2 של המנתחת: סימון · <span class="l8lv l8lv1">🪜 תרגול · מזהים</span></div>
   <h2>תרגול: סמנו בראיון של יעל ישויות, תכונות וקשרים</h2>
   <div class="l6-iv" id="iview">
     <div class="card iv-q"><b>🎤 יעל מספרת:</b><p>״ב״גפן״ יש לי <span class="w e">לקוחות</span>. לכל לקוח אני רושמת <span class="w a">שם</span>, <span class="w a">טלפון</span> ו<span class="w a">עיר</span>. הלקוחות <span class="w r">מבצעים</span> <span class="w e">הזמנות</span>. לכל הזמנה יש <span class="w a">מספר</span> ו<span class="w a">תאריך</span>, וכל הזמנה <span class="w r">כוללת</span> <span class="w e">מוצרים</span>. לכל מוצר יש <span class="w a">שם</span> ו<span class="w a">מחיר</span>.״</p>
@@ -2770,8 +2774,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card ez-bot st">💬 <b>בצ׳אט:</b> אילו שלוש מילים הן ה״דברים״ של ״גפן״? רק אחרי התשובות, לוחצים ״חשיפת הצבעים״.</div>
 </section>
 
-<section class="slide l8s" id="s-erdw" data-title="משחק: ישות, תכונה או קשר?"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · משחק · <span class="l8lv l8lv1">🪜 תרגול · רמה 1 מתוך 4: מזהים</span></div>
+<section class="slide l8s" id="s-erdw" data-title="משחק: ישות, תכונה או קשר?"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · משחק · <span class="l8lv l8lv1">🪜 תרגול · מזהים</span></div>
   <h2>בית ספר לנהיגה: ישות, תכונה או קשר? 10 מילים</h2>
   <div class="row" style="margin-top:12px;gap:22px;align-items:flex-start">
     <div style="flex:1.3">
@@ -2787,17 +2791,17 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   </div>
 </section>
 
-<section class="slide dark pd l8op l8s" id="m8-go" data-title="עוצרים רגע: ישות, תכונה או קשר" style="--pc:#0f9d90"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
+<section class="slide dark pd l8op l8s" id="m8-go" data-title="עוצרים רגע: ישות, תכונה או קשר" style="--pc:#0f9d90"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
   <div class="pd-num">?</div>
   <div class="pd-in">
     <div class="kick" style="color:#ffb199">שיעור 8 · חלק 2 · לפני שממשיכים</div>
     <h1 class="pd-h">עוצרים רגע: ישות, תכונה או קשר?</h1>
     <p class="pd-q">שלוש מילים שנשמעות דומות. לפני שמציירים תרשים, צריך להבדיל ביניהן בביטחון.</p>
-    <div class="l8-tr"><div><i>1</i><b>קודם</b><span>שלושה מבחנים קצרים, תמיד באותו סדר.</span></div><div><i>2</i><b>אחר כך</b><span>15 שאלות: בוחרים תשובה, ואז פותרים בשלבים.</span></div><div><i>3</i><b>בסוף</b><span>משפטים שלמים, כמו בראיון אמיתי.</span></div></div>
+    <div class="l8-tr"><div><i>1</i><b>קודם</b><span>שלושה מבחנים קצרים, תמיד באותו סדר.</span></div><div><i>2</i><b>אחר כך</b><span>23 שאלות: בוחרים תשובה, ואז פותרים בשלבים.</span></div><div><i>3</i><b>בסוף</b><span>משפטים שלמים, כמו בראיון אמיתי.</span></div></div>
   </div>
 </section>
 
-<section class="slide l8s" id="m8-how" data-title="איך מחליטים: ישות, תכונה או קשר"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
+<section class="slide l8s" id="m8-how" data-title="איך מחליטים: ישות, תכונה או קשר"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
   <div class="kick">חלק 2 · לפני שממשיכים</div>
   <h2>איך מחליטים: ישות, תכונה או קשר? שלושה מבחנים</h2>
   <div class="l8q-how">
@@ -2808,8 +2812,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-warn">⚠️ <b>אין מילה שהיא תמיד ישות או תמיד תכונה.</b> קודם שואלים: של מה המערכת הזו? מה היא צריכה לזכור?</div>
 </section>
 
-<section class="slide l8s" id="m8-q1" data-title="שאלה: ספר (בספרייה)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 1 מתוך 15 · שלב א: המקרה הברור</div>
+<section class="slide l8s" id="m8-q1" data-title="שאלה: ספר (בספרייה)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 1 מתוך 23 · שלב א: המקרה הברור</div>
   <h2>בספרייה: מה זה ״ספר״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">📚 הספרייה רושמת על כל <b>ספר</b>: מספר, שם, מחבר ושנת הוצאה.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״ספר״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="1" data-why=""><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="תכונה היא פרט אחד. לספר יש בעצמו כמה פרטים."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="קשר הוא פעולה. ״ספר״ הוא שם של דבר."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2818,8 +2822,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: ישות.</b> יש הרבה, ולכל אחד פרטים: מלבן.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><rect x="125" y="18" width="150" height="54" rx="7" class="qe hot"/><text x="200" y="53" class="qt">ספר</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q2" data-title="שאלה: שנת ההוצאה (בספרייה)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 2 מתוך 15 · שלב א: המקרה הברור</div>
+<section class="slide l8s" id="m8-q2" data-title="שאלה: שנת ההוצאה (בספרייה)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 2 מתוך 23 · שלב א: המקרה הברור</div>
   <h2>בספרייה: מה זה ״שנת ההוצאה״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">📚 הספרייה רושמת על כל ספר: מספר, שם, מחבר ו<b>שנת הוצאה</b>.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״שנת ההוצאה״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="לישות יש כמה פרטים. לשנה 2019 אין כאן שום פרט."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="1" data-why=""><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="קשר הוא פעולה. ״שנת ההוצאה״ היא נתון."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2828,8 +2832,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: תכונה.</b> ערך אחד שמתאר ספר: אליפסה שמחוברת למלבן ״ספר״.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">ספר</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">שנת הוצאה</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q3" data-title="שאלה: שואל (בספרייה)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 3 מתוך 15 · שלב א: המקרה הברור</div>
+<section class="slide l8s" id="m8-q3" data-title="שאלה: שואל (בספרייה)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 3 מתוך 23 · שלב א: המקרה הברור</div>
   <h2>בספרייה: מה זה ״שואל״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">📚 ״כל חבר בספרייה <b>שואל</b> ספרים.״</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״שואל״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="מחפשים שם עצם עם פרטים. ״שואל״ הוא כאן פועל."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="תכונה היא נתון שרושמים, כמו טלפון. זו פעולה."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="1" data-why=""><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2838,8 +2842,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: קשר.</b> פעולה בין שתי ישויות: מעוין בין שני מלבנים.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="110" y1="45" x2="135" y2="45" class="ql"/><line x1="265" y1="45" x2="290" y2="45" class="ql"/><rect x="290" y="18" width="105" height="54" rx="7" class="qe"/><text x="342" y="53" class="qt">חבר</text><rect x="5" y="18" width="105" height="54" rx="7" class="qe"/><text x="57" y="53" class="qt">ספר</text><polygon points="135,45 200,8 265,45 200,82" class="qr hot"/><text x="200" y="53" class="qt">שואל</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q4" data-title="שאלה: תאריך לידה (בחדר כושר)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 4 מתוך 15 · שלב א: המקרה הברור</div>
+<section class="slide l8s" id="m8-q4" data-title="שאלה: תאריך לידה (בחדר כושר)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 4 מתוך 23 · שלב א: המקרה הברור</div>
   <h2>בחדר כושר: מה זה ״תאריך לידה״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">🏋️ על כל מתאמן רושמים: מספר, שם, <b>תאריך לידה</b> וטלפון.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״תאריך לידה״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="ישות היא הדבר המרכזי, כאן ״מתאמן״. התאריך רק מתאר אותו."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="1" data-why=""><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="קשר צריך פעולה ושני דברים. כאן יש נתון אחד."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2848,8 +2852,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: תכונה.</b> ״מתאמן״ היא הישות, ותאריך הלידה הוא תכונה שלה.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">מתאמן</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">תאריך לידה</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q5" data-title="שאלה: נרשם (בחדר כושר)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 5 מתוך 15 · שלב א: המקרה הברור</div>
+<section class="slide l8s" id="m8-q5" data-title="שאלה: נרשם (בחדר כושר)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 5 מתוך 23 · שלב א: המקרה הברור</div>
   <h2>בחדר כושר: מה זה ״נרשם״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">🏋️ ״מתאמן <b>נרשם</b> לחוג. לכל חוג יש שם ושעה.״</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״נרשם״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="״חוג״ הוא ישות. ״נרשם״ הוא הפעולה שמגיעה אליו."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="תכונה מתארת דבר אחד. ״נרשם״ מחבר בין שניים."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="1" data-why=""><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2858,8 +2862,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: קשר.</b> פועל שמחבר מתאמן לחוג: מעוין.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="110" y1="45" x2="135" y2="45" class="ql"/><line x1="265" y1="45" x2="290" y2="45" class="ql"/><rect x="290" y="18" width="105" height="54" rx="7" class="qe"/><text x="342" y="53" class="qt">מתאמן</text><rect x="5" y="18" width="105" height="54" rx="7" class="qe"/><text x="57" y="53" class="qt">חוג</text><polygon points="135,45 200,8 265,45 200,82" class="qr hot"/><text x="200" y="53" class="qt">נרשם</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q6" data-title="שאלה: עיר (בחנות משלוחים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 6 מתוך 15 · שלב ב: ההקשר קובע</div>
+<section class="slide l8s" id="m8-q6" data-title="שאלה: עיר (בחנות משלוחים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 6 מתוך 23 · שלב ב: ההקשר קובע</div>
   <h2>בחנות משלוחים: מה זה ״עיר״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">🛵 החנות שולחת חבילות. על כל לקוח רושמים: שם, רחוב ו<b>עיר</b>. על הערים עצמן לא רושמים דבר.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״עיר״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="לא מספיק שיש הרבה ערים. צריך גם פרטים על כל עיר."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="1" data-why=""><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="״עיר״ היא שם עצם, לא פעולה."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2868,8 +2872,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: תכונה.</b> כאן העיר רק מתארת את הלקוח.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">לקוח</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">עיר</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q7" data-title="שאלה: עיר (במשרד הפנים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 7 מתוך 15 · שלב ב: ההקשר קובע</div>
+<section class="slide l8s" id="m8-q7" data-title="שאלה: עיר (במשרד הפנים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 7 מתוך 23 · שלב ב: ההקשר קובע</div>
   <h2>במשרד הפנים: מה זה ״עיר״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">🏛️ על כל <b>עיר</b> רושמים: שם, מספר תושבים, ראש העיר ושטח.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״עיר״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="1" data-why=""><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="תכונה היא פרט אחד. כאן על העיר עצמה רושמים פרטים."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="קשר הוא פעולה. ״עיר״ היא שם של דבר."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2878,8 +2882,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: ישות.</b> אותה מילה, תשובה אחרת: כאן רושמים פרטים על העיר עצמה.</p></div><div class="l8q-pair"><figure class="was"><figcaption>בחנות משלוחים</figcaption><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">לקוח</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">עיר</text></svg></figure><figure><figcaption>במשרד הפנים</figcaption><svg viewBox="0 0 400 90" class="l8q-svg"><rect x="125" y="18" width="150" height="54" rx="7" class="qe hot"/><text x="200" y="53" class="qt">עיר</text></svg></figure></div></div>
 </section>
 
-<section class="slide l8s" id="m8-q8" data-title="שאלה: צבע (בהשכרת רכב)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 8 מתוך 15 · שלב ב: ההקשר קובע</div>
+<section class="slide l8s" id="m8-q8" data-title="שאלה: צבע (בהשכרת רכב)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 8 מתוך 23 · שלב ב: ההקשר קובע</div>
   <h2>בהשכרת רכב: מה זה ״צבע״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">🚗 על כל רכב רושמים: מספר רישוי, דגם ו<b>צבע</b>.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״צבע״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="לצבע כאן אין פרטים משלו: רק המילה ״אדום״ או ״לבן״."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="1" data-why=""><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="צבע אינו פעולה."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2888,8 +2892,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: תכונה.</b> כאן הצבע רק מתאר את הרכב.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">רכב</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">צבע</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q9" data-title="שאלה: צבע (במפעל צבעים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 9 מתוך 15 · שלב ב: ההקשר קובע</div>
+<section class="slide l8s" id="m8-q9" data-title="שאלה: צבע (במפעל צבעים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 9 מתוך 23 · שלב ב: ההקשר קובע</div>
   <h2>במפעל צבעים: מה זה ״צבע״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">🎨 על כל <b>צבע</b> שהמפעל מייצר רושמים: קוד, שם, מחיר לליטר וכמות במלאי.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״צבע״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="1" data-why=""><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="כאן לצבע יש ארבעה פרטים משלו. תכונה היא פרט אחד."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="קשר הוא פעולה. ״צבע״ הוא כאן מוצר."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2898,8 +2902,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: ישות.</b> אותה מילה, תשובה אחרת: כאן רושמים פרטים על הצבע עצמו.</p></div><div class="l8q-pair"><figure class="was"><figcaption>בהשכרת רכב</figcaption><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">רכב</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">צבע</text></svg></figure><figure><figcaption>במפעל צבעים</figcaption><svg viewBox="0 0 400 90" class="l8q-svg"><rect x="125" y="18" width="150" height="54" rx="7" class="qe hot"/><text x="200" y="53" class="qt">צבע</text></svg></figure></div></div>
 </section>
 
-<section class="slide l8s" id="m8-q10" data-title="שאלה: הזמנה (בחנות רהיטים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 10 מתוך 15 · שלב ג: מקרים מבלבלים</div>
+<section class="slide l8s" id="m8-q10" data-title="שאלה: הזמנה (בחנות רהיטים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 10 מתוך 23 · שלב ג: מקרים מבלבלים</div>
   <h2>בחנות רהיטים: מה זה ״הזמנה״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">🛋️ על כל <b>הזמנה</b> רושמים: מספר הזמנה, תאריך וסכום.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״הזמנה״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="1" data-why=""><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="לתכונה אין פרטים משלה. להזמנה יש שלושה."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="זה מלכוד: המילה נשמעת כמו פעולה, אבל שומרים עליה פרטים."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2908,8 +2912,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: ישות.</b> גם דבר שנולד מפעולה הוא ישות, אם יש לו מספר ופרטים.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><rect x="125" y="18" width="150" height="54" rx="7" class="qe hot"/><text x="200" y="53" class="qt">הזמנה</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q11" data-title="שאלה: כמות במלאי (בסופרמרקט)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 11 מתוך 15 · שלב ג: מקרים מבלבלים</div>
+<section class="slide l8s" id="m8-q11" data-title="שאלה: כמות במלאי (בסופרמרקט)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 11 מתוך 23 · שלב ג: מקרים מבלבלים</div>
   <h2>בסופרמרקט: מה זה ״כמות במלאי״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">🛒 על כל מוצר רושמים: ברקוד, שם, מחיר ו<b>כמות במלאי</b>.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״כמות במלאי״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="ה״הרבה״ במבחן הוא הרבה דברים עם פרטים, ולא מספר גדול."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="1" data-why=""><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="זה נתון מספרי, לא פעולה."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2931,8 +2935,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: תכונה.</b> מספר שמתאר מוצר אחד הוא תכונה.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">מוצר</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">כמות במלאי</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q12" data-title="שאלה: רופא (בקופת חולים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 12 מתוך 15 · שלב ג: מקרים מבלבלים</div>
+<section class="slide l8s" id="m8-q12" data-title="שאלה: רופא (בקופת חולים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 12 מתוך 23 · שלב ג: מקרים מבלבלים</div>
   <h2>בקופת חולים: מה זה ״רופא״?</h2>
   <div class="l8q">
     <div class="l8q-r"><div class="card l8q-ctx">🩺 רופא מטפל במטופלים. על כל <b>רופא</b> רושמים: מספר רישיון, שם ותחום התמחות.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״רופא״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="1" data-why=""><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="מלכוד: ״הרופא של המטופל״ נשמע כמו תכונה. אבל לרופא פרטים משלו."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="״רופא״ הוא אדם, לא פעולה. הפעולה היא ״מטפל״."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
@@ -2941,8 +2945,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: ישות.</b> לרופא פרטים משלו, ולכן הוא ישות נפרדת, שקשורה למטופל.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><rect x="125" y="18" width="150" height="54" rx="7" class="qe hot"/><text x="200" y="53" class="qt">רופא</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q13" data-title="שאלה: משפט שלם (בקולנוע)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 13 מתוך 15 · שלב ד: משפט שלם</div>
+<section class="slide l8s" id="m8-q13" data-title="שאלה: משפט שלם (בקולנוע)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 13 מתוך 23 · שלב ד: משפט שלם</div>
   <h2>בקולנוע: איזה סיווג נכון?</h2>
   <div class="l8q wide">
     <div class="l8q-r"><div class="card l8q-ctx">🎬 ״על כל <b>צופה</b> רושמים <b>טלפון</b>. צופה <b>מדרג</b> סרט.״</div><p class="l8q-stem">❓ איזו שורה מסווגת נכון את שלוש המילים המודגשות?</p><div class="l8q-o"><button class="l8q-b " data-ok="0" data-why="טלפון הוא ערך אחד של צופה, בלי פרטים משלו. לכן תכונה."><i>א</i><span>צופה: ישות. טלפון: ישות. מדרג: קשר.</span></button><button class="l8q-b " data-ok="1" data-why=""><i>ב</i><span>צופה: ישות. טלפון: תכונה. מדרג: קשר.</span></button><button class="l8q-b " data-ok="0" data-why="על צופה רושמים פרטים, ויש הרבה צופים: ישות."><i>ג</i><span>צופה: תכונה. טלפון: תכונה. מדרג: קשר.</span></button><button class="l8q-b " data-ok="0" data-why="״מדרג״ הוא פועל שמחבר צופה לסרט: קשר."><i>ד</i><span>צופה: ישות. טלפון: תכונה. מדרג: ישות.</span></button></div><div class="l8q-tip"></div></div>
@@ -2951,8 +2955,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p>שתי הישויות: צופה וסרט. הקשר ביניהן: מדרג.</p></div><svg viewBox="0 0 590 116" class="l8q-erd"><line x1="135" y1="30" x2="455" y2="30" class="ql"/><line x1="505" y1="52" x2="505" y2="72" class="ql"/><rect x="440" y="8" width="130" height="44" rx="7" class="qe hot"/><text x="505" y="38" class="qt">צופה</text><rect x="20" y="8" width="130" height="44" rx="7" class="qe hot"/><text x="85" y="38" class="qt">סרט</text><polygon points="225,30 295,2 365,30 295,58" class="qr hot"/><text x="295" y="38" class="qt">מדרג</text><ellipse cx="505" cy="92" rx="80" ry="21" class="qa hot"/><text x="505" y="99" class="qt">טלפון</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q14" data-title="שאלה: משפט שלם (בחברת משלוחים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 14 מתוך 15 · שלב ד: משפט שלם</div>
+<section class="slide l8s" id="m8-q14" data-title="שאלה: משפט שלם (בחברת משלוחים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 14 מתוך 23 · שלב ד: משפט שלם</div>
   <h2>בחברת משלוחים: איזה סיווג נכון?</h2>
   <div class="l8q wide">
     <div class="l8q-r"><div class="card l8q-ctx">🛵 ״<b>שליח</b> <b>אוסף</b> חבילה. לכל חבילה יש <b>משקל</b>.״</div><p class="l8q-stem">❓ איזו שורה מסווגת נכון את שלוש המילים המודגשות?</p><div class="l8q-o"><button class="l8q-b " data-ok="0" data-why="יש הרבה שליחים, ועל כל אחד רושמים פרטים: ישות."><i>א</i><span>שליח: תכונה. אוסף: קשר. משקל: תכונה.</span></button><button class="l8q-b " data-ok="0" data-why="״אוסף״ הוא פועל שמחבר שליח לחבילה: קשר."><i>ב</i><span>שליח: ישות. אוסף: תכונה. משקל: תכונה.</span></button><button class="l8q-b " data-ok="1" data-why=""><i>ג</i><span>שליח: ישות. אוסף: קשר. משקל: תכונה.</span></button><button class="l8q-b " data-ok="0" data-why="משקל הוא מספר אחד של חבילה: תכונה."><i>ד</i><span>שליח: ישות. אוסף: קשר. משקל: ישות.</span></button></div><div class="l8q-tip"></div></div>
@@ -2961,8 +2965,8 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p>״חבילה״ לא הודגשה, אבל בלעדיה אין לקשר צד שני.</p></div><svg viewBox="0 0 590 116" class="l8q-erd"><line x1="135" y1="30" x2="455" y2="30" class="ql"/><line x1="85" y1="52" x2="85" y2="72" class="ql"/><rect x="440" y="8" width="130" height="44" rx="7" class="qe hot"/><text x="505" y="38" class="qt">שליח</text><rect x="20" y="8" width="130" height="44" rx="7" class="qe hot"/><text x="85" y="38" class="qt">חבילה</text><polygon points="225,30 295,2 365,30 295,58" class="qr hot"/><text x="295" y="38" class="qt">אוסף</text><ellipse cx="85" cy="92" rx="80" ry="21" class="qa hot"/><text x="85" y="99" class="qt">משקל</text></svg></div>
 </section>
 
-<section class="slide l8s" id="m8-q15" data-title="שאלה: משפט שלם (בבית ספר)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 2 · שאלה 15 מתוך 15 · שלב ד: משפט שלם</div>
+<section class="slide l8s" id="m8-q15" data-title="שאלה: משפט שלם (בבית ספר)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 15 מתוך 23 · שלב ד: משפט שלם</div>
   <h2>בבית ספר: איזה סיווג נכון?</h2>
   <div class="l8q wide">
     <div class="l8q-r"><div class="card l8q-ctx">🏫 ״<b>תלמיד</b> <b>לומד</b> בכיתה. לכל כיתה יש <b>מספר חדר</b>.״</div><p class="l8q-stem">❓ איזו שורה מסווגת נכון את שלוש המילים המודגשות?</p><div class="l8q-o"><button class="l8q-b " data-ok="0" data-why="״לומד״ מחבר תלמיד לכיתה: קשר."><i>א</i><span>תלמיד: ישות. לומד: תכונה. מספר חדר: תכונה.</span></button><button class="l8q-b " data-ok="0" data-why="על החדר לא רושמים כאן כלום. זה ערך אחד של כיתה."><i>ב</i><span>תלמיד: ישות. לומד: קשר. מספר חדר: ישות.</span></button><button class="l8q-b " data-ok="0" data-why="תלמיד הוא אדם שעליו רושמים פרטים: ישות."><i>ג</i><span>תלמיד: קשר. לומד: קשר. מספר חדר: תכונה.</span></button><button class="l8q-b " data-ok="1" data-why=""><i>ד</i><span>תלמיד: ישות. לומד: קשר. מספר חדר: תכונה.</span></button></div><div class="l8q-tip"></div></div>
@@ -2971,407 +2975,103 @@ mark{border-radius:5px;padding:0 4px;font-weight:700}mark.c0{background:#ece8ff;
   <div class="card st l8q-end"><div class="l8q-c"><p>אילו רשמנו על כל חדר שטח ומספר מקומות, ״חדר״ היה ישות.</p></div><svg viewBox="0 0 590 116" class="l8q-erd"><line x1="135" y1="30" x2="455" y2="30" class="ql"/><line x1="85" y1="52" x2="85" y2="72" class="ql"/><rect x="440" y="8" width="130" height="44" rx="7" class="qe hot"/><text x="505" y="38" class="qt">תלמיד</text><rect x="20" y="8" width="130" height="44" rx="7" class="qe hot"/><text x="85" y="38" class="qt">כיתה</text><polygon points="225,30 295,2 365,30 295,58" class="qr hot"/><text x="295" y="38" class="qt">לומד</text><ellipse cx="85" cy="92" rx="80" ry="21" class="qa hot"/><text x="85" y="99" class="qt">מספר חדר</text></svg></div>
 </section>
 
-<section class="slide dark pd l8op l8s" id="p8-3" data-title="פתיחת חלק 3: חוק עסקי וריבוי" style="--pc:#3f6fe0">
-  <div class="pd-num">3</div>
-  <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 8 · חלק 3 מתוך 5</div>
-    <h1 class="pd-h">חוק עסקי וריבוי</h1>
-    <p class="pd-q"><b>שאלת החלק:</b> מי קובע אם לקוח מבצע הזמנה אחת או הרבה, ואיך כותבים את זה בתרשים?</p>
-    <div class="l8-tr"><div><i>✓</i><b>עד כאן</b><span>יודעים לצייר ישות, תכונה וקשר.</span></div><div><i>➜</i><b>עכשיו</b><span>החוק העסקי של הארגון קובע כמה מכל צד משתתפים בקשר: אחד, או רבים.</span></div><div><i>💡</i><b>למה זה חשוב</b><span>מהריבוי נדע בחלק 5 באיזו טבלה לשים את המפתח הזר.</span></div></div>
-    <div class="pd-cols">
-      <div class="pd-box"><b>מה נעשה בחלק הזה</b><ul><li>חוק עסקי: משפט של מנהל, לא של מתכנת</li><li>ריבוי: שתי שאלות, אחת מכל צד</li><li>איך כותבים 1, N ו-M על התרשים</li><li>תרגול ברמות 1 ו-2: משחק וגרירה</li></ul></div>
-      <div class="pd-box" style="flex:.62"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="brule">חוק עסקי</span><span class="term" data-t="card">ריבוי</span></div></div>
-    </div>
+<section class="slide l8s" id="m8-q16" data-title="שאלה: שיא הקפיצה (במועדון קופצי החומות)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 16 מתוך 23 · שלב ה: סיבוב הקומיקס</div>
+  <h2>במועדון קופצי החומות: מה זה ״שיא הקפיצה״?</h2>
+  <div class="l8q">
+    <div class="l8q-r"><div class="card l8q-ctx">🧗 במועדון ״מעל החומה״ רושמים על כל קופצת: מספר, שם, טלפון ו<b>שיא הקפיצה</b>.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״שיא הקפיצה״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="ישות היא ״קופצת״. השיא רק מתאר אותה."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="1" data-why=""><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="זה נתון שרושמים, לא פועל בין שניים."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
+    <div class="l8q-l"><div class="l8q-fig"><svg viewBox="0 0 420 470" role="img" aria-label="דמות מזנקת מעל חומה"><g fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M250 440V150M330 440V150M250 210h80M250 280h80M250 350h80" stroke="#8a5a12"/><circle cx="175" cy="150" r="30" fill="#fff"/><path d="M145 160L70 200M70 200L40 170M70 200L60 260M145 175Q180 240 250 190"/><ellipse cx="150" cy="60" rx="120" ry="38" fill="#fff"/><text x="150" y="69" direction="rtl" text-anchor="middle" fill="#111" stroke="none" style="font:700 26px sans-serif">יש סולם? לא צריך!</text></g></svg></div><div class="card st l8q-st n te"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg>מבחן ישות</span> יש ממנו הרבה, ולכל אחד פרטים משלו?</b><p><strong>לא.</strong> על השיא לא רושמים פרטים נוספים. הוא מספר אחד, למשל 2.10 מטר.</p></div></div><div class="card st l8q-st y ta"><em>✓</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg>מבחן תכונה</span> זה פרט אחד, שמתאר ״דבר״ כזה?</b><p><strong>כן.</strong> של מי? של קופצת. ערך אחד שמתאר אותה.</p></div></div><div class="card st l8q-st n tr"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ir"><polygon points="2,14 18,2 34,14 18,26"/></svg>מבחן קשר</span> זו פעולה שמחברת בין שני ״דברים״?</b><p><strong>לא.</strong> ״קפיצה״ נשמעת כמו פעולה, אבל ״שיא״ הוא מספר שרושמים.</p></div></div></div>
   </div>
-  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>למה מציירים</span></div><div class="pd-st past"><i>2</i><span>ישות, תכונה, קשר</span></div><div class="pd-st cur"><i>3</i><span>חוק עסקי וריבוי</span></div><div class="pd-st "><i>4</i><span>בונים ERD</span></div><div class="pd-st "><i>5</i><span>טבלאות ואילוצים</span></div></div>
+  <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: תכונה.</b> אליפסה שמחוברת למלבן ״קופצת״.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">קופצת</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">שיא הקפיצה</text></svg></div>
 </section>
 
-<section class="slide l8s" id="e6-brule" data-title="הסבר: חוק עסקי"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="cur" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 3 · הסבר</div>
-  <h2>חוק עסקי: הארגון קובע, והנתונים מצייתים</h2>
-  <div class="l6-brw">
-    <div class="card st l6-def"><b>📜 <span class="term" data-t="brule">חוק עסקי</span> <span class="ltr">(Business rule)</span></b><p>כלל שהארגון קבע לגבי האופן שבו הוא פועל. בדרך כלל הוא נשמע כמו משפט של מנהל, לא של מתכנת.</p><p style="font-size:17px;margin-top:8px">🔁 בשיעור 7 פגשנו אחד כזה: ״הכמות גדולה מאפס״. שם קראנו לו ״כלל עסקי״. זה אותו מושג.</p></div>
-    <div class="l6-brs">
-      <div class="st"><span>☕</span>״כל הזמנה שייכת ללקוח אחד בדיוק.״<small>יעל, בראיון</small></div>
-      <div class="st"><span>🏢</span>״כל עובד שייך למחלקה אחת.״</div>
-      <div class="st"><span>🎓</span>״סטודנט יכול להירשם לכמה קורסים.״</div>
-      <div class="st"><span>☕</span>״אי אפשר לשמור הזמנה בלי לקוח.״<small>יעל, בראיון</small></div>
-    </div>
+<section class="slide l8s" id="m8-q17" data-title="שאלה: שורפת (בבית ספר לבישול)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 17 מתוך 23 · שלב ה: סיבוב הקומיקס</div>
+  <h2>בבית ספר לבישול: מה זה ״שורפת״?</h2>
+  <div class="l8q">
+    <div class="l8q-r"><div class="card l8q-ctx">🔥 ״טבחית <b>שורפת</b> תבשיל.״ על כל טבחית רושמים שם וטלפון, ועל כל תבשיל שם וזמן בישול.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״שורפת״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="״טבחית״ ו״תבשיל״ הם הדברים. ״שורפת״ הוא מה שקורה ביניהם."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="תכונה היא נתון, ו״שורפת״ הוא פועל."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="1" data-why=""><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
+    <div class="l8q-l"><div class="l8q-fig"><svg viewBox="0 0 420 470" role="img" aria-label="טבחית מול סיר עולה באש"><g fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="200" y="250" width="150" height="100" rx="12" fill="#9aa"/><path d="M230 250q-30-60 15-90q0 40 25 30q-10-50 35-80q-10 60 30 70q15-5 15-30q35 60-10 100z" fill="#ff8a1f" stroke="#e8321e"/><circle cx="90" cy="220" r="34" fill="#fff"/><path d="M90 255v110M90 290l90-20M90 365l-30 70M90 365l35 70"/><ellipse cx="120" cy="90" rx="115" ry="38" fill="#fff"/><text x="120" y="99" direction="rtl" text-anchor="middle" fill="#111" stroke="none" style="font:700 26px sans-serif">זה מתכון מעושן!</text></g></svg></div><div class="card st l8q-st n te"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg>מבחן ישות</span> יש ממנו הרבה, ולכל אחד פרטים משלו?</b><p><strong>לא.</strong> ״שורפת״ אינו דבר שיש ממנו הרבה עם פרטים.</p></div></div><div class="card st l8q-st n ta"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg>מבחן תכונה</span> זה פרט אחד, שמתאר ״דבר״ כזה?</b><p><strong>לא.</strong> זה לא נתון שרושמים בכרטיס, כמו שם או טלפון.</p></div></div><div class="card st l8q-st y tr"><em>✓</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ir"><polygon points="2,14 18,2 34,14 18,26"/></svg>מבחן קשר</span> זו פעולה שמחברת בין שני ״דברים״?</b><p><strong>כן.</strong> מי שורפת? טבחית. את מה? תבשיל.</p></div></div></div>
   </div>
-  <div class="card ez-bot st">🔗 <b>מה החוק קובע?</b> שלושת החוקים הראשונים עונים על השאלה <b>״כמה?״</b> בקשר: אחד, או רבים. זה ה<b>ריבוי</b>. מיד נראה שאת השאלה הזו שואלים תמיד משני הצדדים. החוק הרביעי קובע ששדה חייב להיות מלא: נחזור אליו בחלק 5.</div>
-  <div class="card st l8-gs" style="margin-top:10px"><div class="l8gs-q"><b>🎯 בחרו:</b> מי קובע את החוק העסקי?</div><div class="l8gs-st"><div class="l8gs-o"><button class="l8gs-b" data-ok="1" data-why="">הארגון, למשל יעל</button><button class="l8gs-b" data-ok="0" data-why="המתכנת מתרגם את החוק לקוד, אבל אינו קובע אותו. החוק בא מהארגון.">המתכנת שבונה את המערכת</button><button class="l8gs-b" data-ok="0" data-why="בסיס הנתונים שומר על החוק אחרי שהארגון קבע אותו. הוא אינו ממציא חוקים.">בסיס הנתונים</button></div><div class="l8gs-f">✅ <b>הארגון.</b> המנתחת רק שואלת ורושמת. אם יעל תשנה חוק, גם התרשים והטבלאות ישתנו. נראה דוגמה בחלק 5.</div></div><div class="l8gs-tip"></div></div>
+  <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: קשר.</b> גם פעולה מצערת היא קשר: מעוין.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="110" y1="45" x2="135" y2="45" class="ql"/><line x1="265" y1="45" x2="290" y2="45" class="ql"/><rect x="290" y="18" width="105" height="54" rx="7" class="qe"/><text x="342" y="53" class="qt">טבחית</text><rect x="5" y="18" width="105" height="54" rx="7" class="qe"/><text x="57" y="53" class="qt">תבשיל</text><polygon points="135,45 200,8 265,45 200,82" class="qr hot"/><text x="200" y="53" class="qt">שורפת</text></svg></div>
 </section>
 
-<section class="slide l8s" id="e6-card" data-title="הסבר: ריבוי"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="cur" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 3 · הסבר</div>
-  <h2>כמה מכל צד? שלושה סוגי קשרים, ושתי שאלות</h2>
-  <div class="l6-crows">
-    <div class="st l6-crow c1"><div class="nm">🪪 <b>אדם ותעודת זהות</b></div><div class="qq"><p>❓ לאדם אחד: כמה תעודות? <b>אחת.</b></p><p>❓ לתעודה אחת: כמה אנשים? <b>אחד.</b></p></div><div class="rs">אחד לאחד<small>1 : 1</small></div></div>
-    <div class="st l6-crow c2"><div class="nm">🧾 <b>לקוח והזמנות</b></div><div class="qq"><p>❓ ללקוח אחד: כמה הזמנות? <b>הרבה.</b></p><p>❓ להזמנה אחת: כמה לקוחות? <b>אחד.</b></p></div><div class="rs">אחד לרבים<small>1 : N</small></div></div>
-    <div class="st l6-crow c3"><div class="nm">🎓 <b>סטודנטים וקורסים</b></div><div class="qq"><p>❓ לסטודנט אחד: כמה קורסים? <b>הרבה.</b></p><p>❓ לקורס אחד: כמה סטודנטים? <b>הרבה.</b></p></div><div class="rs">רבים לרבים<small>N : M</small></div></div>
+<section class="slide l8s" id="m8-q18" data-title="שאלה: טלפון (בחנות טלפונים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 18 מתוך 23 · שלב ה: סיבוב הקומיקס</div>
+  <h2>בחנות טלפונים: מה זה ״טלפון״?</h2>
+  <div class="l8q">
+    <div class="l8q-r"><div class="card l8q-ctx">📱 בחנות רושמים על כל <b>טלפון</b> שעל המדף: מספר סידורי, דגם, צבע ומחיר.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״טלפון״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="1" data-why=""><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="בקולנוע הטלפון היה פרט של צופה. כאן יש לו פרטים משלו."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="״טלפון״ הוא שם של דבר, לא פעולה."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
+    <div class="l8q-l"><div class="l8q-fig"><svg viewBox="0 0 420 470" role="img" aria-label="מוכר טלפונים מוקף טלפונים מצלצלים"><g fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 340h360"/><g fill="#cfe0ff"><rect x="50" y="240" width="60" height="100" rx="10"/><rect x="170" y="240" width="60" height="100" rx="10"/><rect x="290" y="240" width="60" height="100" rx="10"/></g><ellipse cx="210" cy="120" rx="160" ry="38" fill="#fff"/><text x="210" y="129" direction="rtl" text-anchor="middle" fill="#111" stroke="none" style="font:700 26px sans-serif">כולם מצלצלים יחד!</text></g></svg></div><div class="card st l8q-st y te"><em>✓</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg>מבחן ישות</span> יש ממנו הרבה, ולכל אחד פרטים משלו?</b><p><strong>כן.</strong> יש הרבה טלפונים, ולכל אחד מספר, דגם, צבע ומחיר.</p></div></div><div class="card st l8q-st n ta"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg>מבחן תכונה</span> זה פרט אחד, שמתאר ״דבר״ כזה?</b><p><strong>לא.</strong> כאן הטלפון אינו פרט של מישהו: הוא המוצר עצמו, ויש לו פרטים.</p></div></div><div class="card st l8q-st n tr"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ir"><polygon points="2,14 18,2 34,14 18,26"/></svg>מבחן קשר</span> זו פעולה שמחברת בין שני ״דברים״?</b><p><strong>לא.</strong> אין כאן פעולה.</p></div></div></div>
   </div>
-  <div class="card ez-bot st">🔁 <b><span class="term" data-t="card">ריבוי</span>:</b> כמה מכל צד משתתפים בקשר. <b>תמיד שתי שאלות, אחת מכל צד.</b> מי שעוצר אחרי השאלה הראשונה טועה. N ו-M פירושן ״הרבה״.</div>
+  <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: ישות.</b> אותה מילה, מקום אחר: כאן היא מלבן.</p></div><div class="l8q-pair"><figure class="was"><figcaption>בקולנוע</figcaption><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">צופה</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">טלפון</text></svg></figure><figure><figcaption>בחנות טלפונים</figcaption><svg viewBox="0 0 400 90" class="l8q-svg"><rect x="125" y="18" width="150" height="54" rx="7" class="qe hot"/><text x="200" y="53" class="qt">טלפון</text></svg></figure></div></div>
 </section>
 
-<section class="slide l8s" id="e8-read" data-title="הסבר: איך כותבים ריבוי על התרשים"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="cur" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 3 · הסבר צעד אחר צעד</div>
-  <h2>איך כותבים ריבוי על התרשים, ואיך קוראים אותו</h2>
-  <div class="l8-rd" data-steps>
-    <div class="l8-rdl"><svg viewBox="20 40 860 160" class="l6-svg l8-rds">
-      <line x1="240" y1="100" x2="385" y2="100" class="lnx"/><line x1="515" y1="100" x2="660" y2="100" class="lnx"/>
-      <rect x="660" y="66" width="200" height="68" rx="8" class="ent"/><text x="760" y="109" class="et">לקוח</text>
-      <polygon points="385,100 450,62 515,100 450,138" class="dia"/><text x="450" y="107" class="dt">מבצע</text>
-      <rect x="40" y="66" width="200" height="68" rx="8" class="ent"/><text x="140" y="109" class="et">הזמנה</text>
-      <g class="l8n1"><text x="282" y="84" class="cd">N</text><text x="140" y="175" class="l8q">כמה הזמנות?</text></g>
-      <g class="l8n2"><text x="620" y="84" class="cd">1</text><text x="760" y="175" class="l8q">כמה לקוחות?</text></g>
-    </svg></div>
-    <div class="l8-rdr">
-      <div class="card st l8c-q">❓ <b>שאלה 1:</b> לקוח אחד, כמה הזמנות? <b>הרבה</b> ⟵ <span class="l8tag">ליד ״הזמנה״ כותבים N</span></div>
-      <div class="card st l8c-q">❓ <b>שאלה 2:</b> הזמנה אחת, כמה לקוחות? <b>אחד</b> ⟵ <span class="l8tag">ליד ״לקוח״ כותבים 1</span></div>
-      <div class="card st l8c-r">📏 <b>הכלל:</b> המספר שליד ישות עונה על השאלה ״כמה מהישות הזו?״, כשמחזיקים <b>אחד</b> מהצד השני.</div>
-      <div class="card st l8c-s">🗣️ <b>קוראים בקול:</b> ״לקוח אחד מבצע הזמנות רבות, וכל הזמנה שייכת ללקוח אחד.״</div>
-      <div class="card st l8c-m">🔤 <b>N ו-M:</b> שתיהן פירושן ״הרבה״. ברבים לרבים כותבים N בצד אחד ו-M בצד השני, כי שני ה״הרבה״ אינם חייבים להיות אותו מספר.</div>
-    </div>
+<section class="slide l8s" id="m8-q19" data-title="שאלה: מספר שיניים (אצל רופאת שיניים לתנינים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 19 מתוך 23 · שלב ה: סיבוב הקומיקס</div>
+  <h2>אצל רופאת שיניים לתנינים: מה זה ״מספר שיניים״?</h2>
+  <div class="l8q">
+    <div class="l8q-r"><div class="card l8q-ctx">🐊 על כל תנין רושמים: שם, משקל ו<b>מספר שיניים</b>.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״מספר שיניים״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="אילו רשמנו על כל שן מצב ותאריך טיפול, ״שן״ הייתה ישות."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="1" data-why=""><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="0" data-why="זה מספר שרושמים, לא פועל."><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
+    <div class="l8q-l"><div class="l8q-fig"><svg viewBox="0 0 420 470" role="img" aria-label="תנין פוער פה אצל רופאת שיניים"><g fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M40 300L260 230L250 270L300 300L250 330L260 370Z" fill="#7cc36b"/><path d="M70 300l20-18 15 12 20-20 15 12 22-20 15 12 22-20" stroke="#fff"/><circle cx="330" cy="260" r="30" fill="#fff"/><path d="M330 290v100M330 320l-60-10M330 390l-25 50M330 390l25 50"/><ellipse cx="200" cy="110" rx="150" ry="38" fill="#fff"/><text x="200" y="119" direction="rtl" text-anchor="middle" fill="#111" stroke="none" style="font:700 26px sans-serif">תגידי כשתגיעי ל-80</text></g></svg></div><div class="card st l8q-st n te"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg>מבחן ישות</span> יש ממנו הרבה, ולכל אחד פרטים משלו?</b><p><strong>לא.</strong> אין כאן רשימה של שיניים עם פרטים על כל שן. יש מספר אחד.</p></div></div><div class="card st l8q-st y ta"><em>✓</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg>מבחן תכונה</span> זה פרט אחד, שמתאר ״דבר״ כזה?</b><p><strong>כן.</strong> של מי? של תנין. מספר אחד, למשל 76.</p></div></div><div class="card st l8q-st n tr"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ir"><polygon points="2,14 18,2 34,14 18,26"/></svg>מבחן קשר</span> זו פעולה שמחברת בין שני ״דברים״?</b><p><strong>לא.</strong> אין כאן פעולה.</p></div></div></div>
   </div>
-  <div class="card st l8-gs" style="margin-top:10px"><div class="l8gs-q"><b>🎯 בחרו:</b> בתרשים אחר, ליד ״מחלקה״ כתוב 1, וליד ״עובד״ כתוב N. איך קוראים את זה?</div><div class="l8gs-st"><div class="l8gs-o"><button class="l8gs-b" data-ok="0" data-why="הפוך. ה-N ליד ״עובד״ עונה על השאלה: כמה עובדים במחלקה אחת? הרבה.">״עובד אחד, מחלקות רבות. בכל מחלקה עובד אחד בלבד.״</button><button class="l8gs-b" data-ok="1" data-why="">״מחלקה אחת, עובדים רבים. כל עובד במחלקה אחת.״</button><button class="l8gs-b" data-ok="0" data-why="כך היה אם ליד שתי הישויות היה כתוב 1. ליד ״עובד״ כתוב N: הרבה.">״מחלקה אחת, עובד אחד.״</button></div><div class="l8gs-f">✅ ״מחלקה אחת מעסיקה <b>עובדים רבים</b>, וכל עובד שייך <b>למחלקה אחת</b>.״ ה-N ליד ״עובד״ עונה: כמה עובדים במחלקה אחת. ה-1 ליד ״מחלקה״ עונה: בכמה מחלקות עובד אחד.</div></div><div class="l8gs-tip"></div></div>
+  <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: תכונה.</b> ערך אחד שמתאר תנין: אליפסה.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="160" y1="45" x2="230" y2="45" class="ql"/><rect x="230" y="18" width="150" height="54" rx="7" class="qe"/><text x="305" y="53" class="qt">תנין</text><ellipse cx="85" cy="45" rx="80" ry="30" class="qa hot"/><text x="85" y="53" class="qt">מספר שיניים</text></svg></div>
 </section>
 
-<section class="slide l8s" id="s-cards" data-title="משחק: איזה סוג קשר?"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="cur" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 3 · משחק · <span class="l8lv l8lv1">🪜 תרגול · רמה 1 מתוך 4: מזהים</span></div>
-  <h2>אחד לאחד, אחד לרבים, או רבים לרבים? 10 זוגות</h2>
-  <div class="row" style="margin-top:12px;gap:22px;align-items:flex-start">
-    <div style="flex:1.3">
-      <div class="gcard" style="min-height:150px"><div class="nm" style="font-size:23px;line-height:1.4"></div></div>
-      <div class="gamecat l2-cat"></div>
-      <div class="fb"></div>
-    </div>
-    <div style="flex:.7" class="col">
-      <div class="stats"><div class="stat"><b class="cn">1/10</b><span>זוג</span></div><div class="stat"><b class="cok">0</b><span>נכונות</span></div><div class="stat"><b class="cst2">0</b><span>רצף</span></div></div>
-      <div class="card" style="font-size:16.5px;line-height:1.5"><b>שתי שאלות על כל זוג:</b><br>לאחד מהצד הראשון: כמה מהצד השני?<br>לאחד מהצד השני: כמה מהצד הראשון?<br>אחד ואחד ⟵ 1:1<br>אחד והרבה, בכל סדר ⟵ 1:N<br>הרבה והרבה ⟵ N:M</div>
-      <div class="row" style="gap:8px"><button class="btn cnext">הבא ←</button><button class="btn ghost cre">↺ מהתחלה</button></div>
-    </div>
+<section class="slide l8s" id="m8-q20" data-title="שאלה: מזמין (בחנות מוצרי חשמל בקוטב)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 20 מתוך 23 · שלב ה: סיבוב הקומיקס</div>
+  <h2>בחנות מוצרי חשמל בקוטב: מה זה ״מזמין״?</h2>
+  <div class="l8q">
+    <div class="l8q-r"><div class="card l8q-ctx">🐧 ״פינגווין <b>מזמין</b> מאוורר.״ על כל פינגווין ועל כל מאוורר רושמים פרטים.</div><p class="l8q-stem">❓ בתרשים של המקום הזה, ״מזמין״ הוא:</p><div class="l8q-o"><button class="l8q-b ke" data-ok="0" data-why="״מזמין״ הוא פועל, ולא שם של דבר."><i>א</i><span>ישות</span><svg viewBox="0 0 36 28" class="l8q-ic end ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg></button><button class="l8q-b ka" data-ok="0" data-why="תכונה מתארת אחד. ״מזמין״ מחבר שניים."><i>ב</i><span>תכונה</span><svg viewBox="0 0 36 28" class="l8q-ic end ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg></button><button class="l8q-b kr" data-ok="1" data-why=""><i>ג</i><span>קשר</span><svg viewBox="0 0 36 28" class="l8q-ic end ir"><polygon points="2,14 18,2 34,14 18,26"/></svg></button></div><div class="l8q-tip"></div></div>
+    <div class="l8q-l"><div class="l8q-fig"><svg viewBox="0 0 420 470" role="img" aria-label="פינגווין מזיע מול מאוורר"><g fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="120" cy="290" rx="70" ry="110" fill="#1c2b52"/><ellipse cx="120" cy="315" rx="42" ry="72" fill="#fff"/><path d="M105 220l15 25 15-25z" fill="#ffb000"/><circle cx="310" cy="270" r="65" fill="#e8f4ff"/><path d="M310 270l0-50M310 270l45 25M310 270l-45 25M310 335v80M270 415h80"/><ellipse cx="160" cy="90" rx="140" ry="38" fill="#fff"/><text x="160" y="99" direction="rtl" text-anchor="middle" fill="#111" stroke="none" style="font:700 26px sans-serif">דחוף! אני נמס!</text></g></svg></div><div class="card st l8q-st n te"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg>מבחן ישות</span> יש ממנו הרבה, ולכל אחד פרטים משלו?</b><p><strong>לא.</strong> ״מזמין״ אינו דבר עם פרטים. הדברים הם פינגווין ומאוורר.</p></div></div><div class="card st l8q-st n ta"><em>✗</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg>מבחן תכונה</span> זה פרט אחד, שמתאר ״דבר״ כזה?</b><p><strong>לא.</strong> זה לא פרט שמתאר פינגווין, כמו שם או גובה.</p></div></div><div class="card st l8q-st y tr"><em>✓</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ir"><polygon points="2,14 18,2 34,14 18,26"/></svg>מבחן קשר</span> זו פעולה שמחברת בין שני ״דברים״?</b><p><strong>כן.</strong> פינגווין (ישות) מזמין מאוורר (ישות).</p></div></div></div>
   </div>
+  <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: קשר.</b> פועל בין שתי ישויות: מעוין.</p></div><svg viewBox="0 0 400 90" class="l8q-svg"><line x1="110" y1="45" x2="135" y2="45" class="ql"/><line x1="265" y1="45" x2="290" y2="45" class="ql"/><rect x="290" y="18" width="105" height="54" rx="7" class="qe"/><text x="342" y="53" class="qt">פינגווין</text><rect x="5" y="18" width="105" height="54" rx="7" class="qe"/><text x="57" y="53" class="qt">מאוורר</text><polygon points="135,45 200,8 265,45 200,82" class="qr hot"/><text x="200" y="53" class="qt">מזמין</text></svg></div>
 </section>
 
-<section class="slide l8s" id="s-dg-rules" data-title="גרירה: מחוק עסקי לריבוי"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="cur" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 3 · גרירה · <span class="l8lv l8lv2">🪜 תרגול · רמה 2 מתוך 4: מיישמים</span></div>
-  <h2>מחוק עסקי לריבוי: גררו כל חוק לסוג הקשר שלו</h2>
-  <p class="sub st" style="font-size:18px">קראו כל חוק, ושאלו שתי שאלות: לאחד מהצד הראשון, כמה מהשני? ולהפך. שימו לב לשני החוקים של חברה א׳ וחברה ב׳.</p>
-  <div class="dg st" id="dg-rules"><div class="dg-pool"></div><div class="dg-zones"></div>
-    <div class="dg-bar"><button class="btn dg-check">✔ בדיקה</button><button class="btn ghost dg-reset">↺ ערבוב מחדש</button><span class="dg-msg"></span></div></div>
-</section>
-
-<section class="slide dark pd l8op l8s" id="p8-4" data-title="פתיחת חלק 4: בונים ERD צעד אחר צעד" style="--pc:#e8960c">
-  <div class="pd-num">4</div>
-  <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 8 · חלק 4 מתוך 5</div>
-    <h1 class="pd-h">בונים ERD צעד אחר צעד</h1>
-    <p class="pd-q"><b>שאלת החלק:</b> איך הופכים את הראיון עם יעל לתרשים שלם?</p>
-    <div class="l8-tr"><div><i>✓</i><b>עד כאן</b><span>יודעים שלוש צורות, ויודעים לקבוע ריבוי בשתי שאלות.</span></div><div><i>➜</i><b>עכשיו</b><span>מסבירים יחד: ERD של ״גפן״ בשישה צעדים. אחר כך נסו לבד: בית הספר לשחייה ״דולפין״.</span></div><div><i>💡</i><b>למה זה חשוב</b><span>זה בדיוק מה שתעשו בתרגיל 7: מראיון, אל תרשים שלם.</span></div></div>
-    <div class="pd-cols">
-      <div class="pd-box"><b>מה נעשה בחלק הזה</b><ul><li>שישה צעדים, תמיד באותו סדר: הפירוט של צעדים 2 עד 4 של המנתחת</li><li>מסבירים יחד: ״גפן״</li><li>נסו לבד, ברמה 3: ״דולפין״</li></ul></div>
-      <div class="pd-box" style="flex:.62"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="erd">ERD</span><span class="term" data-t="entity">ישות</span><span class="term" data-t="attr">תכונה</span><span class="term" data-t="rel">קשר</span><span class="term" data-t="card">ריבוי</span></div></div>
-    </div>
+<section class="slide l8s" id="m8-q21" data-title="שאלה: מי יהיה המפתח? (במוסך)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 21 מתוך 23 · שלב ה: סיבוב הקומיקס</div>
+  <h2>במוסך: מי יהיה המפתח?</h2>
+  <div class="l8q wide">
+    <div class="l8q-r"><div class="card l8q-ctx">🚗 על כל כלי רכב רושמים: <b>מספר הרישוי</b>, דגם הרכב, צבע ושם בעל הרכב.</div><p class="l8q-stem">❓ איזה פרט יהיה המפתח הראשי?</p><div class="l8q-o"><button class="l8q-b " data-ok="0" data-why="להרבה מכוניות אותו דגם."><i>א</i><span>דגם הרכב</span></button><button class="l8q-b " data-ok="0" data-why="שני בעלי רכב יכולים להיות בעלי אותו שם."><i>ב</i><span>שם בעל הרכב</span></button><button class="l8q-b " data-ok="1" data-why=""><i>ג</i><span>מספר הרישוי</span></button><button class="l8q-b " data-ok="0" data-why="הרבה מכוניות באותו צבע."><i>ד</i><span>צבע</span></button></div><div class="l8q-tip"></div></div>
+    <div class="l8q-l"><div class="l8q-fig"><svg viewBox="0 0 420 470" role="img" aria-label="מכונית מאובקת ומפתח ענק"><g fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M50 360v-70l60-10 40-70h140l50 70 40 15v65z" fill="#ff6a4d"/><circle cx="120" cy="365" r="34" fill="#333"/><circle cx="300" cy="365" r="34" fill="#333"/><g stroke="#c98a00" stroke-width="12"><circle cx="110" cy="100" r="36"/><path d="M146 100h150M270 100v35M296 100v28"/></g></g></svg></div><div class="card st l8q-st n ta"><em>✗</em><div><b>אפשרות 1: לא נכונה</b><p>״דגם הרכב״: להרבה מכוניות אותו דגם. אינו מזהה.</p></div></div><div class="card st l8q-st n ta"><em>✗</em><div><b>אפשרות 2: לא נכונה</b><p>״שם בעל הרכב״: יש שמות זהים, ולאדם אחד יכולות להיות שתי מכוניות.</p></div></div><div class="card st l8q-st y ta"><em>✓</em><div><b>אפשרות 3: נכונה</b><p>״מספר הרישוי״: לכל רכב מספר אחר, והוא תמיד מלא.</p></div></div><div class="card st l8q-st n ta"><em>✗</em><div><b>אפשרות 4: לא נכונה</b><p>״צבע״: חצי מהמגרש לבן.</p></div></div></div>
   </div>
-  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>למה מציירים</span></div><div class="pd-st past"><i>2</i><span>ישות, תכונה, קשר</span></div><div class="pd-st past"><i>3</i><span>חוק עסקי וריבוי</span></div><div class="pd-st cur"><i>4</i><span>בונים ERD</span></div><div class="pd-st "><i>5</i><span>טבלאות ואילוצים</span></div></div>
+  <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: מספר הרישוי.</b> המפתח הוא תכונה עם קו תחתון: ערך שונה בכל רשומה, ותמיד מלא.</p></div></div>
 </section>
 
-<section class="slide l8s" id="e6-b1" data-title="בונים ERD: צעד 1 מתוך 6"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="cur" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 4 · מסבירים יחד · צעד 1 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 1 מתוך 6: מוצאים את הישויות</h2>
-  <div class="l6-bs l8b">
-    <ol class="bs-rail"><li class="cur"><span>1</span>מוצאים את הישויות</li><li class=""><span>2</span>מוסיפים תכונות</li><li class=""><span>3</span>מסמנים מפתח</li><li class=""><span>4</span>מחברים בקשרים</li><li class=""><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class="nw"><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class="nw"><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class="nw"><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> מהראיון עם יעל: שלושה שמות עצם שיש מהם הרבה, ולכל אחד פרטים משלו. כל אחד מקבל <b>מלבן</b>: לקוח, הזמנה, מוצר.</div></div>
+<section class="slide l8s" id="m8-q22" data-title="שאלה: אילו טענות נכונות? (בפיצה לדרקונים)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 22 מתוך 23 · שלב ה: סיבוב הקומיקס</div>
+  <h2>בפיצה לדרקונים: אילו טענות נכונות?</h2>
+  <div class="l8q wide">
+    <div class="l8q-r"><div class="card l8q-ctx">🐉 טבלת דרקונים: <b>מספר דרקון</b>, שם.<br>טבלת משלוחים: מספר משלוח, תוספת, <b>מספר דרקון</b>.<br>1. מספר דרקון הוא מפתח ראשי בטבלת המשלוחים.<br>2. מספר דרקון הוא מפתח ראשי בטבלת הדרקונים.<br>3. מספר דרקון הוא מפתח זר בשתי הטבלאות.</div><p class="l8q-stem">❓ איזו תשובה מציגה את כל הטענות הנכונות, ורק אותן?</p><div class="l8q-o"><button class="l8q-b " data-ok="0" data-why="במשלוחים המספר חוזר, ולכן אינו מפתח ראשי."><i>א</i><span>טענה 1 בלבד</span></button><button class="l8q-b " data-ok="1" data-why=""><i>ב</i><span>טענה 2 בלבד</span></button><button class="l8q-b " data-ok="0" data-why="טענה 1 אינה נכונה: במשלוחים המספר חוזר."><i>ג</i><span>טענות 1 ו-2 בלבד</span></button><button class="l8q-b " data-ok="0" data-why="טענות 1 ו-3 אינן נכונות."><i>ד</i><span>כל הטענות</span></button></div><div class="l8q-tip"></div></div>
+    <div class="l8q-l"><div class="l8q-fig"><svg viewBox="0 0 420 470" role="img" aria-label="דרקון מחזיק מגש פיצה"><g fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M90 400q-10-150 80-170q-20-90 60-90q80 10 40 90q60 40 40 170z" fill="#8ed16a"/><circle cx="215" cy="180" r="8" fill="#111"/><path d="M180 140l-10-40 35 30M250 135l25-40 0 45"/><ellipse cx="310" cy="300" rx="80" ry="30" fill="#ffd36b"/><g fill="#d9402a" stroke="none"><circle cx="285" cy="298" r="9"/><circle cx="325" cy="290" r="9"/><circle cx="345" cy="308" r="9"/></g><ellipse cx="130" cy="60" rx="110" ry="38" fill="#fff"/><text x="130" y="69" direction="rtl" text-anchor="middle" fill="#111" stroke="none" style="font:700 26px sans-serif">בלי זיתים!</text></g></svg></div><div class="card st l8q-st n te"><em>✗</em><div><b>טענה 1: לא נכונה</b><p>במשלוחים אותו דרקון מופיע שוב ושוב: הוא מזמין הרבה. שם זה מפתח זר.</p></div></div><div class="card st l8q-st y te"><em>✓</em><div><b>טענה 2: נכונה</b><p>בטבלת הדרקונים כל מספר מופיע פעם אחת ומזהה דרקון.</p></div></div><div class="card st l8q-st n te"><em>✗</em><div><b>טענה 3: לא נכונה</b><p>הוא זר רק במשלוחים. בטבלת הדרקונים הוא ראשי.</p></div></div></div>
   </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> למה ״מחיר״ אינו ישות? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">מחיר הוא פרט של מוצר, כלומר תכונה. אין ״הרבה מחירים״ עם פרטים משלהם.</div></div>
+  <div class="card st l8q-end"><div class="l8q-c"><p><b>התשובה: טענה 2 בלבד.</b> ראשי בטבלה ״של עצמו״, זר בטבלה שמפנה אליה.</p></div></div>
 </section>
 
-<section class="slide l8s" id="e6-b2" data-title="בונים ERD: צעד 2 מתוך 6"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="cur" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 4 · מסבירים יחד · צעד 2 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 2 מתוך 6: מוסיפים תכונות</h2>
-  <div class="l6-bs l8b">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="cur"><span>2</span>מוסיפים תכונות</li><li class=""><span>3</span>מסמנים מפתח</li><li class=""><span>4</span>מחברים בקשרים</li><li class=""><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class="nw"><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at">מספר לקוח</text></g><g class="nw"><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class="nw"><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class="nw"><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class="nw"><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at">מספר הזמנה</text></g><g class="nw"><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class="nw"><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at">מספר מוצר</text></g><g class="nw"><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class="nw"><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> לכל ישות, הפרטים שיעל אמרה שהיא רושמת. ללקוח ולמוצר הוספנו גם מספר מזהה, כי אף פרט שיעל ציינה אינו מזהה אותם בוודאות. כל פרט ב<b>אליפסה</b>, מחובר בקו לישות שלו.</div></div>
+<section class="slide l8s" id="m8-q23" data-title="שאלה: משפט שלם (באי של רובינזון)"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="cur" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
+  <div class="kick">חלק 2 · שאלה 23 מתוך 23 · שלב ד: משפט שלם</div>
+  <h2>באי של רובינזון: איזה סיווג נכון?</h2>
+  <div class="l8q wide">
+    <div class="l8q-r"><div class="card l8q-ctx">🏝️ ״על כל <b>קוף</b> רושמים <b>שם</b>. קוף <b>זורק</b> קוקוסים.״</div><p class="l8q-stem">❓ איזו שורה מסווגת נכון את שלוש המילים המודגשות?</p><div class="l8q-o"><button class="l8q-b " data-ok="1" data-why=""><i>א</i><span>קוף: ישות. שם: תכונה. זורק: קשר.</span></button><button class="l8q-b " data-ok="0" data-why="שם הוא ערך אחד של קוף, בלי פרטים משלו: תכונה."><i>ב</i><span>קוף: ישות. שם: ישות. זורק: קשר.</span></button><button class="l8q-b " data-ok="0" data-why="יש הרבה קופים, ועל כל אחד רושמים פרטים: ישות."><i>ג</i><span>קוף: תכונה. שם: תכונה. זורק: קשר.</span></button><button class="l8q-b " data-ok="0" data-why="״זורק״ מחבר קוף לקוקוס: קשר."><i>ד</i><span>קוף: ישות. שם: תכונה. זורק: תכונה.</span></button></div><div class="l8q-tip"></div></div>
+    <div class="l8q-l"><div class="l8q-fig"><svg viewBox="0 0 420 470" role="img" aria-label="קוף זורק קוקוסים"><g fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M340 440q-30-200 0-300M340 140q-80-40-130 10M340 140q10-80 70-60" stroke="#3b7a2a" stroke-width="12"/><circle cx="130" cy="250" r="45" fill="#b5793a"/><ellipse cx="130" cy="340" rx="40" ry="55" fill="#b5793a"/><path d="M165 310l60-60M115 240h1M145 240h1M112 272q18 14 36 0"/><g fill="#6b3f16"><circle cx="250" cy="225" r="26"/><circle cx="290" cy="330" r="22"/></g></g></svg></div><div class="card st l8q-st y te"><em>✓</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ie"><rect x="3" y="5" width="30" height="18" rx="3"/></svg>״קוף״: ישות</span></b><p>יש הרבה קופים, ועל כל אחד רושמים פרטים.<span class="l8q-not">לא תכונה: הקוף אינו פרט של הקוקוס.</span></p></div></div><div class="card st l8q-st y ta"><em>✓</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ia"><ellipse cx="18" cy="14" rx="16" ry="10"/></svg>״שם״: תכונה</span></b><p>של מי? של קוף.<span class="l8q-not">לא ישות: על השם לא רושמים דבר.</span></p></div></div><div class="card st l8q-st y tr"><em>✓</em><div><b><span class="l8q-tag"><svg viewBox="0 0 36 28" class="l8q-ic ir"><polygon points="2,14 18,2 34,14 18,26"/></svg>״זורק״: קשר</span></b><p>פעולה: קוף זורק קוקוס.<span class="l8q-not">לא תכונה: אינו נתון בכרטיס של הקוף.</span></p></div></div></div>
   </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> איזו תכונה הייתם מוסיפים ללקוח? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">למשל: דואר אלקטרוני, או תאריך ההצטרפות למועדון הלקוחות.</div></div>
+  <div class="card st l8q-end"><div class="l8q-c"><p>״קוקוסים״ לא הודגשו, אבל בלעדיהם אין לקשר צד שני.</p></div><svg viewBox="0 0 590 116" class="l8q-erd"><line x1="135" y1="30" x2="455" y2="30" class="ql"/><line x1="505" y1="52" x2="505" y2="72" class="ql"/><rect x="440" y="8" width="130" height="44" rx="7" class="qe hot"/><text x="505" y="38" class="qt">קוף</text><rect x="20" y="8" width="130" height="44" rx="7" class="qe hot"/><text x="85" y="38" class="qt">קוקוס</text><polygon points="225,30 295,2 365,30 295,58" class="qr hot"/><text x="295" y="38" class="qt">זורק</text><ellipse cx="505" cy="92" rx="80" ry="21" class="qa hot"/><text x="505" y="99" class="qt">שם</text></svg></div>
 </section>
 
-<section class="slide l8s" id="e6-b3" data-title="בונים ERD: צעד 3 מתוך 6"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="cur" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 4 · מסבירים יחד · צעד 3 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 3 מתוך 6: מסמנים מפתח</h2>
-  <div class="l6-bs l8b">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="past"><span>✓</span>מוסיפים תכונות</li><li class="cur"><span>3</span>מסמנים מפתח</li><li class=""><span>4</span>מחברים בקשרים</li><li class=""><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class=" nw"><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at"><tspan text-decoration="underline">מספר לקוח</tspan></text></g><g class=""><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class=""><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class=""><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class=" nw"><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at"><tspan text-decoration="underline">מספר הזמנה</tspan></text></g><g class=""><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class=" nw"><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at"><tspan text-decoration="underline">מספר מוצר</tspan></text></g><g class=""><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class=""><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> לכל ישות בוחרים תכונה אחת שמזהה בוודאות: ייחודית, תמיד מלאה, ואינה משתנה. מסמנים אותה ב<b>קו תחתון</b>.</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> למה לא ״שם״ ללקוח? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">יש שני ״יוסי כהן״. שם אינו ייחודי.</div></div>
-</section>
-
-<section class="slide l8s" id="e6-b4" data-title="בונים ERD: צעד 4 מתוך 6"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="cur" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 4 · מסבירים יחד · צעד 4 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 4 מתוך 6: מחברים בקשרים</h2>
-  <div class="l6-bs l8b">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="past"><span>✓</span>מוסיפים תכונות</li><li class="past"><span>✓</span>מסמנים מפתח</li><li class="cur"><span>4</span>מחברים בקשרים</li><li class=""><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class=""><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at"><tspan text-decoration="underline">מספר לקוח</tspan></text></g><g class=""><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class=""><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class=""><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class=""><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at"><tspan text-decoration="underline">מספר הזמנה</tspan></text></g><g class=""><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class=""><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at"><tspan text-decoration="underline">מספר מוצר</tspan></text></g><g class=""><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class=""><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class="nw"><line x1="650" y1="202" x2="690" y2="202" class="lnx"/><line x1="790" y1="202" x2="860" y2="202" class="lnx"/><polygon points="690,202 740,170 790,202 740,234" class="dia"/><text x="740" y="209" class="dt">מבצע</text></g><g class="nw"><line x1="240" y1="202" x2="310" y2="202" class="lnx"/><line x1="410" y1="202" x2="480" y2="202" class="lnx"/><polygon points="310,202 360,170 410,202 360,234" class="dia"/><text x="360" y="209" class="dt">כוללת</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> מחפשים את הפעלים בראיון: לקוח <b>מבצע</b> הזמנה, הזמנה <b>כוללת</b> מוצר. כל פועל ב<b>מעוין</b>, בין שתי הישויות.</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> קראו בקול: ישות, פועל, ישות. יצא משפט? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">״לקוח מבצע הזמנה״, ״הזמנה כוללת מוצר״. כן, ולכן אלה קשרים.</div></div>
-</section>
-
-<section class="slide l8s" id="e6-b5" data-title="בונים ERD: צעד 5 מתוך 6"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="cur" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 4 · מסבירים יחד · צעד 5 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 5 מתוך 6: קובעים ריבוי</h2>
-  <div class="l6-bs l8b">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="past"><span>✓</span>מוסיפים תכונות</li><li class="past"><span>✓</span>מסמנים מפתח</li><li class="past"><span>✓</span>מחברים בקשרים</li><li class="cur"><span>5</span>קובעים ריבוי</li><li class=""><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class=""><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at"><tspan text-decoration="underline">מספר לקוח</tspan></text></g><g class=""><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class=""><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class=""><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class=""><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at"><tspan text-decoration="underline">מספר הזמנה</tspan></text></g><g class=""><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class=""><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at"><tspan text-decoration="underline">מספר מוצר</tspan></text></g><g class=""><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class=""><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class=""><line x1="650" y1="202" x2="690" y2="202" class="lnx"/><line x1="790" y1="202" x2="860" y2="202" class="lnx"/><polygon points="690,202 740,170 790,202 740,234" class="dia"/><text x="740" y="209" class="dt">מבצע</text></g><g class=""><line x1="240" y1="202" x2="310" y2="202" class="lnx"/><line x1="410" y1="202" x2="480" y2="202" class="lnx"/><polygon points="310,202 360,170 410,202 360,234" class="dia"/><text x="360" y="209" class="dt">כוללת</text></g><g class="nw"><text x="840" y="190" class="cd">1</text><text x="672" y="190" class="cd">N</text><text x="462" y="190" class="cd">N</text><text x="262" y="190" class="cd">M</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><b>מה עשינו בצעד הזה?</b> שתי שאלות לכל קשר, והתשובה נכתבת ליד הישות שעליה שאלנו. לקוח אחד, כמה הזמנות? הרבה: <b>N ליד ״הזמנה״</b>. הזמנה אחת, כמה לקוחות? אחד: <b>1 ליד ״לקוח״</b>. בקשר ״כוללת״: הזמנה אחת, מוצרים רבים (<b>M ליד ״מוצר״</b>), ומוצר אחד, בהזמנות רבות (<b>N ליד ״הזמנה״</b>).</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> ליד ״הזמנה״ כתוב N פעמיים. למה? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">כל N עונה על שאלה אחרת. לקוח אחד: הרבה הזמנות. מוצר אחד: הרבה הזמנות. בשני הקשרים התשובה היא ״הרבה הזמנות״, ולכן N משני הצדדים של ״הזמנה״.</div></div>
-</section>
-
-<section class="slide l8s" id="e6-b6" data-title="בונים ERD: צעד 6 מתוך 6"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="cur" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 4 · מסבירים יחד · צעד 6 מתוך 6</div>
-  <h2>בונים ERD של ״גפן״, צעד 6 מתוך 6: בודקים עם יעל</h2>
-  <div class="l6-bs l8b">
-    <ol class="bs-rail"><li class="past"><span>✓</span>מוצאים את הישויות</li><li class="past"><span>✓</span>מוסיפים תכונות</li><li class="past"><span>✓</span>מסמנים מפתח</li><li class="past"><span>✓</span>מחברים בקשרים</li><li class="past"><span>✓</span>קובעים ריבוי</li><li class="cur"><span>6</span>בודקים עם יעל</li></ol>
-    <div class="bs-main"><svg viewBox="0 0 1100 400" class="l6-svg erd"><g class=""><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="78" ry="27" class="att"/><text x="880" y="77" class="at"><tspan text-decoration="underline">מספר לקוח</tspan></text></g><g class=""><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="55" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class=""><line x1="945" y1="202" x2="880" y2="335" class="lnx"/><ellipse cx="880" cy="335" rx="58" ry="27" class="att"/><text x="880" y="342" class="at">טלפון</text></g><g class=""><line x1="945" y1="202" x2="1030" y2="335" class="lnx"/><ellipse cx="1030" cy="335" rx="55" ry="27" class="att"/><text x="1030" y="342" class="at">עיר</text></g><g class=""><line x1="565" y1="202" x2="530" y2="70" class="lnx"/><ellipse cx="530" cy="70" rx="80" ry="27" class="att"/><text x="530" y="77" class="at"><tspan text-decoration="underline">מספר הזמנה</tspan></text></g><g class=""><line x1="565" y1="202" x2="530" y2="335" class="lnx"/><ellipse cx="530" cy="335" rx="58" ry="27" class="att"/><text x="530" y="342" class="at">תאריך</text></g><g class=""><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="78" ry="27" class="att"/><text x="110" y="77" class="at"><tspan text-decoration="underline">מספר מוצר</tspan></text></g><g class=""><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="62" ry="27" class="att"/><text x="260" y="77" class="at">שם מוצר</text></g><g class=""><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="52" ry="27" class="att"/><text x="155" y="342" class="at">מחיר</text></g><g class=""><line x1="650" y1="202" x2="690" y2="202" class="lnx"/><line x1="790" y1="202" x2="860" y2="202" class="lnx"/><polygon points="690,202 740,170 790,202 740,234" class="dia"/><text x="740" y="209" class="dt">מבצע</text></g><g class=""><line x1="240" y1="202" x2="310" y2="202" class="lnx"/><line x1="410" y1="202" x2="480" y2="202" class="lnx"/><polygon points="310,202 360,170 410,202 360,234" class="dia"/><text x="360" y="209" class="dt">כוללת</text></g><g class="nw"><text x="840" y="190" class="cd">1</text><text x="672" y="190" class="cd">N</text><text x="462" y="190" class="cd">N</text><text x="262" y="190" class="cd">M</text></g><g class=""><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">לקוח</text></g><g class=""><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">הזמנה</text></g><g class=""><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מוצר</text></g></svg><div class="card bs-txt"><span class="l8stamp">✔ יעל אישרה</span><b>מה עשינו בצעד הזה?</b> מקריאים ליעל את התרשים כמשפטים: ״לקוח אחד יכול לבצע הזמנות רבות, וכל הזמנה שייכת ללקוח אחד.״ יעל מאשרת, או מתקנת. רק אחרי האישור בונים טבלאות.</div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> מה הרווחנו מהבדיקה? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">תיקון על הנייר עולה דקה. תיקון אחרי שהמערכת נבנתה עולה שבועות, וכל המסכים מושפעים.</div></div>
-</section>
-
-<section class="slide l8s" id="e8-dol1" data-title="נסו לבד: ERD ל״דולפין״"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="cur" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 4 · נסו לבד · <span class="l8lv l8lv3">🪜 תרגול · רמה 3 מתוך 4: בונים לבד</span></div>
-  <h2>נסו לבד: ERD לבית הספר לשחייה ״דולפין״</h2>
-  <div class="l8-dol" data-steps data-caps="✍️ במחברת: ציירו את התרשים בששת הצעדים שלמדנו. אחרי כל צעד, לחצו ״הבא״ ובדקו את עצמכם.|צעד 1, ישויות: שחיין, קבוצה ומאמן. שמות עצם שיש מהם הרבה, ולכל אחד פרטים.|צעד 2, תכונות: לכל ישות, הפרטים שאורית רושמת.|צעד 3, מפתח: מספר שחיין, מספר קבוצה ומספר מאמן מקבלים קו תחתון.|צעד 4, קשרים: שחיין <b>משתתף</b> בקבוצה. מאמן <b>מדריך</b> קבוצה.|צעד 5, ריבוי: שחיין אחד, כמה קבוצות? הרבה (N ליד קבוצה). קבוצה אחת, כמה שחיינים? הרבה (M ליד שחיין). מאמן אחד, כמה קבוצות? הרבה (N ליד קבוצה). קבוצה אחת, כמה מאמנים? אחד (1 ליד מאמן).|צעד 6, בדיקה עם אורית: ״שחיין משתתף בקבוצות רבות, ובכל קבוצה שחיינים רבים. מאמן מדריך קבוצות רבות, ולכל קבוצה מאמן אחד.״ אורית מאשרת. השוו ל״גפן״: אותו מבנה, ישויות אחרות.">
-    <div class="card l8-iv">🎤 <b>אורית, מנהלת ״דולפין״, מספרת:</b> ״יש לנו <b>שחיינים</b>. לכל שחיין אנחנו רושמים מספר שחיין, שם וטלפון. השחיינים משתתפים ב<b>קבוצות</b>: שחיין יכול להשתתף בכמה קבוצות, ובכל קבוצה משתתפים כמה שחיינים. לכל קבוצה יש מספר, יום ושעה. כל קבוצה מודרכת בידי <b>מאמן</b> אחד, ומאמן מדריך כמה קבוצות. לכל מאמן אנחנו רושמים מספר מאמן, שם וטלפון.״</div>
-    <div class="l8-dmain">
-      <ol class="l8-drail"><li class="st"><span>1</span>ישויות</li><li class="st"><span>2</span>תכונות</li><li class="st"><span>3</span>מפתח</li><li class="st"><span>4</span>קשרים</li><li class="st"><span>5</span>ריבוי</li><li class="st"><span>6</span>בדיקה עם אורית</li></ol>
-      <svg viewBox="20 36 1070 334" class="l6-svg erd l8-dsvg"><g class="l8d2"><line x1="945" y1="202" x2="880" y2="70" class="lnx"/><ellipse cx="880" cy="70" rx="80" ry="27" class="att"/><text x="880" y="77" class="at l8k0">מספר שחיין</text><text x="880" y="77" class="at l8k1"><tspan text-decoration="underline">מספר שחיין</tspan></text></g><g class="l8d2"><line x1="945" y1="202" x2="1030" y2="70" class="lnx"/><ellipse cx="1030" cy="70" rx="50" ry="27" class="att"/><text x="1030" y="77" class="at">שם</text></g><g class="l8d2"><line x1="945" y1="202" x2="945" y2="335" class="lnx"/><ellipse cx="945" cy="335" rx="58" ry="27" class="att"/><text x="945" y="342" class="at">טלפון</text></g><g class="l8d2"><line x1="565" y1="202" x2="565" y2="70" class="lnx"/><ellipse cx="565" cy="70" rx="84" ry="27" class="att"/><text x="565" y="77" class="at l8k0">מספר קבוצה</text><text x="565" y="77" class="at l8k1"><tspan text-decoration="underline">מספר קבוצה</tspan></text></g><g class="l8d2"><line x1="565" y1="202" x2="490" y2="335" class="lnx"/><ellipse cx="490" cy="335" rx="45" ry="27" class="att"/><text x="490" y="342" class="at">יום</text></g><g class="l8d2"><line x1="565" y1="202" x2="640" y2="335" class="lnx"/><ellipse cx="640" cy="335" rx="48" ry="27" class="att"/><text x="640" y="342" class="at">שעה</text></g><g class="l8d2"><line x1="155" y1="202" x2="110" y2="70" class="lnx"/><ellipse cx="110" cy="70" rx="80" ry="27" class="att"/><text x="110" y="77" class="at l8k0">מספר מאמן</text><text x="110" y="77" class="at l8k1"><tspan text-decoration="underline">מספר מאמן</tspan></text></g><g class="l8d2"><line x1="155" y1="202" x2="260" y2="70" class="lnx"/><ellipse cx="260" cy="70" rx="50" ry="27" class="att"/><text x="260" y="77" class="at">שם</text></g><g class="l8d2"><line x1="155" y1="202" x2="155" y2="335" class="lnx"/><ellipse cx="155" cy="335" rx="58" ry="27" class="att"/><text x="155" y="342" class="at">טלפון</text></g><g class="l8d4"><line x1="650" y1="202" x2="690" y2="202" class="lnx"/><line x1="790" y1="202" x2="860" y2="202" class="lnx"/><polygon points="690,202 740,170 790,202 740,234" class="dia"/><text x="740" y="209" class="dt">משתתף</text></g><g class="l8d4"><line x1="240" y1="202" x2="310" y2="202" class="lnx"/><line x1="410" y1="202" x2="480" y2="202" class="lnx"/><polygon points="310,202 360,170 410,202 360,234" class="dia"/><text x="360" y="209" class="dt">מדריך</text></g><g class="l8d5"><text x="840" y="190" class="cd">M</text><text x="672" y="190" class="cd">N</text><text x="462" y="190" class="cd">N</text><text x="262" y="190" class="cd">1</text></g><g class="l8d1"><rect x="860" y="170" width="170" height="64" rx="8" class="ent"/><text x="945" y="210" class="et">שחיין</text></g><g class="l8d1"><rect x="480" y="170" width="170" height="64" rx="8" class="ent"/><text x="565" y="210" class="et">קבוצה</text></g><g class="l8d1"><rect x="70" y="170" width="170" height="64" rx="8" class="ent"/><text x="155" y="210" class="et">מאמן</text></g></svg>
-    </div>
-    <div class="l6-cap"></div>
-  </div>
-</section>
-
-<section class="slide dark pd l8op l8s" id="p8-5" data-title="פתיחת חלק 5: מהתרשים לטבלאות ולאילוצים" style="--pc:#ff6a4d">
-  <div class="pd-num">5</div>
-  <div class="pd-in">
-    <div class="kick" style="color:#ffb199">שיעור 8 · חלק 5 מתוך 5</div>
-    <h1 class="pd-h">מהתרשים לטבלאות ולאילוצים</h1>
-    <p class="pd-q"><b>שאלת החלק:</b> איך הופך הציור לטבלאות, ואיך בסיס הנתונים שומר על החוקים של יעל?</p>
-    <div class="l8-tr"><div><i>✓</i><b>עד כאן</b><span>יש לנו ERD שלם של ״גפן״, ובנינו לבד ERD של ״דולפין״.</span></div><div><i>➜</i><b>עכשיו</b><span>חמישה כללים מהציור לטבלאות, ואילוצים: החוקים בתוך בסיס הנתונים.</span></div><div><i>💡</i><b>למה זה חשוב</b><span>כאן נסגר המעגל: המפתחות של שיעור 7 נולדים מהתרשים של היום.</span></div></div>
-    <div class="pd-cols">
-      <div class="pd-box"><b>מה נעשה בחלק הזה</b><ul><li>ארבעה כללים, ולמה המפתח הזר אצל ה״רבים״</li><li>כלל 5: רבים לרבים הופך לטבלה מקשרת</li><li>אילוץ ושדה חובה, ומעבדה</li><li>נסו לבד: הטבלאות של ״דולפין״</li></ul></div>
-      <div class="pd-box" style="flex:.62"><b>המושגים של החלק (לחצו להגדרה)</b><div class="pd-terms"><span class="term" data-t="fk">מפתח זר</span><span class="term" data-t="link">טבלה מקשרת</span><span class="term" data-t="constr">אילוץ</span><span class="term" data-t="mand">שדה חובה</span></div></div>
-    </div>
-  </div>
-  <div class="pd-rail"><div class="pd-st past"><i>1</i><span>למה מציירים</span></div><div class="pd-st past"><i>2</i><span>ישות, תכונה, קשר</span></div><div class="pd-st past"><i>3</i><span>חוק עסקי וריבוי</span></div><div class="pd-st past"><i>4</i><span>בונים ERD</span></div><div class="pd-st cur"><i>5</i><span>טבלאות ואילוצים</span></div></div>
-</section>
-
-<section class="slide l8s" id="e6-totab" data-title="הסבר: מהציור לטבלאות"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · הסבר</div>
-  <h2>מהציור לטבלאות: ארבעה כללים ראשונים</h2>
-  <div class="l6-rules">
-    <div class="st"><i class="s-rect">לקוח</i><b>⟵</b><span>🗄️ טבלה</span><p>כל ישות הופכת לטבלה.</p></div>
-    <div class="st"><i class="s-oval">שם</i><b>⟵</b><span>❘ שדה</span><p>כל תכונה הופכת לשדה (עמודה).</p></div>
-    <div class="st"><i class="s-oval"><u>מספר לקוח</u></i><b>⟵</b><span>🔑 מפתח ראשי</span><p>תכונה עם קו תחתון הופכת למפתח הראשי.</p></div>
-    <div class="st"><i class="s-dia">מבצע</i><b>⟵</b><span>🔗 מפתח זר</span><p>בקשר של אחד לרבים, המפתח הזר נשמר בצד של ה״רבים״: בטבלת ההזמנות נרשם מספר הלקוח.</p></div>
-  </div>
-  <div class="card st" style="margin-top:12px;font-size:17.5px;line-height:1.5;background:#fff7e0">🧩 <b>ורבים לרבים?</b> הזמנה כוללת מוצרים רבים, ומוצר מופיע בהזמנות רבות. כאן מפתח זר אחד אינו מספיק. בעוד שני שקפים נראה למה, ונוסיף כלל חמישי. קודם: למה בכלל 4 המפתח הזר נשמר דווקא בצד של ה״רבים״?</div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> בקשר ״מחלקה מעסיקה עובדים״ (כל עובד שייך למחלקה אחת), באיזו טבלה יישמר המפתח הזר? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans"><b>בטבלת העובדים.</b> זה צד ה״רבים״: בכל רשומה של עובד נרשם מספר המחלקה שלו.</div></div>
-</section>
-
-<section class="slide l8s" id="e8-1n" data-title="הסבר עם נתונים: למה המפתח הזר אצל ה״רבים״"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · הסבר עם נתונים</div>
-  <h2>למה המפתח הזר נשמר בצד של ה״רבים״? שני ניסיונות</h2>
-  <div class="l8-two">
-    <div class="card st l8-try n"><b>❌ ניסיון 1: לרשום את ההזמנות בטבלת הלקוחות</b>
-      <table class="l6-tb l8mt "><tr><th>מספר לקוח 🔑</th><th>שם</th><th>מספרי הזמנות</th></tr><tr><td>101</td><td>דנה לוי</td><td><span class="l8bad">5001, 5003, 5005, 5006</span></td></tr><tr><td>102</td><td>אבי כהן</td><td>5002</td></tr></table>
-      <p class="st">⚠️ ארבעה ערכים בתא אחד. ובהזמנה הבאה של דנה? עוד ערך באותו תא. אבל <b>בכל תא בטבלה יש ערך אחד בלבד.</b></p></div>
-    <div class="card st l8-try y"><b>✅ ניסיון 2: לרשום את הלקוח בטבלת ההזמנות</b>
-      <table class="l6-tb l8mt "><tr><th>מס׳ הזמנה 🔑</th><th>תאריך</th><th>מספר לקוח 🔗</th></tr><tr><td>5001</td><td>2.12</td><td><span class="l8good">101</span></td></tr><tr><td>5002</td><td>2.12</td><td>102</td></tr><tr><td>5003</td><td>3.12</td><td><span class="l8good">101</span></td></tr><tr><td>5005</td><td>4.12</td><td><span class="l8good">101</span></td></tr></table>
-      <p>✔ לכל הזמנה לקוח אחד, ולכן ערך אחד בכל תא. הזמנה חדשה? נוספת רשומה חדשה, והרשומות הקיימות אינן משתנות.</p></div>
-  </div>
-  <div class="card st l7-ok">📏 <b>הכלל:</b> המפתח הזר עובר לטבלה שבה לכל רשומה יש תשובה אחת. בקשר של אחד לרבים, זה תמיד הצד של ה״רבים״.</div>
-  <div class="card st l8-gs" style="margin-top:10px"><div class="l8gs-q"><b>🎯 בחרו:</b> בבית חולים: ״כל מיטה נמצאת בחדר אחד, ובכל חדר כמה מיטות.״ באיזו טבלה יישמר המפתח הזר?</div><div class="l8gs-st"><div class="l8gs-o"><button class="l8gs-b" data-ok="0" data-why="בחדר אחד כמה מיטות: היו נוצרים כמה מספרי מיטות בתא אחד.">בטבלת החדרים, ליד כל חדר</button><button class="l8gs-b" data-ok="0" data-why="טבלה מקשרת נחוצה רק ברבים לרבים. כאן לכל מיטה חדר אחד: אחד לרבים.">בטבלה מקשרת חדשה, בין מיטות לחדרים</button><button class="l8gs-b" data-ok="1" data-why="">בטבלת המיטות, ליד כל מיטה</button></div><div class="l8gs-f">✅ <b>בטבלת המיטות.</b> לכל מיטה חדר אחד, ולכן ״מספר חדר״ נרשם בכל רשומה של מיטה: ערך אחד בכל תא. בטבלת החדרים היינו צריכים כמה מספרי מיטות בתא אחד.</div></div><div class="l8gs-tip"></div></div>
-</section>
-
-<section class="slide l8s" id="e8-nm" data-title="הסבר עם נתונים: טבלה מקשרת"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · הסבר עם נתונים</div>
-  <h2>ורבים לרבים? למה צריך טבלה שלישית</h2>
-  <div class="card l8-story">☕ אצל יעל, הזמנה כוללת כמה מוצרים. <b>שתי הזמנות מהבוקר:</b> 5020: קפה הפוך ושתי עוגות גבינה. 5021: עוגת גבינה וכריך טונה.</div>
-  <div class="l8-three">
-    <div class="card st l8-try n"><b>❌ מספר מוצר בטבלת ההזמנות</b>
-      <table class="l6-tb l8mt "><tr><th>מס׳ הזמנה 🔑</th><th>מספר מוצר</th></tr><tr><td>5020</td><td><span class="l8bad">11, 13</span></td></tr><tr><td>5021</td><td><span class="l8bad">13, 12</span></td></tr></table>
-      <p>להזמנה כמה מוצרים: כמה ערכים בתא.</p></div>
-    <div class="card st l8-try n"><b>❌ מספר הזמנה בטבלת המוצרים</b>
-      <table class="l6-tb l8mt "><tr><th>מספר מוצר 🔑</th><th>שם</th><th>מס׳ הזמנה</th></tr><tr><td>11</td><td>קפה הפוך</td><td>5020</td></tr><tr><td>12</td><td>כריך טונה</td><td>5021</td></tr><tr><td>13</td><td>עוגת גבינה</td><td><span class="l8bad">5020, 5021</span></td></tr></table>
-      <p>מוצר מופיע בכמה הזמנות: שוב כמה ערכים בתא.</p></div>
-    <div class="card st l8-try y"><b>✅ טבלה שלישית: ״פרטי הזמנה״</b>
-      <table class="l6-tb l8mt "><tr><th>מס׳ הזמנה 🔗</th><th>מספר מוצר 🔗</th><th>כמות</th></tr><tr><td>5020</td><td>11</td><td>1</td></tr><tr><td>5020</td><td>13</td><td>2</td></tr><tr><td>5021</td><td>13</td><td>1</td></tr><tr><td>5021</td><td>12</td><td>1</td></tr></table>
-      <p>כל רשומה מחברת זוג אחד: הזמנה אחת ומוצר אחד.</p></div>
-  </div>
-  <div class="card st l7-ok">🧩 <b><span class="term" data-t="link">טבלה מקשרת</span>:</b> טבלה שכל רשומה בה מחברת זוג אחד, אחד מכל צד של קשר רבים לרבים. יש בה שני מפתחות זרים, ולפעמים גם פרט של הקשר, כמו כמות. המפתח הראשי שלה: הזוג יחד. <b>כלל 5: קשר של רבים לרבים הופך לטבלה מקשרת.</b></div>
-  <div class="card st l8-gs" style="margin-top:10px"><div class="l8gs-q"><b>🎯 בחרו:</b> למה ״כמות״ נמצאת בטבלה המקשרת, ולא בטבלת המוצרים?</div><div class="l8gs-st"><div class="l8gs-o"><button class="l8gs-b" data-ok="1" data-why="">כי הכמות שייכת לזוג: הזמנה ומוצר</button><button class="l8gs-b" data-ok="0" data-why="לעוגת גבינה אין כמות אחת: בהזמנה 5020 שתיים, ובהזמנה 5021 אחת.">כי לכל מוצר יש כמות קבועה</button><button class="l8gs-b" data-ok="0" data-why="לכל טבלה אפשר להוסיף שדות. השאלה היא למי הפרט שייך.">כי בטבלת המוצרים אין מקום לעוד שדות</button></div><div class="l8gs-f">✅ כי הכמות שייכת לזוג: <b>כמה עוגות גבינה בהזמנה 5020</b>. למוצר עצמו אין כמות אחת: בכל הזמנה היא אחרת.</div></div><div class="l8gs-tip"></div></div>
-</section>
-
-<section class="slide l8s" id="e6-struct" data-title="הסבר: מבנה הטבלאות"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · מסבירים יחד</div>
-  <h2>התוצאה: ארבע טבלאות של קפה ״גפן״, ומאיפה כל אחת הגיעה</h2>
-  <div class="l6-sts">
-    <div class="st l6-st"><div class="h">🗄️ לקוחות</div><div class="c pk">🔑 מספר לקוח</div><div class="c ">שם</div><div class="c ">טלפון</div><div class="c ">עיר</div></div>
-    <div class="st l6-st"><div class="h">🗄️ הזמנות</div><div class="c pk">🔑 מספר הזמנה</div><div class="c ">תאריך</div><div class="c fk">🔗 מספר לקוח</div></div>
-    <div class="st l6-st"><div class="h">🗄️ פרטי הזמנה</div><div class="c fk">🔗 מספר הזמנה</div><div class="c fk">🔗 מספר מוצר</div><div class="c ">כמות</div></div>
-    <div class="st l6-st"><div class="h">🗄️ מוצרים</div><div class="c pk">🔑 מספר מוצר</div><div class="c ">שם מוצר</div><div class="c ">מחיר</div></div>
-  </div>
-  <div class="l6-stx">
-    <div class="st">📐 <b>לקוחות, הזמנות, מוצרים:</b> שלוש ישויות מה-ERD, שלוש טבלאות.</div>
-    <div class="st">🔗 <b>״מספר לקוח״ בהזמנות:</b> הקשר ״לקוח מבצע הזמנה״, אחד לרבים. המפתח הזר בצד ה״רבים״.</div>
-    <div class="st">🧩 <b>פרטי הזמנה:</b> הקשר ״הזמנה כוללת מוצר״, רבים לרבים, הפך לטבלה מקשרת (כלל 5). ״כמות״ היא פרט של הקשר: כמה יחידות מכל מוצר בהזמנה. בתרשים של ״גפן״ לא ציירנו אותה: היא נוספת כשבונים את הטבלה המקשרת.</div>
-  </div>
-</section>
-
-<section class="slide l8s" id="e7-m-card" data-title="על המסך: כרטיס לקוח"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · על המסך</div>
-  <h2>מהטבלאות חזרה אל המסך: כרטיס לקוח אחד, ארבע טבלאות</h2>
-  <div class="l7-cc" data-steps>
-    <div class="l7-win l7ccw"><div class="l7b"><i></i><i></i><i></i><span>קפה ״גפן״ · כרטיס לקוח</span></div><div class="l7c">
-      <div class="l7ch"><b>👤 דנה לוי</b><span>לקוח מספר 101</span><span>חיפה</span><span dir="ltr">050-7654321</span></div>
-      <table class="l6-tb"><tr><th class="l7o">מס׳ הזמנה</th><th class="l7o">תאריך</th><th class="l7p">מוצר</th><th class="l7p">מחיר</th></tr>
-        <tr><td class="l7o">5001</td><td class="l7o">2.12</td><td class="l7p">קפה הפוך</td><td class="l7p">14</td></tr><tr><td class="l7o">5003</td><td class="l7o">3.12</td><td class="l7p">כריך טונה</td><td class="l7p">38</td></tr><tr><td class="l7o">5005</td><td class="l7o">4.12</td><td class="l7p">סלט יווני</td><td class="l7p">46</td></tr><tr><td class="l7o">5006</td><td class="l7o">5.12</td><td class="l7p">קפה הפוך</td><td class="l7p">14</td></tr></table>
-      <div class="l7tot">סך כל הקניות: <b>112 ש״ח</b></div></div></div>
-    <div class="l7cx">
-      <div class="card st l7s1"><b>👥 מטבלת הלקוחות</b><span>רשומה אחת: זו שמספר הלקוח שלה הוא 101.</span></div>
-      <div class="card st l7s2"><b>🧾 מטבלת ההזמנות</b><span>כל הרשומות שבהן המפתח הזר, מספר לקוח, הוא 101.</span></div>
-      <div class="card st l7s3"><b>🧩 מפרטי ההזמנה ומטבלת המוצרים</b><span>אילו מוצרים בכל הזמנה, ומה השם והמחיר של כל מוצר.</span></div>
-      <div class="card st l7s4"><b>⚙️ משכבת הלוגיקה</b><span>הסכום, 112 ש״ח, אינו שמור באף טבלה. הוא מחושב בכל פעם שהמסך נפתח.</span></div>
-    </div>
-  </div>
-  <div class="card st l7-ok">🧩 <b>המשתמש רואה מסך אחד.</b> מאחוריו פועלות שלוש שכבות, ארבע טבלאות, ומפתחות שמחברים ביניהן. את כל זה תכננו מראש, בתרשים.</div>
-</section>
-
-<section class="slide l8s" id="e6-rule2db" data-title="הסבר: מחוק עסקי לאילוץ"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · הסבר</div>
-  <h2>מחוק עסקי, דרך ה-ERD, אל אילוץ בבסיס הנתונים</h2>
-  <div class="card l8-def">🛡️ <b><span class="term" data-t="constr">אילוץ</span>:</b> כלל שבסיס הנתונים אוכף. הוא מסרב לשמור נתונים שסותרים את הכלל. כך החוק העסקי של יעל עובר מהתרשים אל בסיס הנתונים:</div>
-  <table class="l6-r2">
-    <tr><th>החוק העסקי (בשפת המנהלים)</th><th></th><th>ב-ERD</th><th></th><th>בבסיס הנתונים</th></tr>
-    <tr class="st"><td>📜 ״לכל לקוח מספר לקוח משלו.״</td><td>⟵</td><td>📐 תכונת מפתח (קו תחתון)</td><td>⟵</td><td>🛡️ מפתח ראשי: המערכת תסרב לשמור שני לקוחות עם אותו מספר.</td></tr>
-    <tr class="st"><td>📜 ״כל הזמנה שייכת ללקוח אחד, וללקוח הזמנות רבות.״</td><td>⟵</td><td>📐 לקוח 1 : N הזמנה</td><td>⟵</td><td>🛡️ מפתח זר בטבלת ההזמנות: חייב להצביע על לקוח קיים.</td></tr>
-    <tr class="st"><td>📜 ״אי אפשר לשמור הזמנה בלי לקוח.״</td><td>⟵</td><td>📐 אין לו סמל בתרשים: רושמים אותו כהערה ליד התרשים</td><td>⟵</td><td>🛡️ <span class="term" data-t="mand">שדה חובה</span>: ״מספר לקוח״ בטבלת ההזמנות אינו יכול להישאר ריק.</td></tr>
-    <tr class="st"><td>📜 ״הזמנה כוללת מוצרים רבים, ומוצר מופיע בהזמנות רבות.״</td><td>⟵</td><td>📐 הזמנה N : M מוצר</td><td>⟵</td><td>🛡️ טבלה מקשרת, ״פרטי הזמנה״ (כלל 5), ובה שני מפתחות זרים.</td></tr>
-  </table>
-  <div class="card ez-bot st">🖥️ <b>האילוץ נאכף בשכבת הנתונים</b>, ולכן הוא חל על כל המסכים: האפליקציה, האתר והקופה. אף מסך אינו יכול לעקוף אותו.</div>
-</section>
-
-<section class="slide l8s" id="e8-lab" data-title="מעבדה: אילוצים"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · מעבדה · <span class="l8lv l8lv2">🪜 תרגול · רמה 2 מתוך 4: מיישמים</span></div>
-  <h2>מעבדת אילוצים: נסו לשמור הזמנה, ובסיס הנתונים יחליט</h2>
-  <div class="l8-lab" id="clab8">
-    <div class="card l8lb-form"><b>🧾 הזמנה חדשה בקפה ״גפן״</b>
-      <div class="l8lb-in"><label>מספר הזמנה<input name="on" value="5007" inputmode="numeric"></label><label>מספר לקוח<input name="cn" value="102" inputmode="numeric"></label></div>
-      <div class="row" style="gap:8px"><button class="btn l8lb-save">💾 שמירה</button><button class="btn ghost l8lb-reset">↺ מההתחלה</button></div>
-      <div class="l8lb-tries"><b>🎯 חמישה ניסיונות, לפי הסדר.</b> <small>לפני כל שמירה, כתבו בצ׳אט: יישמר, או יידחה? ולמה? בקופה של ״גפן״ הקופאי מקליד את מספר ההזמנה בעצמו.</small>
-        <button class="l8lb-try" data-try="5007|102"><i>1</i>הזמנה 5007 של אבי כהן, לקוח 102</button><button class="l8lb-try" data-try="5007|102"><i>2</i>לשמור שוב את אותה הזמנה</button><button class="l8lb-try" data-try="5008|666"><i>3</i>הזמנה 5008 של לקוח 666</button><button class="l8lb-try" data-try="5008|"><i>4</i>הזמנה 5008, בלי מספר לקוח</button><button class="l8lb-try" data-try="|103"><i>5</i>הזמנה של לקוח 103, בלי מספר הזמנה</button></div>
-    </div>
-    <div class="card l8lb-res"><b>🛡️ תשובת בסיס הנתונים</b><div class="l8lb-out"><p class="hint">בחרו ניסיון, ולחצו ״שמירה״. בסיס הנתונים בודק שלושה אילוצים:</p>
-      <div class="l8lb-l s"><b>🔑 מפתח ראשי</b><span>מספר ההזמנה מלא, ואינו קיים כבר?</span></div>
-      <div class="l8lb-l s"><b>📝 שדה חובה</b><span>מספר הלקוח מולא?</span></div>
-      <div class="l8lb-l s"><b>🔗 מפתח זר</b><span>הלקוח קיים בטבלת הלקוחות?</span></div></div></div>
-    <div class="card l8lb-db"><b>🗄️ מה שמור כרגע</b><div class="l6-tt">👥 לקוחות</div><table class="l6-tb l8lb-cu"></table><div class="l6-tt" style="margin-top:8px">🧾 הזמנות <span>(האחרונות)</span></div><table class="l6-tb l8lb-or"></table></div>
-  </div>
-</section>
-
-<section class="slide l8s" id="e6-change" data-title="דוגמה: כשהחוק העסקי משתנה"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · דוגמה</div>
-  <h2>כשהחוק העסקי משתנה, גם מבנה הטבלאות משתנה</h2>
-  <div class="l8-chg">
-    <div class="card st"><small>לפני</small><b>📜 ״לכל מטופל רופא משפחה אחד, ולרופא מטופלים רבים.״</b><p>📐 רופא 1 : N מטופל. המפתח הזר אצל ה״רבים״:</p>
-      <div class="l6-st"><div class="h">🗄️ מטופלים</div><div class="c pk">🔑 מספר מטופל</div><div class="c">שם</div><div class="c fk">🔗 מספר רופא</div></div></div>
-    <div class="l6-arr st">⟵<small>החוק השתנה</small></div>
-    <div class="card st new"><small>אחרי</small><b>📜 ״מטופל יכול להיות רשום אצל כמה רופאים, ולרופא מטופלים רבים.״</b><p>📐 רופא N : M מטופל. כלל 5: טבלה מקשרת.</p>
-      <div class="l8-chg2"><div class="l6-st"><div class="h">🗄️ מטופלים</div><div class="c pk">🔑 מספר מטופל</div><div class="c">שם</div><div class="c l8gone">מספר רופא ✗</div></div>
-      <div class="l6-st"><div class="h">🗄️ שיוך מטופל לרופא</div><div class="c fk">🔗 מספר מטופל</div><div class="c fk">🔗 מספר רופא</div></div></div></div>
-  </div>
-  <div class="card l2-chk st" style="margin-top:10px"><b>💬 בצ׳אט:</b> למה זה חשוב למנתחת מערכות? <button class="btn l2-rev" style="margin-inline-start:10px">🔍 חשיפה</button><div class="l2-ans">לפני שבונים, שואלים את הארגון מה החוקים שלו, ומה עשוי להשתנות. שינוי חוק אחרי שהמערכת נבנתה מחייב לשנות את הטבלאות, ואת כל המסכים שקוראים מהן. זה חלק מהאפיון שלמדנו ב-ERP.</div></div>
-</section>
-
-<section class="slide l8s" id="e8-dol2" data-title="נסו לבד: הטבלאות של ״דולפין״"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · נסו לבד · <span class="l8lv l8lv3">🪜 תרגול · רמה 3 מתוך 4: בונים לבד</span></div>
-  <h2>נסו לבד: מה-ERD של ״דולפין״ לטבלאות</h2>
-  <div class="l8-d2" data-steps>
-    <div class="l8-d2r">
-      <div class="card l8-task">✍️ <b>במחברת, לפי התרשים של ״דולפין״:</b> שחיין N : M קבוצה (משתתף). מאמן 1 : N קבוצה (מדריך). ענו על ארבע השאלות, ואז לחצו ״הבא״.</div>
-      <div class="card st l8-ans"><b>1. אילו טבלאות?</b> כלל 1: כל ישות לטבלה. שחיינים, קבוצות, מאמנים. כל תכונה לשדה, והקו התחתון למפתח הראשי.</div>
-      <div class="card st l8-ans"><b>2. איפה המפתח הזר של ״מאמן מדריך קבוצה״?</b> כלל 4, אחד לרבים: בצד ה״רבים״. ״מספר מאמן״ נרשם בטבלת הקבוצות.</div>
-      <div class="card st l8-ans"><b>3. מה עושים עם ״שחיין משתתף בקבוצה״?</b> כלל 5, רבים לרבים: טבלה מקשרת, ובה מספר שחיין ומספר קבוצה.</div>
-      <div class="card st l8-ans"><b>4. אורית קבעה: ״אין קבוצה בלי מאמן.״ איזה אילוץ?</b> שדה חובה: ״מספר מאמן״ בטבלת הקבוצות אינו יכול להישאר ריק.</div>
-    </div>
-    <div class="l8-d2l">
-      <div class="l6-st l8t1"><div class="h">🗄️ שחיינים</div><div class="c pk">🔑 מספר שחיין</div><div class="c ">שם</div><div class="c ">טלפון</div></div>
-      <div class="l6-st l8t1"><div class="h">🗄️ קבוצות</div><div class="c pk">🔑 מספר קבוצה</div><div class="c ">יום</div><div class="c ">שעה</div><div class="c fk l8t2">🔗 מספר מאמן</div><div class="c l8t4 l8mnd">שדה חובה: אינו ריק</div></div>
-      <div class="l6-st l8t1"><div class="h">🗄️ מאמנים</div><div class="c pk">🔑 מספר מאמן</div><div class="c ">שם</div><div class="c ">טלפון</div></div>
-      <div class="l6-st l8t3"><div class="h">🧩 שיבוץ שחיינים לקבוצות</div><div class="c fk">🔗 מספר שחיין</div><div class="c fk">🔗 מספר קבוצה</div></div>
-    </div>
-  </div>
-</section>
-
-<section class="slide l8s" id="e6-erpdb" data-title="חיבור: ERP ובסיס הנתונים"><div class="l8pb"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="cur" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">חלק 5 · סוגרים מעגל</div>
-  <h2>ומה הקשר ל-ERP? אינטגרציה היא טבלאות מקושרות</h2>
-  <p class="sub st" style="font-size:19px">זוכרים את רינה, הקניינית של ״אלון״? היא יוצרת הזמנת רכש. כל הזמנת רכש נשלחת לספק אחד, ולספק הזמנות רבות: אחד לרבים. הזמנה אחת יכולה לכלול כמה פריטים, ופריט נקנה בהזמנות רבות: רבים לרבים. לכן ארבע טבלאות:</p>
-  <div class="l8-erp">
-    <div class="st"><b>🚚 ספקים</b><small>🔑 מספר ספק</small></div>
-    <div class="st l8k">⟵ מספר ספק ⟶</div>
-    <div class="st"><b>🛒 הזמנות רכש</b><small>🔑 מספר הזמנה<br>🔗 מספר ספק</small></div>
-    <div class="st l8k">⟵ מספר הזמנה ⟶</div>
-    <div class="st hl"><b>🧩 שורות הזמנת רכש</b><small>🔗 מספר הזמנה<br>🔗 מספר פריט · כמות</small></div>
-    <div class="st l8k">⟵ מספר פריט ⟶</div>
-    <div class="st"><b>📦 פריטים</b><small>🔑 מספר פריט<br>כמות במלאי</small></div>
-  </div>
-  <div class="row st" style="gap:12px;margin-top:14px">
-    <div class="card" style="flex:1;font-size:18.5px;line-height:1.5">📦 <b>המחסן</b> קולט את הסחורה, ומעדכן את ״כמות במלאי״ בטבלת הפריטים.</div>
-    <div class="card" style="flex:1;font-size:18.5px;line-height:1.5">💰 <b>מחלקת הכספים</b> מקבלת חשבונית, שמצביעה על אותה הזמנת רכש במפתח זר.</div>
-  </div>
-  <div class="card ez-bot st">🔗 <b>אינטגרציה של מידע = טבלאות משותפות, מקושרות במפתחות.</b> זה מה שעומד מאחורי המשפט ״מערכת אחת, על אותם נתונים״. ״שורות הזמנת רכש״ היא טבלה מקשרת: כלל 5, בדיוק כמו ״פרטי הזמנה״ של ״גפן״.</div>
-</section>
-
-<section class="slide memes l8s" id="s-meme-6d" data-title="רגע של הומור"><div class="l8pb all"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="past" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">הפסקת מם · ERD</div>
-  <h2>תוכנית לפני בנייה</h2>
-  <div class="meme-row">
-    <div class="meme drake st"><div class="dr"><span>🙅</span><p>״נתחיל לבנות טבלאות, ונראה מה ייצא״</p></div><div class="dr st"><span>😎👉</span><p>״קודם ERD, ואחר כך טבלאות״</p></div></div>
-    <div class="meme st"><div class="mt">רבים לרבים, בלי טבלה מקשרת</div><div class="ma">🧾 ☕🍰🥪</div><div class="mb st">שלושה מוצרים בתא אחד<small>בכל תא: ערך אחד. לכן טבלה מקשרת</small></div></div>
-    <div class="meme st"><div class="mt">מי ששאל רק ״ללקוח אחד, כמה הזמנות?״</div><div class="ma">🤔1️⃣</div><div class="mb st">ושכח לשאול את השאלה השנייה<small>ריבוי: תמיד שתי שאלות</small></div></div>
-  </div>
-</section>
-
-<section class="slide l8s" id="s-prac8" data-title="תרגול מסכם: 15 שאלות"><div class="l8pb all"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="past" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
-  <div class="kick">תרגול עצמי · שיעור 8 · <span class="l8lv l8lv4">🪜 תרגול · רמה 4 מתוך 4: שאלות מסכמות</span></div>
-  <h2>תרגול מסכם: 15 שאלות, מהקל אל הקשה</h2>
-  <div class="qz" id="q8"></div>
-</section>
-
-<section class="slide l8s" id="s-sum8" data-title="שיעור 8 בשקף אחד"><div class="l8pb all"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i><i class="past" style="--c:#3f6fe0" data-go="p8-3" title="חלק 3: חוק עסקי וריבוי"></i><i class="past" style="--c:#e8960c" data-go="p8-4" title="חלק 4: בונים ERD"></i><i class="past" style="--c:#ff6a4d" data-go="p8-5" title="חלק 5: טבלאות ואילוצים"></i></div>
+<section class="slide l8s" id="s-sum8" data-title="שיעור 8 בשקף אחד"><div class="l8pb all"><i class="past" style="--c:#6d4df2" data-go="p8-1" title="חלק 1: למה מציירים"></i><i class="past" style="--c:#0f9d90" data-go="p8-2" title="חלק 2: ישות, תכונה, קשר"></i></div>
   <div class="kick">סיכום השיעור</div>
-  <h2>שיעור 8 בשקף אחד: מהשיחה ועד הטבלאות</h2>
-  <div class="l8-sum">
-    <div class="card st l8-sc" style="--c:#6d4df2"><span>1</span><i>🎤</i><b>ראיון</b><p>מנתחת המערכות שואלת, ורושמת מה הארגון שומר, ומה החוקים שלו.</p></div>
-    <div class="card st l8-sc" style="--c:#0f9d90"><span>2</span><i>📐</i><b>ERD</b><p>ישות במלבן. תכונה באליפסה, והמפתח עם קו תחתון. קשר במעוין.</p></div>
-    <div class="card st l8-sc" style="--c:#3f6fe0"><span>3</span><i>📜</i><b>חוק עסקי וריבוי</b><p>החוק קובע כמה מכל צד. שתי שאלות. המספר נכתב ליד הישות שעליה שאלנו.</p></div>
-    <div class="card st l8-sc" style="--c:#e8960c"><span>4</span><i>🗄️</i><b>לטבלאות</b><p>ישות לטבלה, תכונה לשדה, קו תחתון למפתח ראשי. אחד לרבים: מפתח זר אצל ה״רבים״. רבים לרבים: טבלה מקשרת.</p></div>
-    <div class="card st l8-sc" style="--c:#ff6a4d"><span>5</span><i>🛡️</i><b>אילוצים</b><p>מפתח ראשי, מפתח זר ושדה חובה. בסיס הנתונים מסרב לשמור מה שסותר אותם, מכל מסך.</p></div>
+  <h2>שיעור 8 בשקף אחד: ישות, תכונה וקשר</h2>
+  <div class="l8-sum" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card st l8-sc" style="--c:#6d4df2"><span>1</span><i>▭</i><b>ישות</b><p>יש ממנו הרבה, ולכל אחד פרטים משלו. בתרשים: מלבן. בבסיס הנתונים: טבלה.</p></div>
+    <div class="card st l8-sc" style="--c:#e8960c"><span>2</span><i>⬭</i><b>תכונה</b><p>פרט אחד שמתאר ישות. בתרשים: אליפסה, והמפתח עם קו תחתון. בבסיס הנתונים: שדה.</p></div>
+    <div class="card st l8-sc" style="--c:#0f9d90"><span>3</span><i>◇</i><b>קשר</b><p>פועל שמחבר בין שתי ישויות. בתרשים: מעוין. קוראים: ״ישות, פועל, ישות״.</p></div>
   </div>
-  <div class="card st l8-gs" style="margin-top:10px"><div class="l8gs-q"><b>🎯 בחרו:</b> נכון או לא נכון: ״בקשר של רבים לרבים מספיק מפתח זר אחד, בטבלה של אחד הצדדים.״</div><div class="l8gs-st"><div class="l8gs-o"><button class="l8gs-b" data-ok="0" data-why="בכל צד היו נוצרים כמה ערכים בתא אחד. זוכרים את עוגת הגבינה?">נכון: מפתח זר אחד מספיק</button><button class="l8gs-b" data-ok="1" data-why="">לא נכון: צריך טבלה מקשרת</button><button class="l8gs-b" data-ok="0" data-why="בכל תא בטבלה רושמים ערך אחד בלבד. רשימה בתא אחד שוברת את הכלל.">נכון, אם רושמים כמה מספרים באותו תא</button></div><div class="l8gs-f">✅ <b>לא נכון.</b> בכל צד היו נוצרים כמה ערכים בתא אחד. צריך טבלה מקשרת, ובה שני מפתחות זרים: כלל 5.</div></div><div class="l8gs-tip"></div></div>
-  <div class="card st l8-next">➜ <b>במשפט אחד:</b> שואלים את הארגון, מציירים, בודקים איתו, ורק אז בונים טבלאות.</div>
+  <div class="card st l8-gs" style="margin-top:10px"><div class="l8gs-q"><b>🎯 בחרו:</b> בחנות אופניים: ״לקוח <b>שוכר</b> אופניים״. מה זה ״שוכר״?</div><div class="l8gs-st"><div class="l8gs-o"><button class="l8gs-b" data-ok="0" data-why="״שוכר״ אינו נתון בכרטיס של לקוח. הוא פועל שמחבר לקוח לאופניים.">תכונה: פרט שמתאר לקוח</button><button class="l8gs-b" data-ok="1" data-why="">קשר: פעולה בין שניים</button><button class="l8gs-b" data-ok="0" data-why="הדברים שיש מהם הרבה הם לקוח ואופניים. ״שוכר״ הוא מה שקורה ביניהם.">ישות: דבר עם פרטים</button></div><div class="l8gs-f">✅ <b>קשר.</b> מי שוכר? לקוח. את מה? אופניים. שתי ישויות ופעולה.</div></div><div class="l8gs-tip"></div></div>
+  <div class="card st l8-next">➜ <b>בשיעור הבא:</b> כמה מכל צד? חוק עסקי, ריבוי, ובניית התרשים המלא.</div>
 </section>
 
 <section class="slide" id="s-hw" data-title="עד השיעור הבא">
   <div class="kick">עד השיעור הבא</div>
-  <h2>ארבע משימות לשבוע הקרוב</h2>
-  <div class="route" style="grid-template-columns:repeat(4,1fr)">
-    <div class="rcard"><div class="n">1</div><b>לקרוא</b><span>את סיכום שיעור 8 (PDF באתר). כל מושג במילון: הגדרה בשורה אחת, ודוגמה משלכם.</span></div>
-    <div class="rcard"><div class="n">2</div><b>לנסות בעצמכם</b><span>הסימון בראיון עם יעל (שקף 14), שני המשחקים (שקפים 15 ו-37), ומעבדת האילוצים (שקף 54).</span></div>
-    <div class="rcard"><div class="n">3</div><b>לתרגל לבד</b><span>בית הספר לשחייה ״דולפין״, בלי להציץ בתשובות (שקפים 46 ו-56), ו-15 השאלות של התרגול המסכם (שקף 59). קוראים את ההסבר לכל אפשרות.</span></div>
-    <div class="rcard"><div class="n">4</div><b>להגיש</b><span>תרגיל הגשה 6 על מפתחות ובסיס נתונים, עד 22.12.2026, ותרגיל הגשה 7 על ERD וחוקים עסקיים, עד 29.12.2026. שניהם בשעה 8:00 בבוקר, דרך ידיעון המכללה.</span></div>
-  </div>
-  <div class="card" style="margin-top:22px;font-size:19px;line-height:1.55;background:var(--navy2);color:#fff">👋 <b>עד השיעור הבא:</b> תרגיל 7 מתרגל בדיוק את מה שעשינו היום: מראיון, דרך ERD, ועד הטבלאות והאילוצים.</div>
+  <h2>שלוש משימות לשבוע הקרוב</h2>
+  <div class="route" style="grid-template-columns:repeat(3,1fr)"><div class="rcard"><div class="n">1</div><b>לקרוא</b><span>את סיכום שיעור 8 (PDF באתר). כל מושג: הגדרה בשורה אחת, ודוגמה משלכם.</span></div><div class="rcard"><div class="n">2</div><b>לתרגל</b><span>הסימון בראיון עם יעל (שקף 15), המשחק (שקף 16), והשאלות (שקפים 19 עד 41).</span></div><div class="rcard"><div class="n">3</div><b>להגיש</b><span>תרגיל הגשה 6 על מפתחות ובסיס נתונים, עד 22.12.2026 בשעה 8:00 בבוקר, דרך ידיעון המכללה.</span></div></div>
+  <div class="card" style="margin-top:22px;font-size:19px;line-height:1.55;background:var(--navy2);color:#fff">👋 <b>בשיעור הבא:</b> ממשיכים מכאן: חוק עסקי וריבוי, בניית התרשים, והמעבר לטבלאות.</div>
 </section>
 
 <section class="slide dark s1" id="s-end" data-title="סיום">
@@ -4991,6 +4691,9 @@ Object.assign(G,{
  Q.forEach(q=>{if(!q.tip)throw new Error('tip: '+q.stem);if(q.claims.length&&!q.cx)throw new Error('cx: '+q.stem);});
  Q8.length=0;Q8.push(...Q);
  mvAns(Q8,[2,0,3,1, 4,1,0,3,2,4, 0,3,1,2,4]);})();
+
+// 18.12.2026: in class he typed a context sentence over each word of the driving school game, and made "branch" plural.
+ERDW.items.find(x=>x[0]==='סניף של בית הספר')[0]='סניפים של בית הספר';
 /* ---------- helpers ---------- */
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -5706,6 +5409,21 @@ document.addEventListener('click',e=>{const b=e.target.closest('.l8gs-b');if(!b)
 document.addEventListener('click',e=>{const b=e.target.closest('.l8q-b');if(!b)return;const w=b.closest('.l8q-r'),tp=$('.l8q-tip',w);
  if(b.dataset.ok==='1'){$$('.l8q-b',w).forEach(x=>x.classList.remove('no'));b.classList.add('yes');tp.classList.remove('on');if(typeof confetti==='function')confetti(10);}
  else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');tp.innerHTML='❌ '+b.dataset.why;tp.classList.add('on');}});
+
+// 18.12.2026: the context sentence of every word in the driving school game
+(function(){const root=document.querySelector('#s-erdw'),nm=root&&root.querySelector('.nm');if(!nm)return;
+const C={'תלמיד':'בבית הספר לנהיגה לומדים תלמידים רבים. על כל תלמיד רושמים שם, תעודת זהות וטלפון.',
+'מורה לנהיגה':'בבית הספר לנהיגה יש מורים רבים. על כל מורה רושמים את שמו, את הטלפון שלו ועוד.',
+'רכב':'לבית הספר לנהיגה כלי רכב רבים. על כל רכב ידועים מספר הרישוי, הצבע והקילומטרז׳.',
+'מספר תעודת הזהות של התלמיד':'בכרטיס של כל תלמיד כתוב מספר תעודת הזהות שלו.',
+'מספר הרישוי של הרכב':'בכרטיס של כל רכב כתוב מספר הרישוי שלו.',
+'״לומד אצל״ (תלמיד לומד אצל מורה)':'כל תלמיד לומד אצל מורה לנהיגה.',
+'שם המורה':'בכרטיס של כל מורה כתוב שמו.',
+'״משובץ לרכב״ (מורה משובץ לרכב)':'כל מורה משובץ לרכב שבו הוא מלמד.',
+'הטלפון של התלמיד':'כדי לתאם שיעור, רושמים בכרטיס התלמיד את הטלפון שלו.',
+'סניפים של בית הספר':'לבית הספר לנהיגה סניפים רבים. על כל סניף ידועים מיקומו, המנהל שלו וההכנסות שלו.'};
+const d=document.createElement('p');d.className='l8ctx';d.style.cssText='font-size:24px;line-height:1.5;font-weight:500;margin:0 0 10px;text-align:center';nm.parentNode.insertBefore(d,nm);
+const up=()=>{d.textContent=C[nm.textContent]||'';};new MutationObserver(up).observe(nm,{childList:true});up();})();
 /* ---------- escape room (guarded) */
 try{
 (function(){const WORD='לקוחות';let k=0;const tried=ESC.map(()=>new Set());
